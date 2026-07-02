@@ -1,0 +1,501 @@
+{
+  "_meta": {
+    "note": "Pilot seed: 20 gypsy-jazz tunes transcribed from CC BY-NC-ND YouTube chord-chart thumbnails.",
+    "bar_encoding": "each bar is a string; '%' = repeat previous bar; space-separated tokens = multiple chords in one bar; 'X/Y' = slash chord; lowercase words like 'stop' and '(G7)' = annotations",
+    "sources": {
+      "guitar_improvisation": "https://www.youtube.com/@guitareimprovisation",
+      "clement_reboul": "https://www.youtube.com/@clement.reboul"
+    },
+    "license": "CC BY-NC-ND (chord data transcribed; original images not redistributed)"
+  },
+  "tunes": [
+    {
+      "title": "La Valse des Niglos",
+      "composer": "Baro Ferret",
+      "key": "Em",
+      "form": "AABACA",
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 185, "channel": "guitar_improvisation", "youtube_id": "hEzhyt5ZiA4",
+          "style_note": "waltz (3/4), Les frères Ferret style", "status": "ok",
+          "sections": [
+            { "label": "A", "rows": [
+              ["Em","%","%","%"],
+              ["%","%","B7","%"],
+              ["%","%","%","%"],
+              ["%","%","Em","(B7)"],
+              ["Em","%","%","%"],
+              ["E7","%","Am","%"],
+              ["%","%","Em","%"],
+              ["F#7","B7","Em","stop"]
+            ]},
+            { "label": "B", "rows": [
+              ["D7","%","G","%"],
+              ["D7","%","G","%"],
+              ["D7","%","G","%"],
+              ["Em/A","Am/C","B7","stop"],
+              ["D7","%","G","%"],
+              ["D7","%","G","%"],
+              ["Em/A","Am/C","B7","%"],
+              ["Em/A","C7","B7","%"]
+            ]},
+            { "label": "C", "rows": [
+              ["E","%","%","%"],
+              ["E/G#","Gdim","B7","%"],
+              ["%","%","%","%"],
+              ["%","%","Em","E"],
+              ["E","%","%","%"],
+              ["E7","%","A","%"],
+              ["A","Am","E","%"],
+              ["F#7","B7","E","%"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Minor Swing",
+      "composer": "Django Reinhardt / Stéphane Grappelli",
+      "key": "Am",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 190, "channel": "guitar_improvisation", "youtube_id": "tRAThtQ-OTM",
+          "style_note": "1937 version", "status": "ok",
+          "sections": [
+            { "label": null, "rows": [
+              ["Am","%","Dm","%"],
+              ["E7","%","Am","%"],
+              ["Dm","%","Am","%"],
+              ["E7","Bb","Am","F7 E7"]
+            ]}
+          ]
+        },
+        {
+          "bpm": 170, "channel": "clement_reboul", "youtube_id": "60lTjmZoDjA",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": null, "rows": [
+              ["Am","%","Dm","%","E7","%","Am","%"],
+              ["Dm","%","Am","%","E7","%","Am","E7"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nuages",
+      "composer": "Django Reinhardt",
+      "key": "G",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 125, "channel": "guitar_improvisation", "youtube_id": "0NXnJpjijNs",
+          "style_note": "Oct. 1940 version, transposed to G", "status": "ok",
+          "sections": [
+            { "label": "A", "rows": [
+              ["Eb7","D7","G","%"],
+              ["Eb7","D7","G","%"],
+              ["B7","%","Em6","%"],
+              ["A7 Ab7","A7","D7 Eb7","D7 stop"]
+            ]},
+            { "label": "B", "rows": [
+              ["Eb7","D7","G","%"],
+              ["Ab7","G7","C","%"],
+              ["Cm6","%","G/B","%"],
+              ["Eb7","D7","G","%"]
+            ]}
+          ]
+        },
+        {
+          "bpm": 80, "channel": "clement_reboul", "youtube_id": "Jso9v6A-SQs",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": null, "rows": [
+              ["Bbm Eb7","Aø D7","G","%","Bbm Eb7","Aø D7","G","%"],
+              ["F#ø","B7","Em","%","A7 Ab7","A7","D7","%"],
+              ["Bbm Eb7","Aø D7","G","%","Ebm Ab7","Dø G7","C","%"],
+              ["Cm","%","G","%","Bbm Eb7","Aø D7","G Cm","G"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Djangology",
+      "composer": "Django Reinhardt",
+      "key": "G",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 170, "channel": "guitar_improvisation", "youtube_id": "vk1mPbKzqUc",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": "A", "rows": [
+              ["C#ø","Cm6","G/B","Bbdim"],
+              ["Am7","D7","G","%"],
+              ["C#ø","Cm6","G/B","Bbdim"],
+              ["Am7","D7","G","%"]
+            ]},
+            { "label": "B", "rows": [
+              ["Ab Eb7","Ab","A E7","A"]
+            ]},
+            { "label": "A", "rows": [
+              ["C#ø","Cm6","G/B","Bbdim"],
+              ["Am7","D7","G","%"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Swing 42",
+      "composer": "Django Reinhardt",
+      "key": "C",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 180, "channel": "guitar_improvisation", "youtube_id": "EX7fRJE7cwg",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": "A", "rows": [
+              ["C Am7","Dm7 G7","C Am7","Dm7 G7"],
+              ["Eø A7","Dm7 G7","C Am7","Dm7 G7"],
+              ["C Am7","Dm7 G7","C Am7","Dm7 G7"],
+              ["Eø A7","Dm7 G7","C","B7"]
+            ]},
+            { "label": "B", "rows": [
+              ["E","F#m7 B7","E","F#m7 B7"],
+              ["E","F#m7 B7","E","Dm7 G7"]
+            ]},
+            { "label": "A", "rows": [
+              ["C Am7","Dm7 G7","C Am7","Dm7 G7"],
+              ["Eø A7","Dm7 G7","C Am7","Dm7 G7"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Douce Ambiance",
+      "composer": "Django Reinhardt",
+      "key": "Gm",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 190, "channel": "guitar_improvisation", "youtube_id": "Bz5K3OQzzVc",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": "A", "rows": [
+              ["Gm","D7","Gm F7","Bb"],
+              ["Aø D7","Gm","Ab6","D7"],
+              ["Gm","D7","Gm F7","Bb"],
+              ["Aø D7","Gm","A7 D7","Gm"]
+            ]},
+            { "label": "B", "rows": [
+              ["Abm6","%","%","%"],
+              ["Am6","%","F7 E7 Eb7","C#7 D7"]
+            ]},
+            { "label": "A", "rows": [
+              ["Gm","D7","Gm F7","Bb"],
+              ["Aø D7","Gm","A7 D7","Gm D7"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Belleville",
+      "composer": "Django Reinhardt",
+      "key": "D",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 190, "channel": "guitar_improvisation", "youtube_id": "tvxnPO0gzYA",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": "A", "rows": [
+              ["D Bm7","Eø A7","D Fdim","Em7 A7"],
+              ["D D7","G Gm","D","A7 D"],
+              ["D Bm7","Eø A7","D Fdim","Em7 A7"],
+              ["D D7","G Gm","D","A7 D"]
+            ]},
+            { "label": "B", "rows": [
+              ["Gm6","%","D","%"],
+              ["F#","Gdim","G#m7 C#7","F# A7"]
+            ]},
+            { "label": "A", "rows": [
+              ["D Bm7","Eø A7","D Fdim","Em7 A7"],
+              ["D D7","G Gm","D","A7 D"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Daphné",
+      "composer": "Django Reinhardt",
+      "key": "D",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 190, "channel": "guitar_improvisation", "youtube_id": "3sOpSc4N4-k",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": "A", "rows": [
+              ["D Bm7","Em7 A7","D Bm7","Em7 A7"],
+              ["D D7","G Gm","D","Em7 A7"],
+              ["D Bm7","Em7 A7","D Bm7","Em7 A7"],
+              ["D D7","G Gm","D A7","D Bb7"]
+            ]},
+            { "label": "B", "rows": [
+              ["Eb Cm7","Fm7 Bb7","Eb Cm7","Fm7 Bb7"],
+              ["Eb Cm7","Fm7 Bb7","Eb","A7"]
+            ]},
+            { "label": "A", "rows": [
+              ["D Bm7","Em7 A7","D Bm7","Em7 A7"],
+              ["D D7","G Gm","D","Em7 A7"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Blues en mineur",
+      "composer": "Django Reinhardt",
+      "key": "Gm",
+      "form": null,
+      "aliases": ["G minor blues"],
+      "charts": [
+        {
+          "bpm": 160, "channel": "guitar_improvisation", "youtube_id": "d12dkVlCbPA",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": null, "rows": [
+              ["Gm6","%","%","(G7)"],
+              ["Cm6","%","Gm6","%"],
+              ["Eb7","D7","Gm6","Eb7 D7"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Coquette",
+      "composer": "Carmen Lombardo / Johnny Green",
+      "key": "D",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 160, "channel": "guitar_improvisation", "youtube_id": "Lcx7nV9ntaw",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": "A", "rows": [
+              ["D","D Fdim","Em7","A7"],
+              ["Em7","A7","D Fdim","Em7 A7"],
+              ["D","D Fdim","Em7","A7"],
+              ["Em7","A7","D","%"]
+            ]},
+            { "label": "B", "rows": [
+              ["D7","%","G","%"],
+              ["E7","%","Em7","A7"]
+            ]},
+            { "label": "A", "rows": [
+              ["D","D Fdim","Em7","A7"],
+              ["Em7","A7","D Fdim","Em7 A7"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Troublant Boléro",
+      "composer": "Django Reinhardt",
+      "key": "E",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 120, "channel": "guitar_improvisation", "youtube_id": "r23B2m1VMF8",
+          "style_note": "chords from 1949 version, intro from 1952 version", "status": "ok",
+          "sections": [
+            { "label": "A", "rows": [
+              ["Emaj7","E6","EmMaj7","A7"],
+              ["D","C7","B7","stop F7"],
+              ["Emaj7","E6","EmMaj7","A7"],
+              ["D","C7 B7","Emaj7","stop"]
+            ]},
+            { "label": "B", "rows": [
+              ["Am7","D7","Gdim G","G#dim"],
+              ["Am7","F#ø","B7","stop F7"]
+            ]},
+            { "label": "A", "rows": [
+              ["Emaj7","E6","EmMaj7","A7"],
+              ["D","C7 B7","Emaj7","stop"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bossa Dorado",
+      "composer": "Dorado Schmitt",
+      "key": "Dm",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 160, "channel": "clement_reboul", "youtube_id": "LnXf-jzvqiE",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": null, "rows": [
+              ["Dm","%","E7","%","Eø","A7","Dm","A7"],
+              ["Dm","%","E7","%","Eø","A7","Dm","%"],
+              ["Aø","D7","Gm","%","E7","%","Eø","A7"],
+              ["Dm","%","E7","%","Eø","A7","Dm","%"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "All of Me",
+      "composer": "Gerald Marks / Seymour Simons",
+      "key": "C",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 200, "channel": "clement_reboul", "youtube_id": "mm6a6I99Ylg",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": null, "rows": [
+              ["C","%","E7","%","A7","%","Dm","%"],
+              ["E7","%","Am","%","D7","%","Dm","G7"],
+              ["C","%","E7","%","A7","%","Dm","%"],
+              ["F","Fm","C","A7","Dm","G7","C","%"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sweet Georgia Brown",
+      "composer": "Ben Bernie / Maceo Pinkard / Kenneth Casey",
+      "key": "G",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": 200, "channel": "clement_reboul", "youtube_id": "A7-VtafXaa0",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": null, "rows": [
+              ["E7","%","%","%","A7","%","%","%"],
+              ["D7","%","%","%","G","D7","G","B7"],
+              ["E7","%","%","%","A7","%","%","%"],
+              ["Em","B7","Em","B7","G7 F#7","F7 E7","A7 D7","G"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Les Yeux Noirs",
+      "composer": "Traditional (Florian Hermann)",
+      "key": "Dm",
+      "form": null,
+      "aliases": ["Dark Eyes", "Otchi Tchornya"],
+      "charts": [
+        {
+          "bpm": 190, "channel": "clement_reboul", "youtube_id": "LxnGLkO8Hcc",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": null, "rows": [
+              ["A7","%","Dm","%","A7","%","Bb","%"],
+              ["Gm","%","Dm","%","A7","%","Dm","%"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Les Feuilles Mortes",
+      "composer": "Joseph Kosma",
+      "key": "Em",
+      "form": null,
+      "aliases": ["Autumn Leaves"],
+      "charts": [
+        {
+          "bpm": 160, "channel": "clement_reboul", "youtube_id": "1U9lc1kJayA",
+          "style_note": "Em version", "status": "ok",
+          "sections": [
+            { "label": null, "rows": [
+              ["Am","D7","G","C","F#ø","B7","Em","E7"],
+              ["Am","D7","G","C","F#ø","B7","Em","%"],
+              ["F#ø","B7","Em","E7","Am","D7","G","C"],
+              ["F#ø","B7","Em Eb7","Dm Db7","Cmaj7","B7","Em","%"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dinah",
+      "composer": "Harry Akst",
+      "key": "G",
+      "form": "AABA",
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": null, "channel": "clement_reboul", "youtube_id": "JUltzcfHiEE",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": "A", "rows": [
+              ["G","C9","G","G/B Bbdim","Am","D7","G","D7"]
+            ]},
+            { "label": "A", "rows": [
+              ["G","C9","G","G/B Bbdim","Am","D7","G","B7"]
+            ]},
+            { "label": "B", "rows": [
+              ["Em","EmMaj7","Em7","Em6","Em","A7","Am","D7"]
+            ]},
+            { "label": "A", "rows": [
+              ["G","C9","G","G/B Bbdim","Am","D7","G","%"]
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Blue Drag",
+      "composer": "Josef Myrow",
+      "key": "Dm",
+      "form": null,
+      "aliases": [],
+      "charts": [
+        {
+          "bpm": null, "channel": "clement_reboul", "youtube_id": "FY3VjSwjbFY",
+          "style_note": null, "status": "ok",
+          "sections": [
+            { "label": null, "rows": [
+              ["Dm Dm/C","Bø Bb","Dm Dm/C","Bø Bb","Dm","Gm","Bb7 A7","Dm A7"],
+              ["Dm Dm/C","Bø Bb","Dm Dm/C","Bø Bb","Dm","Gm","Bb7 A7","Dm D7"],
+              ["Gm","%","Dm","%","Gm","%","Dm","Bb7 A7"],
+              ["Dm Dm/C","Bø Bb","Dm Dm/C","Bø Bb","Dm","Gm","Bb7 A7","Dm A7"]
+            ]}
+          ]
+        }
+      ]
+    }
+  ]
+}
