@@ -8,7 +8,7 @@ defmodule GypsyCharts.Chord do
   can be rendered as a pretty symbol (ø, °, Δ) or plain ASCII (m7b5, dim7, maj7).
   """
 
-  defstruct [:root_pc, :root_name, :quality, :bass_pc, :bass_name, optional: false]
+  defstruct [:root_pc, :root_name, :quality, :bass_pc, :bass_name, raw_suffix: nil, optional: false]
 
   @type t :: %__MODULE__{}
 
@@ -72,8 +72,15 @@ defmodule GypsyCharts.Chord do
       end
 
     with {:ok, root_name, suffix} <- split_root(chord_part),
-         {:ok, quality} <- Map.fetch(@suffix_map, suffix),
          root_pc when is_integer(root_pc) <- Map.get(@pc, root_name, :error) do
+      # Unknown suffixes (e.g. "7#5", "7b9", "13") fall back to :other and render
+      # literally; the root still transposes correctly.
+      {quality, raw} =
+        case Map.fetch(@suffix_map, suffix) do
+          {:ok, q} -> {q, nil}
+          :error -> {:other, suffix}
+        end
+
       {bass_pc, bass_name} = parse_bass(bass_part)
 
       {:ok,
@@ -81,6 +88,7 @@ defmodule GypsyCharts.Chord do
          root_pc: root_pc,
          root_name: root_name,
          quality: quality,
+         raw_suffix: raw,
          bass_pc: bass_pc,
          bass_name: bass_name,
          optional: optional
@@ -137,6 +145,16 @@ defmodule GypsyCharts.Chord do
 
   # --- letter-name rendering (symbol / ascii) ---
 
+  defp render_letter(%{quality: :other} = chord, _style, semitones, key) do
+    root = spell(chord.root_pc, chord.root_name, semitones, key)
+    base = root <> (chord.raw_suffix || "")
+
+    case chord.bass_pc do
+      nil -> base
+      bpc -> base <> "/" <> spell(bpc, chord.bass_name, semitones, key)
+    end
+  end
+
   defp render_letter(chord, style, semitones, key) do
     {ascii, sym, _case} = Map.fetch!(@qualities, chord.quality)
     suffix = if style == :ascii, do: ascii, else: sym
@@ -173,7 +191,7 @@ defmodule GypsyCharts.Chord do
     key_pc = key_pc(key)
     degree = Integer.mod(chord.root_pc + semitones - key_pc, 12)
     base = elem(@roman_major, degree)
-    {_ascii, _sym, rcase} = Map.fetch!(@qualities, chord.quality)
+    rcase = if chord.quality == :other, do: :maj, else: elem(Map.fetch!(@qualities, chord.quality), 2)
 
     numeral =
       case rcase do
@@ -181,7 +199,8 @@ defmodule GypsyCharts.Chord do
         _ -> base
       end
 
-    numeral <> roman_decoration(chord.quality) <> roman_bass(chord, key, semitones)
+    decoration = if chord.quality == :other, do: chord.raw_suffix, else: roman_decoration(chord.quality)
+    numeral <> decoration <> roman_bass(chord, key, semitones)
   end
 
   defp roman_decoration(:dim7), do: "°7"
@@ -210,7 +229,7 @@ defmodule GypsyCharts.Chord do
   defp render_nashville(chord, key, semitones) do
     key_pc = key_pc(key)
     degree = Integer.mod(chord.root_pc + semitones - key_pc, 12)
-    {ascii, _sym, _case} = Map.fetch!(@qualities, chord.quality)
+    ascii = if chord.quality == :other, do: chord.raw_suffix, else: elem(Map.fetch!(@qualities, chord.quality), 0)
     num = elem(@nashville, degree)
 
     bass =

@@ -6,6 +6,7 @@ defmodule GypsyCharts.Catalog do
   import Ecto.Query, warn: false
 
   alias GypsyCharts.Repo
+  alias GypsyCharts.{Chord, Chords}
   alias GypsyCharts.Catalog.{Tune, Chart}
 
   @doc """
@@ -42,4 +43,20 @@ defmodule GypsyCharts.Catalog do
 
   def count_tunes, do: Repo.aggregate(Tune, :count)
   def count_charts, do: Repo.aggregate(Chart, :count)
+
+  @doc "All distinct canonical chord names used across every chart, sorted by root."
+  def distinct_chords do
+    Chart
+    |> Repo.all()
+    |> Enum.flat_map(&Chords.distinct_chords(&1.sections))
+    |> Enum.uniq()
+    |> Enum.sort_by(&chord_sort_key/1)
+  end
+
+  defp chord_sort_key(name) do
+    case Chord.parse(name) do
+      {:ok, c} -> {c.root_pc, name}
+      :error -> {99, name}
+    end
+  end
 end

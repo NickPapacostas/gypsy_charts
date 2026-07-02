@@ -5,10 +5,13 @@ defmodule GypsyChartsWeb.TuneLive.Index do
 
   @impl true
   def mount(_params, _session, socket) do
-    {:ok,
-     socket
-     |> assign(query: "", total: Catalog.count_tunes(), charts: Catalog.count_charts())
-     |> assign(tunes: Catalog.list_tunes())}
+    {:ok, assign(socket, total: Catalog.count_tunes(), charts: Catalog.count_charts())}
+  end
+
+  @impl true
+  def handle_params(params, _uri, socket) do
+    q = params["q"] || ""
+    {:noreply, assign(socket, query: q, tunes: Catalog.list_tunes(q))}
   end
 
   @impl true
@@ -23,14 +26,18 @@ defmodule GypsyChartsWeb.TuneLive.Index do
       <div class="mx-auto max-w-4xl px-5">
         <header class="flex items-end justify-between border-b border-[color:var(--line)] pb-4 pt-10">
           <div>
-            <h1 class="text-3xl font-semibold tracking-tight text-[color:var(--sage)]">
-              La&nbsp;Pompe
-            </h1>
+            <.link navigate={~p"/"} class="block">
+              <h1 class="text-3xl font-semibold tracking-tight text-[color:var(--sage)] hover:opacity-80">
+                La&nbsp;Pompe
+              </h1>
+            </.link>
             <p class="tlabel mt-1">Gypsy jazz chord charts</p>
           </div>
-          <div class="tlabel text-right leading-relaxed">
-            <div>{@total} tunes</div>
-            <div>{@charts} arrangements</div>
+          <div class="text-right">
+            <.link navigate={~p"/voicings"} class="tlabel hover:text-[color:var(--sage)]">
+              Voicings →
+            </.link>
+            <div class="tlabel mt-1 leading-relaxed">{@total} tunes · {@charts} arr.</div>
           </div>
         </header>
 
