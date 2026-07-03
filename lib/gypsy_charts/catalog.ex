@@ -1,62 +1,51 @@
 defmodule GypsyCharts.Catalog do
   @moduledoc """
-  The Catalog context: tunes and their chord charts.
+  The Catalog context: tunes and their chord charts, served from an in-memory
+  catalog (see `GypsyCharts.Catalog.Loader`). No database.
   """
 
-  import Ecto.Query, warn: false
+  alias GypsyCharts.Catalog.Loader
 
-  alias GypsyCharts.Repo
-  alias GypsyCharts.{Chord, Chords}
-  alias GypsyCharts.Catalog.{Tune, Chart}
+  defmodule NotFound do
+    defexception message: "not found", plug_status: 404
+  end
 
   @doc """
-  List tunes, optionally filtered by a free-text query over title / composer / aliases.
-  Each tune is returned with its charts preloaded (ordered by bpm).
+  List tunes, optionally filtered by a free-text query over title / composer /
+  aliases. Returns them sorted by title, charts included.
   """
-  def list_tunes(query \\ nil) do
-    Tune
-    |> maybe_search(query)
-    |> order_by([t], asc: t.title)
-    |> preload(charts: ^charts_order())
-    |> Repo.all()
+  def list_tunes(query \\ nil)
+
+  def list_tunes(q) when q in [nil, ""], do: Loader.catalog().tunes
+
+  def list_tunes(q) do
+    needle = String.downcase(String.trim(q))
+    Enum.filter(Loader.catalog().tunes, &matches?(&1, needle))
   end
 
-  defp maybe_search(queryable, q) when q in [nil, ""], do: queryable
+  defp matches?(_tune, ""), do: true
 
-  defp maybe_search(queryable, q) do
-    like = "%" <> String.replace(q, "%", "\\%") <> "%"
+  defp matches?(tune, needle) do
+    haystack =
+      [tune.title, tune.composer | tune.aliases]
+      |> Enum.reject(&is_nil/1)
+      |> Enum.join(" ")
+      |> String.downcase()
 
-    from t in queryable,
-      where:
-        ilike(t.title, ^like) or ilike(t.composer, ^like) or
-          fragment("array_to_string(?, ' ') ILIKE ?", t.aliases, ^like)
+    String.contains?(haystack, needle)
   end
 
-  defp charts_order, do: from(c in Chart, order_by: [asc_nulls_last: c.bpm])
-
-  @doc "Fetch a tune by slug with charts preloaded. Raises if not found."
+  @doc "Fetch a tune by slug. Raises `NotFound` (404) if missing."
   def get_tune_by_slug!(slug) do
-    Tune
-    |> preload(charts: ^charts_order())
-    |> Repo.get_by!(slug: slug)
-  end
-
-  def count_tunes, do: Repo.aggregate(Tune, :count)
-  def count_charts, do: Repo.aggregate(Chart, :count)
-
-  @doc "All distinct canonical chord names used across every chart, sorted by root."
-  def distinct_chords do
-    Chart
-    |> Repo.all()
-    |> Enum.flat_map(&Chords.distinct_chords(&1.sections))
-    |> Enum.uniq()
-    |> Enum.sort_by(&chord_sort_key/1)
-  end
-
-  defp chord_sort_key(name) do
-    case Chord.parse(name) do
-      {:ok, c} -> {c.root_pc, name}
-      :error -> {99, name}
+    case Map.get(Loader.catalog().by_slug, slug) do
+      nil -> raise NotFound, message: "no tune with slug #{inspect(slug)}"
+      tune -> tune
     end
   end
+
+  def count_tunes, do: length(Loader.catalog().tunes)
+  def count_charts, do: Loader.catalog().chart_count
+
+  @doc "All distinct canonical chord names used across every chart, sorted by root."
+  def distinct_chords, do: Loader.catalog().distinct_chords
 end

@@ -94,7 +94,9 @@ defmodule GypsyChartsWeb.TuneLive.Show do
             </p>
           </div>
           <div class="flex shrink-0 items-center gap-1.5">
-            <span :if={@tune.form} class="chip chip-clay">{@tune.form}</span>
+            <span :if={@tune.form} class="chip chip-clay !text-sm !px-2.5 !py-1 !tracking-wide">
+              {@tune.form}
+            </span>
             <span class="chip chip-key">{display_key(@tune.song_key, @semitones)}</span>
           </div>
         </header>

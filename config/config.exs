@@ -8,7 +8,6 @@
 import Config
 
 config :gypsy_charts,
-  ecto_repos: [GypsyCharts.Repo],
   generators: [timestamp_type: :utc_datetime]
 
 # Configure the endpoint

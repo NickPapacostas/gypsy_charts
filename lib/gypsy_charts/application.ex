@@ -7,9 +7,11 @@ defmodule GypsyCharts.Application do
 
   @impl true
   def start(_type, _args) do
+    # Load the read-only chart catalog into memory (no database).
+    GypsyCharts.Catalog.Loader.load!()
+
     children = [
       GypsyChartsWeb.Telemetry,
-      GypsyCharts.Repo,
       {DNSCluster, query: Application.get_env(:gypsy_charts, :dns_cluster_query) || :ignore},
       {Phoenix.PubSub, name: GypsyCharts.PubSub},
       # Start a worker by calling: GypsyCharts.Worker.start_link(arg)

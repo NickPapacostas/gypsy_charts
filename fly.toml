@@ -1,0 +1,30 @@
+# fly.toml — La Pompe (gypsy jazz chart library)
+# Single stateless web service, no database. Scales to zero when idle.
+app = 'la-pompe'
+primary_region = 'iad'
+
+[build]
+
+[env]
+  PHX_HOST = 'la-pompe.fly.dev'
+  PORT = '8080'
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = 'stop'
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ['app']
+
+  [http_service.concurrency]
+    type = 'requests'
+    hard_limit = 250
+    soft_limit = 200
+
+# lowest tier; RAM only matters while awake, and it sleeps when idle
+[[vm]]
+  size = 'shared-cpu-1x'
+  memory = '512mb'
+  cpu_kind = 'shared'
+  cpus = 1
