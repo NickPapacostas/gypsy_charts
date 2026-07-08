@@ -51,6 +51,7 @@ defmodule GypsyCharts.Chord do
     "m6" => :min6, "min6" => :min6, "-6" => :min6,
     "9" => :nine,
     "mMaj7" => :min_maj7, "mM7" => :min_maj7, "minMaj7" => :min_maj7, "mΔ" => :min_maj7,
+    "m7M" => :min_maj7, "mmaj7" => :min_maj7,
     "aug" => :aug, "+" => :aug
   }
 

@@ -34,9 +34,14 @@ defmodule GypsyChartsWeb.TuneLive.Index do
             <p class="tlabel mt-1">Gypsy jazz chord charts</p>
           </div>
           <div class="text-right">
-            <.link navigate={~p"/voicings"} class="tlabel hover:text-[color:var(--sage)]">
-              Voicings →
-            </.link>
+            <div class="flex gap-3">
+              <.link navigate={~p"/explore"} class="tlabel hover:text-[color:var(--sage)]">
+                Explore →
+              </.link>
+              <.link navigate={~p"/voicings"} class="tlabel hover:text-[color:var(--sage)]">
+                Voicings →
+              </.link>
+            </div>
             <div class="tlabel mt-1 leading-relaxed">{@total} tunes · {@charts} arr.</div>
           </div>
         </header>

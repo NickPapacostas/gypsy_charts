@@ -19,6 +19,7 @@ defmodule GypsyChartsWeb.Router do
 
     live "/", TuneLive.Index, :index
     live "/voicings", VoicingLive.Index, :index
+    live "/explore", VoicingLive.Explore, :index
     live "/tunes/:slug", TuneLive.Show, :show
   end
 

@@ -38,9 +38,11 @@ defmodule GypsyChartsWeb.VoicingLive.Index do
             <.link navigate={~p"/"} class="tlabel hover:text-[color:var(--sage)]">← Index</.link>
             <h1 class="mt-1 text-3xl font-semibold tracking-tight text-[color:var(--sage)]">Voicings</h1>
           </div>
-          <div class="tlabel text-right leading-relaxed">
-            <div>{length(@all)} chords</div>
-            <div>movable · gypsy</div>
+          <div class="text-right">
+            <.link navigate={~p"/explore"} class="tlabel hover:text-[color:var(--sage)]">
+              Explore →
+            </.link>
+            <div class="tlabel mt-1 leading-relaxed">{length(@all)} chords</div>
           </div>
         </header>
 
