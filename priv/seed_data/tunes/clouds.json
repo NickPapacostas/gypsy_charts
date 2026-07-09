@@ -1,0 +1,74 @@
+{
+  "title": "Clouds",
+  "composer": "Kahn / Donaldson",
+  "key": "Bb",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 43,
+      "style_note": "Medium Swing · 1935 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb Bdim",
+              "F7/C F7",
+              "Bb Ab",
+              "G7"
+            ],
+            [
+              "C7",
+              "F7",
+              "1. Bb Bdim",
+              "F7/C F7"
+            ],
+            [
+              "2. Bb Ebm",
+              "Bb A7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "D A7/E",
+              "D/F# A7/G",
+              "D/A A7",
+              "D C7"
+            ],
+            [
+              "F C7/G",
+              "F/A C7/Bb",
+              "F/C C7",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb Bdim",
+              "F7/C F7",
+              "Bb Ab",
+              "G7"
+            ],
+            [
+              "C7",
+              "F7",
+              "Bb F7",
+              "Bb F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Wave",
+  "composer": "Antônio Carlos Jobim",
+  "key": "D",
+  "form": "AABA",
+  "aliases": [
+    "Vou Te Contar"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "gs-Vl7So2d4",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "D",
+              "Bbdim",
+              "Am",
+              "D7",
+              "G",
+              "Gm",
+              "F#7",
+              "B7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "E7",
+              "Bb7 A7",
+              "Dm G7",
+              "Dm G7"
+            ],
+            [
+              "Gm/Bb",
+              "C7/Bb",
+              "F/A",
+              "%",
+              "Fm/Ab",
+              "Bb7/Ab",
+              "Eb/G",
+              "A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

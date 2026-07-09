@@ -1,0 +1,133 @@
+{
+  "title": "Passion",
+  "composer": "Django Reinhardt",
+  "key": "Am",
+  "form": "ABBACA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "_atlP_VF1Zk",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Am",
+              "AmMaj7",
+              "Am7",
+              "Am6",
+              "FMaj7",
+              "E7",
+              "Am",
+              "%"
+            ],
+            [
+              "Dm",
+              "%",
+              "Am",
+              "%",
+              "B7",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Am",
+              "AmMaj7",
+              "Am7",
+              "Am6",
+              "FMaj7",
+              "E7",
+              "Am",
+              "%"
+            ],
+            [
+              "Dm",
+              "%",
+              "Am",
+              "%",
+              "B7",
+              "E7",
+              "Am",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Bø",
+              "E7",
+              "Am",
+              "%",
+              "Bø",
+              "E7",
+              "Am",
+              "%"
+            ],
+            [
+              "Bø",
+              "E7",
+              "Am",
+              "%",
+              "Bø",
+              "E7",
+              "Am",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "A",
+              "A#dim",
+              "Bm",
+              "E7",
+              "Bm",
+              "E7",
+              "A",
+              "%"
+            ],
+            [
+              "A/C#",
+              "Cdim",
+              "Bm",
+              "E7",
+              "Bm",
+              "E7",
+              "D#dim",
+              "A"
+            ],
+            [
+              "A",
+              "A#dim",
+              "Bm",
+              "E7",
+              "Bm",
+              "E7",
+              "A",
+              "A7"
+            ],
+            [
+              "Dm",
+              "%",
+              "A",
+              "F#7",
+              "B7",
+              "E7",
+              "A",
+              "E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

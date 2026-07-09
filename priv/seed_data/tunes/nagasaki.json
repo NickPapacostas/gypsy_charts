@@ -1,0 +1,71 @@
+{
+  "title": "Nagasaki",
+  "composer": "Warren / Dixon",
+  "key": "G",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 138,
+      "style_note": "Medium Swing · 1936/49(C) versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G G#dim (Bbdim)",
+              "Am7 D7",
+              "%%"
+            ],
+            [
+              "G G7",
+              "C Cm (C#dim)",
+              "G D7",
+              "G D7"
+            ],
+            [
+              "2. G"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "C",
+              "Cm (C#dim)",
+              "G",
+              "G7"
+            ],
+            [
+              "C",
+              "Cm (C#dim)",
+              "G",
+              "A7 (Am7) D7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G G#dim (Bbdim)",
+              "Am7 D7",
+              "%%"
+            ],
+            [
+              "G G7",
+              "C Cm (C#dim)",
+              "G D7",
+              "G D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

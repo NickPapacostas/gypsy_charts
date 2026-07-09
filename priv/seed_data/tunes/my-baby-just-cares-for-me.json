@@ -1,0 +1,68 @@
+{
+  "title": "My baby just cares for me",
+  "composer": "Walter Donaldson",
+  "key": "A",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "pLUn1TeTcWE",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "A",
+              "Bm E7",
+              "A",
+              "Bm E7",
+              "A",
+              "%",
+              "Bm",
+              "%"
+            ],
+            [
+              "C#7",
+              "%",
+              "F#m",
+              "%",
+              "B7",
+              "%",
+              "Bm",
+              "E7"
+            ]
+          ]
+        },
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "A",
+              "Bm E7",
+              "A",
+              "Bm E7",
+              "A",
+              "%",
+              "Bm",
+              "%"
+            ],
+            [
+              "D",
+              "G#7",
+              "C#m",
+              "F#7",
+              "Bm",
+              "E7",
+              "A",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

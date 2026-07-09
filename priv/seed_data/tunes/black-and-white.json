@@ -1,0 +1,89 @@
+{
+  "title": "Black And White",
+  "composer": "Reinhardt / Grappelli",
+  "key": "C",
+  "form": "AB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 23,
+      "style_note": "Up Tempo Swing · 1938 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "E7/B",
+              "%",
+              "Eb7/Bb",
+              "%"
+            ],
+            [
+              "D7/A",
+              "%",
+              "Fm/Ab",
+              "%"
+            ],
+            [
+              "C",
+              "%",
+              "Ab",
+              "%"
+            ],
+            [
+              "C",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "Dm",
+              "A7",
+              "Dm",
+              "%"
+            ],
+            [
+              "B7",
+              "%",
+              "Em",
+              "% (G7)"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "E7/B",
+              "%",
+              "Eb7/Bb",
+              "%"
+            ],
+            [
+              "D7/A",
+              "%",
+              "Fm/Ab",
+              "%"
+            ],
+            [
+              "C",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "Dm7",
+              "G7",
+              "C",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

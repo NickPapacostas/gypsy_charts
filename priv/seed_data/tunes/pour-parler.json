@@ -1,0 +1,63 @@
+{
+  "title": "Pour Parler",
+  "composer": "Django Reinhardt",
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "8okSra3hNfY",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "F7",
+              "E7",
+              "F7",
+              "E7",
+              "Am",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "F7",
+              "E7",
+              "F7",
+              "E7",
+              "Am",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Eø",
+              "A7",
+              "Dm",
+              "%",
+              "Dø",
+              "G7",
+              "C",
+              "E7"
+            ],
+            [
+              "F7",
+              "E7",
+              "F7",
+              "E7",
+              "Am",
+              "%",
+              "%",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

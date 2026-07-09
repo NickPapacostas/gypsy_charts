@@ -1,0 +1,105 @@
+{
+  "title": "Nuits De Saint-Germain-des-Prés",
+  "composer": "Django Reinhardt",
+  "key": "Eb",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 143,
+      "style_note": "Medium Swing · 1952/52 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Fm7",
+              "Gbm7",
+              "Gm7",
+              "Gbm7"
+            ],
+            [
+              "Fm7",
+              "Bb7",
+              "1. Eb",
+              "Eb (Gm7) C7"
+            ],
+            [
+              "2. Eb",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Bbm7",
+              "Eb7",
+              "Ab",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "%",
+              "Bb7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Fm7",
+              "Gbm7",
+              "Gm7",
+              "Gbm7"
+            ],
+            [
+              "Fm7",
+              "Bb7",
+              "Eb",
+              "Eb (Gm7) Bb7"
+            ]
+          ]
+        },
+        {
+          "label": "A section on solos",
+          "rows": [
+            [
+              "Fm7",
+              "Bb7",
+              "%%"
+            ],
+            [
+              "%%",
+              "Eb",
+              "% (Gm7 C7)"
+            ]
+          ]
+        },
+        {
+          "label": "3/3/1952 ending",
+          "rows": [
+            [
+              "Fm7",
+              "Bb7",
+              "Eb",
+              "Abmaj7"
+            ],
+            [
+              "Dbmaj7",
+              "Gbmaj7",
+              "Gm"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

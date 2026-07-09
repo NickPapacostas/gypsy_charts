@@ -1,0 +1,74 @@
+{
+  "title": "Little White Lies",
+  "composer": "Walter Donaldson",
+  "key": "C",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 114,
+      "style_note": "Medium Swing · 1940 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "Dø",
+              "C",
+              "Dø"
+            ],
+            [
+              "C C#dim",
+              "Dm7",
+              "1. G7",
+              "C G7"
+            ],
+            [
+              "2. G7",
+              "C B7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Em",
+              "F#ø B7",
+              "Em B7",
+              "Em7 A7"
+            ],
+            [
+              "G",
+              "G#dim",
+              "Am7 D7",
+              "G"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "Dø",
+              "C",
+              "Dø"
+            ],
+            [
+              "C C#dim",
+              "Dm7",
+              "G7",
+              "C G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

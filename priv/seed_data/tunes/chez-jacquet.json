@@ -1,0 +1,109 @@
+{
+  "title": "Chez Jacquet",
+  "composer": "Django Reinhardt",
+  "key": "D",
+  "form": "AABBA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 38,
+      "style_note": "Waltz (3/4) · 1960 (Baro Ferret) and 1988 (Matelot Ferret)",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "D",
+              "% (Ddim)",
+              "%",
+              "%",
+              "%",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "F#7",
+              "%",
+              "Bm",
+              "%",
+              "E7",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "D",
+              "% (Ddim)",
+              "%",
+              "%",
+              "B7",
+              "%",
+              "Em",
+              "%"
+            ],
+            [
+              "Em/G (Gm)",
+              "G#dim (Gm)",
+              "D",
+              "B7",
+              "E7",
+              "A7",
+              "D",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "E7",
+              "%",
+              "A",
+              "% (Bbdim)",
+              "E7",
+              "%",
+              "A",
+              "%"
+            ],
+            [
+              "F#7",
+              "%",
+              "Bm",
+              "%",
+              "G#7",
+              "%",
+              "C#m (G#7)",
+              "% (C#m)"
+            ],
+            [
+              "E7",
+              "%",
+              "A",
+              "% (Cdim)",
+              "E7",
+              "%",
+              "A",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "A",
+              "% (Cdim)",
+              "E7",
+              "%",
+              "A",
+              "% (A7)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

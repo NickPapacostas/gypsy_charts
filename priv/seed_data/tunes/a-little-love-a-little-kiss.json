@@ -1,0 +1,49 @@
+{
+  "title": "A Little Love, A Little Kiss",
+  "composer": "Adrian Ross",
+  "key": "D",
+  "form": null,
+  "aliases": [
+    "Un peu d'amour, un peu d'espoir"
+  ],
+  "charts": [
+    {
+      "bpm": 110,
+      "channel": "guitar_improvisation",
+      "youtube_id": "ZyEoSTS5TCU",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "D",
+              "F#7",
+              "G B7",
+              "Em"
+            ],
+            [
+              "A7",
+              "A7#5",
+              "D",
+              "D C"
+            ],
+            [
+              "B7",
+              "%",
+              "Em B7",
+              "Em"
+            ],
+            [
+              "Eø/Bb",
+              "A7",
+              "D Gm6",
+              "D A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

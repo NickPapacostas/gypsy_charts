@@ -1,0 +1,77 @@
+{
+  "title": "R26",
+  "composer": "Django Reinhardt",
+  "key": "D",
+  "form": "AABA",
+  "aliases": [
+    "R Vingt-Six"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 157,
+      "style_note": "Medium Swing · 1947/47 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "D Bm7",
+              "Em7 A7",
+              "D Bm7",
+              "Em7 A7"
+            ],
+            [
+              "D D7",
+              "1. G A7",
+              "N.C. Em7 (D A7)",
+              "N.C. Eb7 (D A7)"
+            ],
+            [
+              "2. G Gm (A7)",
+              "D A7",
+              "D"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Bb Gm7 (G)",
+              "Cm7 F7 (G#dim)",
+              "Bb Gm7 (D)",
+              "Cm7 F7"
+            ],
+            [
+              "Bb Gm7 (F#m)",
+              "Cm7 F7 (B7)",
+              "Bb (Em7)",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "D Bm7",
+              "Em7 A7",
+              "D Bm7",
+              "Em7 A7"
+            ],
+            [
+              "D D7",
+              "G Gm (A7)",
+              "D A7",
+              "D A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

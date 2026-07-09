@@ -1,0 +1,76 @@
+{
+  "title": "Embraceable You",
+  "composer": "George Gershwin",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "rUxxGGnqHGI",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "Eb°",
+              "Fm7",
+              "%"
+            ],
+            [
+              "Bb7",
+              "%",
+              "Eb",
+              "%"
+            ],
+            [
+              "Cm",
+              "%",
+              "Gm",
+              "%"
+            ],
+            [
+              "Bb",
+              "F7/C",
+              "Fm7",
+              "Bb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "Eb°",
+              "Fm7",
+              "%"
+            ],
+            [
+              "Bb7",
+              "%",
+              "Eb",
+              "Eb7"
+            ],
+            [
+              "Ab",
+              "G7",
+              "Cm",
+              "F7"
+            ],
+            [
+              "Fø",
+              "Bb7",
+              "Eb",
+              "Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

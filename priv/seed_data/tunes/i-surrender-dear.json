@@ -1,0 +1,81 @@
+{
+  "title": "I Surrender Dear",
+  "composer": "Harry Barris",
+  "key": "Dm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 90,
+      "channel": "guitar_improvisation",
+      "youtube_id": "6NO9M8fmTcg",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm",
+              "Eø A7",
+              "Dm E7",
+              "Am D7"
+            ],
+            [
+              "C",
+              "D7",
+              "Dm7 G7",
+              "C Eø A7"
+            ],
+            [
+              "Dm",
+              "Eø A7",
+              "Dm E7",
+              "Am D7"
+            ],
+            [
+              "C",
+              "D7",
+              "Dm7 G7",
+              "C"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "E7",
+              "Am",
+              "E7",
+              "Am"
+            ],
+            [
+              "E7",
+              "Am",
+              "D7",
+              "G7 Eø A7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm",
+              "Eø A7",
+              "Dm E7",
+              "Am D7"
+            ],
+            [
+              "C",
+              "D7",
+              "Dm7 G7",
+              "C Eø A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

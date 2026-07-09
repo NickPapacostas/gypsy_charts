@@ -1,0 +1,80 @@
+{
+  "title": "It Don't Mean A Thing",
+  "composer": "Duke Ellington",
+  "key": "Gm",
+  "form": "AABA",
+  "aliases": [
+    "It Don't Mean a Thing (If It Ain't Got That Swing)"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "fncF0wY2zVo",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gm Gm7M",
+              "Gm7 Gm6",
+              "Eb7 D7",
+              "Gm",
+              "C7",
+              "F7",
+              "Bb",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gm Gm7M",
+              "Gm7 Gm6",
+              "Eb7 D7",
+              "Gm",
+              "C7",
+              "F7",
+              "Bb",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Fm",
+              "Bb7",
+              "Eb",
+              "%",
+              "C7",
+              "%",
+              "F7",
+              "Eb7 D7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gm Gm7M",
+              "Gm7 Gm6",
+              "Eb7 D7",
+              "Gm",
+              "C7",
+              "F7",
+              "Bb",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

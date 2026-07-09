@@ -1,0 +1,78 @@
+{
+  "title": "Move",
+  "composer": "Denzil Best",
+  "key": "Bb",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "cb-LzT08rBQ",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "Eb7",
+              "Bb",
+              "G7",
+              "Cm",
+              "F7",
+              "Bb",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "Eb7",
+              "Bb",
+              "G7",
+              "Cm",
+              "F7",
+              "Bb",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Bb7",
+              "%",
+              "Eb",
+              "%",
+              "C7",
+              "%",
+              "Cm",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "Eb7",
+              "Bb",
+              "G7",
+              "Cm",
+              "F7",
+              "Bb",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

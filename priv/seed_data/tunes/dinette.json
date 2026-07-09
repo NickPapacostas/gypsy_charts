@@ -1,0 +1,81 @@
+{
+  "title": "Dinette",
+  "composer": "Django Reinhardt",
+  "key": "Ab",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 200,
+      "channel": "guitar_improvisation",
+      "youtube_id": "qxdVBFtAr9Q",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ab",
+              "Db7",
+              "Ab",
+              "E7"
+            ],
+            [
+              "Bbm7",
+              "Eb7",
+              "Ab Fm7",
+              "Bb7 Eb7"
+            ],
+            [
+              "Ab",
+              "Db7",
+              "Ab",
+              "E7"
+            ],
+            [
+              "Bbm7",
+              "Eb7",
+              "Ab Eb7",
+              "Ab C7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Fm",
+              "C7",
+              "Fm7",
+              "Fm6"
+            ],
+            [
+              "Bb7",
+              "%",
+              "Eb7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ab",
+              "Db7",
+              "Ab",
+              "E7"
+            ],
+            [
+              "Bbm7",
+              "Eb7",
+              "Ab Fm7",
+              "Bb7 Eb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

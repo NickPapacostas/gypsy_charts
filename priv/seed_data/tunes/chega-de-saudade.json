@@ -1,0 +1,141 @@
+{
+  "title": "Chega de Saudade",
+  "composer": "Antônio Carlos Jobim",
+  "key": "Dm",
+  "form": null,
+  "aliases": [
+    "No More Blues"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "B4mkBh93Q3Q",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "Intro",
+          "rows": [
+            [
+              "Gm",
+              "C7",
+              "Fmaj7",
+              "Bbmaj7",
+              "Bdim",
+              "Em A7",
+              "Dm",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Dm",
+              "Dm/C",
+              "E7/B",
+              "%",
+              "Eø/Bb",
+              "A7",
+              "Dm",
+              "Eø A7"
+            ],
+            [
+              "Dm",
+              "Bø E7",
+              "Am",
+              "%",
+              "Bb",
+              "%",
+              "Eø",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Dm",
+              "Dm/C",
+              "E7/B",
+              "%",
+              "Eø/Bb",
+              "A7",
+              "Dm",
+              "D7"
+            ],
+            [
+              "Gm",
+              "A7",
+              "Dm",
+              "Dm/C",
+              "E7/B",
+              "A7",
+              "Dm",
+              "Em A7"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "D",
+              "B7",
+              "Em",
+              "%",
+              "Em",
+              "A7",
+              "Ddim",
+              "D"
+            ],
+            [
+              "F#m",
+              "Fdim",
+              "Em",
+              "%",
+              "E7",
+              "%",
+              "Eø",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": "D",
+          "rows": [
+            [
+              "D",
+              "Bm",
+              "E7",
+              "%",
+              "F#7",
+              "%",
+              "Bm Bbm",
+              "Am D7"
+            ],
+            [
+              "G",
+              "Gm",
+              "F#m",
+              "B7",
+              "E7",
+              "A7",
+              "F#m",
+              "B7"
+            ],
+            [
+              "E7",
+              "A7",
+              "D",
+              "A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

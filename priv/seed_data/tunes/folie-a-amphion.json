@@ -1,0 +1,80 @@
+{
+  "title": "Folie À Amphion",
+  "composer": "Django Reinhardt",
+  "key": "G",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 71,
+      "style_note": "Medium Swing · 1947 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Am7",
+              "D7",
+              "G",
+              "Bbdim"
+            ],
+            [
+              "Am7",
+              "E7",
+              "1. A7",
+              "D7"
+            ],
+            [
+              "2. Am7 D7",
+              "G"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Am7",
+              "D7",
+              "G",
+              "Bbdim"
+            ],
+            [
+              "Am7",
+              "E7",
+              "Bø",
+              "E7"
+            ],
+            [
+              "A7",
+              "D7",
+              "G (Cm)",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

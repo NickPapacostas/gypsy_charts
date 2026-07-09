@@ -1,0 +1,81 @@
+{
+  "title": "My Blue Heaven",
+  "composer": "Walter Donaldson",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "GFcdJkEpneU",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "Eb Bb7",
+              "Eb",
+              "C7"
+            ],
+            [
+              "F7",
+              "Bb7",
+              "Eb",
+              "Bb7"
+            ],
+            [
+              "Eb",
+              "Eb Bb7",
+              "Eb",
+              "C7"
+            ],
+            [
+              "F7",
+              "Bb7",
+              "Eb",
+              "Eb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ab",
+              "C7",
+              "Fm C7",
+              "Fm"
+            ],
+            [
+              "Bb7",
+              "%",
+              "Eb C7",
+              "Fm7 Bb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "Eb Bb7",
+              "Eb",
+              "C7"
+            ],
+            [
+              "F7",
+              "Bb7",
+              "Eb",
+              "Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

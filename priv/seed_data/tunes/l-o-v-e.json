@@ -1,0 +1,76 @@
+{
+  "title": "L.O.V.E",
+  "composer": "Bert Kaempfert",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "KYjgQNhq3N0",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "Am7",
+              "D7"
+            ],
+            [
+              "D7",
+              "%",
+              "G°",
+              "G"
+            ],
+            [
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "Am7",
+              "D7"
+            ],
+            [
+              "D7",
+              "%",
+              "G°",
+              "G"
+            ],
+            [
+              "G7",
+              "%",
+              "C",
+              "C#°"
+            ],
+            [
+              "G/D",
+              "Am7 D7",
+              "G",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

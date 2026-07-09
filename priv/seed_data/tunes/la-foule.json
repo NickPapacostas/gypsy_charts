@@ -1,0 +1,135 @@
+{
+  "title": "La Foule",
+  "composer": "Ángel Cabral",
+  "key": "Am",
+  "form": null,
+  "aliases": [
+    "Que nadie sepa mi sufrir"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "rzuxUr-q1Dw",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "Refrain",
+          "rows": [
+            [
+              "Am",
+              "%",
+              "Em",
+              "%",
+              "B7",
+              "%",
+              "Em",
+              "E7"
+            ],
+            [
+              "Am",
+              "%",
+              "Em",
+              "%",
+              "B7",
+              "%",
+              "Em B7",
+              "Em"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Em",
+              "(C)",
+              "Am",
+              "%",
+              "D7",
+              "%",
+              "G",
+              "%"
+            ],
+            [
+              "B7",
+              "%",
+              "Em",
+              "%",
+              "C7",
+              "%",
+              "B7",
+              "%"
+            ],
+            [
+              "Em",
+              "(C)",
+              "Am",
+              "%",
+              "D7",
+              "%",
+              "G",
+              "%"
+            ],
+            [
+              "B7",
+              "%",
+              "Em",
+              "%",
+              "C7",
+              "B7",
+              "Em",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "D7",
+              "%",
+              "G",
+              "%",
+              "D7",
+              "%",
+              "G",
+              "%"
+            ],
+            [
+              "B7",
+              "%",
+              "Em",
+              "%",
+              "C7",
+              "%",
+              "B7",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "G",
+              "%",
+              "D7",
+              "%",
+              "G",
+              "%"
+            ],
+            [
+              "B7",
+              "%",
+              "Em",
+              "%",
+              "C7",
+              "B7",
+              "Em",
+              "E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

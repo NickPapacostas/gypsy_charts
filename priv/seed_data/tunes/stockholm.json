@@ -1,0 +1,98 @@
+{
+  "title": "Stockholm",
+  "composer": "Django Reinhardt",
+  "key": "Ab",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 174,
+      "style_note": "Medium Swing · 1939/40/47 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Ab",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Eb7#5/A (Eb7#9)",
+              "%",
+              "Ab",
+              "%"
+            ],
+            [
+              "Eb7#5/A",
+              "%",
+              "D7#5/Ab",
+              "%"
+            ],
+            [
+              "Eb7#5/A",
+              "%",
+              "Ab",
+              "Ab (Ab+)"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Ab",
+              "Ab (Ab+)",
+              "Ab",
+              "%"
+            ],
+            [
+              "Eb7#5/A",
+              "%",
+              "Ab",
+              "%"
+            ],
+            [
+              "Eb7#5/A",
+              "%",
+              "D7#5/Ab (Ab Eb7)",
+              "% (Ab Eb7)"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "E9",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "Ab",
+              "%",
+              "Eb7",
+              "%"
+            ],
+            [
+              "Ab",
+              "%",
+              "Eb7",
+              "%"
+            ],
+            [
+              "Ab",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

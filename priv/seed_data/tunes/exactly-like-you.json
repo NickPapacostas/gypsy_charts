@@ -1,0 +1,74 @@
+{
+  "title": "Exactly Like You",
+  "composer": "McHugh / Fields",
+  "key": "C",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 65,
+      "style_note": "Medium Swing · 1937/40 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "G7 (F#7)",
+              "% (G7)",
+              "1. C (G7)",
+              "G7 (C G7)"
+            ],
+            [
+              "2. C G7",
+              "C"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F",
+              "Fm",
+              "C",
+              "%"
+            ],
+            [
+              "F",
+              "Fm",
+              "C Ebdim (A7)",
+              "Dm7 G7 (G7)"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "G7 (F#7)",
+              "% (G7)",
+              "C",
+              "G7 (C G7)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

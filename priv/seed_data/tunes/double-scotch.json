@@ -1,0 +1,63 @@
+{
+  "title": "Double Scotch",
+  "composer": "Django Reinhardt",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "s3-UduYz-bg",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C Am",
+              "Dm G7",
+              "C Am",
+              "Dm G7",
+              "C C7",
+              "F Fm",
+              "C",
+              "Db7"
+            ],
+            [
+              "C Am",
+              "Dm G7",
+              "C Am",
+              "Dm G7",
+              "C C7",
+              "F Fm",
+              "C G7",
+              "C"
+            ],
+            [
+              "E7",
+              "%",
+              "A7",
+              "%",
+              "D7",
+              "%",
+              "G7",
+              "%"
+            ],
+            [
+              "C Am",
+              "Dm G7",
+              "C Am",
+              "Dm G7",
+              "C C7",
+              "F Fm",
+              "C G7",
+              "C"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

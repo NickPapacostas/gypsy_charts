@@ -1,0 +1,63 @@
+{
+  "title": "Paquito",
+  "composer": "Django Reinhardt",
+  "key": "Em",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "tb1sxgXKFjw",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em",
+              "%",
+              "C7",
+              "%",
+              "B7",
+              "%",
+              "Em",
+              "B7"
+            ],
+            [
+              "Em",
+              "%",
+              "C7",
+              "%",
+              "B7",
+              "%",
+              "Em",
+              "E7"
+            ],
+            [
+              "Am",
+              "D7",
+              "Bm",
+              "Em",
+              "F#7",
+              "%",
+              "F#ø",
+              "B7"
+            ],
+            [
+              "Em",
+              "%",
+              "C7",
+              "%",
+              "B7",
+              "%",
+              "Em",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

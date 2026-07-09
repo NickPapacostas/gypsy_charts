@@ -1,0 +1,105 @@
+{
+  "title": "Night and Day",
+  "composer": "Cole Porter",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 200,
+      "channel": "guitar_improvisation",
+      "youtube_id": "HZqvOOvE-w0",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm6",
+              "A7",
+              "D",
+              "%"
+            ],
+            [
+              "Gm6",
+              "A7",
+              "D",
+              "%"
+            ],
+            [
+              "G#ø",
+              "Gm7",
+              "D/F#",
+              "F°"
+            ],
+            [
+              "Em7",
+              "A7",
+              "D",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F",
+              "%",
+              "D",
+              "%"
+            ],
+            [
+              "F",
+              "%",
+              "D",
+              "%"
+            ],
+            [
+              "G#ø",
+              "Gm7",
+              "D/F#",
+              "F°"
+            ],
+            [
+              "Em7",
+              "A7",
+              "D",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm6",
+              "A7",
+              "D",
+              "%"
+            ],
+            [
+              "Gm6",
+              "A7",
+              "D",
+              "%"
+            ],
+            [
+              "G#ø",
+              "Gm7",
+              "D/F#",
+              "F°"
+            ],
+            [
+              "Em7",
+              "A7",
+              "D",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

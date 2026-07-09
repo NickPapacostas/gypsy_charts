@@ -1,0 +1,68 @@
+{
+  "title": "J'attendrai",
+  "composer": "Dino Olivieri",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "VGnmnMGtdMc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "%",
+              "B7"
+            ],
+            [
+              "C",
+              "C/E Eb°",
+              "Dm",
+              "A7"
+            ],
+            [
+              "Dm",
+              "%",
+              "Dm7",
+              "G7"
+            ],
+            [
+              "Dm7",
+              "G7",
+              "C",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C7",
+              "%",
+              "F",
+              "Fm"
+            ],
+            [
+              "C",
+              "%",
+              "Dm7",
+              "G7"
+            ],
+            [
+              "C",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

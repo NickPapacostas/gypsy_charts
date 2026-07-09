@@ -1,0 +1,77 @@
+{
+  "title": "Margie",
+  "composer": "Davis / Conrad / Robinson",
+  "key": "F",
+  "form": "AB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 125,
+      "style_note": "Medium Swing · 1940/40/51 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F",
+              "%",
+              "% (F7)",
+              "F7"
+            ],
+            [
+              "Bb",
+              "%",
+              "Bbm",
+              "%"
+            ],
+            [
+              "F",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "G7",
+              "%",
+              "C7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F",
+              "%",
+              "% (F7)",
+              "F7"
+            ],
+            [
+              "Bb",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "F",
+              "%",
+              "%",
+              "D7"
+            ],
+            [
+              "Gm7",
+              "C7",
+              "F",
+              "C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "At The Jimmy's Bar",
+  "composer": "Philippe Brun",
+  "key": "C",
+  "form": "ABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 14,
+      "style_note": "Medium Swing · 1940 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "C Am",
+              "Dm7 G7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C Bb",
+              "Ab G",
+              "C Bb",
+              "Ab G"
+            ],
+            [
+              "C Bb",
+              "Ab G",
+              "1. C",
+              "%"
+            ],
+            [
+              "2. C",
+              "C E7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Am",
+              "E7",
+              "Am",
+              "E7"
+            ],
+            [
+              "Am",
+              "E7",
+              "Am",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C Bb",
+              "Ab G",
+              "C Bb",
+              "Ab G"
+            ],
+            [
+              "C Bb",
+              "Ab G",
+              "C",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Boléro",
+  "composer": "Django Reinhardt",
+  "key": "C",
+  "form": "AB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 30,
+      "style_note": "Bolero · 1937 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Aø",
+              "%",
+              "%",
+              "% (F)"
+            ],
+            [
+              "Gb/Bb (Gb7)",
+              "A (A7)",
+              "A7#11",
+              "C"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Db C",
+              "%",
+              "%",
+              "Db"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

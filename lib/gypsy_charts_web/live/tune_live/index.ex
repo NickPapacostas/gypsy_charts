@@ -112,5 +112,6 @@ defmodule GypsyChartsWeb.TuneLive.Index do
 
   defp channel_label("guitar_improvisation"), do: "Guitar Improv."
   defp channel_label("clement_reboul"), do: "C. Reboul"
+  defp channel_label("tgjc"), do: "TGJC"
   defp channel_label(other), do: other
 end

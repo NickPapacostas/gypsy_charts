@@ -1,0 +1,119 @@
+{
+  "title": "Wasso's Waltz",
+  "composer": "Wasso Grünholz",
+  "key": "Dm",
+  "form": "AAB AAB C AAB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 208,
+      "style_note": "Medium Swing · 2009 Rosenberg Trio - CD Seresta",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "Dm",
+              "Dm/C",
+              "Gm/Bb",
+              "A7"
+            ],
+            [
+              "Dm",
+              "C",
+              "Gm/Bb",
+              "Dm/A",
+              "Gm",
+              "Dm",
+              "E7",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Dm",
+              "D7",
+              "Gm",
+              "%",
+              "A7",
+              "%",
+              "Dm",
+              "A7"
+            ],
+            [
+              "Dm",
+              "D7",
+              "Gm",
+              "%",
+              "A7",
+              "%",
+              "Dm",
+              "C7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F",
+              "%",
+              "E7",
+              "%",
+              "F",
+              "F#dim",
+              "Gm",
+              "%"
+            ],
+            [
+              "Gm",
+              "Bb",
+              "F",
+              "F#dim",
+              "G7",
+              "C7",
+              "F",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "D",
+              "%",
+              "F#m",
+              "Bm",
+              "D",
+              "%",
+              "F#m",
+              "Bm"
+            ],
+            [
+              "Em",
+              "%",
+              "D",
+              "B7",
+              "E7",
+              "A7",
+              "D",
+              "A7"
+            ],
+            [
+              "F",
+              "F"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Swing 48",
+  "composer": "Django Reinhardt",
+  "key": "Gm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "py_62X39NHI",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "%",
+              "%",
+              "Cm",
+              "%",
+              "Gm",
+              "%"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "Gm",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

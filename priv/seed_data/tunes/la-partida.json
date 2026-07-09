@@ -1,0 +1,78 @@
+{
+  "title": "La Partida",
+  "composer": "Víctor Jara",
+  "key": "Am",
+  "form": null,
+  "aliases": [
+    "Quiero ser tu sombra"
+  ],
+  "charts": [
+    {
+      "bpm": 210,
+      "channel": "guitar_improvisation",
+      "youtube_id": "axJt6jvuWos",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "B7",
+              "E7",
+              "Am"
+            ],
+            [
+              "A7",
+              "Dm",
+              "Am E7",
+              "Am E7"
+            ],
+            [
+              "Am",
+              "B7",
+              "E7",
+              "Am"
+            ],
+            [
+              "A7",
+              "Dm",
+              "Am E7",
+              "Am"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "E7",
+              "Am",
+              "E7",
+              "Am"
+            ],
+            [
+              "A7",
+              "Dm",
+              "Am E7",
+              "Am"
+            ],
+            [
+              "E7",
+              "Am",
+              "E7",
+              "Am"
+            ],
+            [
+              "A7",
+              "Dm",
+              "Am E7",
+              "Am"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

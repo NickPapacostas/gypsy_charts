@@ -1,0 +1,90 @@
+{
+  "title": "Lover Man",
+  "composer": "Davis / Sherman / Ramirez",
+  "key": "G",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 117,
+      "style_note": "Medium Swing · 1947/47/49 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "N.C.",
+              "G",
+              "N.C.",
+              "C7 (C9#11)"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "G D7",
+              "G B7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Em7 A7",
+              "%",
+              "Am7 D7",
+              "%"
+            ],
+            [
+              "G7",
+              "C7",
+              "Eb7 D7",
+              "1. G F7"
+            ],
+            [
+              "2. G F#7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Bm Bmmaj7",
+              "Bm7 E7",
+              "A (Amaj7) E7",
+              "A (Amaj7)"
+            ],
+            [
+              "Am Ammaj7",
+              "Am7 D7",
+              "G",
+              "F#ø F7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Em7 A7",
+              "%",
+              "Am7 D7",
+              "%"
+            ],
+            [
+              "G7",
+              "C7",
+              "Eb7 D7",
+              "G F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

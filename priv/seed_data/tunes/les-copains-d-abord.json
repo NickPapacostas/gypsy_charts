@@ -1,0 +1,43 @@
+{
+  "title": "Les copains d'abord",
+  "composer": "Georges Brassens",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "7fYdQRbZhfk",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "D",
+              "%",
+              "%",
+              "%",
+              "E7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "G",
+              "%",
+              "F#7",
+              "%",
+              "Bm",
+              "E7 A7",
+              "D",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

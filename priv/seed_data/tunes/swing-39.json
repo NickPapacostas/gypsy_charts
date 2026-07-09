@@ -1,0 +1,122 @@
+{
+  "title": "Swing 39",
+  "composer": "Django Reinhardt",
+  "key": "Bb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "65wSPsYFsLg",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "Eb7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "G D7",
+              "G"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "D7",
+              "%",
+              "Eb7",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "Eb7 D7",
+              "Eb7 D7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "G D7",
+              "G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

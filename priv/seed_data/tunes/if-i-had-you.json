@@ -1,0 +1,81 @@
+{
+  "title": "If I Had You",
+  "composer": "Ted Shapiro",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 110,
+      "channel": "guitar_improvisation",
+      "youtube_id": "4ctNTFIGnJs",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "C7",
+              "F",
+              "Fm"
+            ],
+            [
+              "C/E Eb°",
+              "Dm7 G7",
+              "C A7",
+              "Dm7 G7"
+            ],
+            [
+              "C",
+              "C7",
+              "F",
+              "Fm"
+            ],
+            [
+              "C/E Eb°",
+              "Dm7 G7",
+              "C Fm",
+              "C B7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em",
+              "F#ø B7",
+              "Em",
+              "F#ø B7"
+            ],
+            [
+              "Em",
+              "F#ø B7",
+              "Em C#°",
+              "Dm7 G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "C7",
+              "F",
+              "Fm"
+            ],
+            [
+              "C/E Eb°",
+              "Dm7 G7",
+              "C Fm",
+              "C G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

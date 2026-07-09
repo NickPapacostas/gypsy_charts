@@ -1,0 +1,76 @@
+{
+  "title": "Billets Doux",
+  "composer": "Django Reinhardt",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 140,
+      "channel": "guitar_improvisation",
+      "youtube_id": "iz6b244pcAY",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "G/B Bb°",
+              "Am E7",
+              "Am7 D7"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "G/B Bb°",
+              "Am E7",
+              "Am7 D7"
+            ],
+            [
+              "Am7",
+              "D7",
+              "B7",
+              "E7"
+            ],
+            [
+              "C",
+              "C#°",
+              "G",
+              "E7"
+            ],
+            [
+              "A7",
+              "D7",
+              "G",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Undecided",
+  "composer": "Charlie Shavers",
+  "key": "Bb",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "HJKiMZPz8UQ",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "Eb7",
+              "%",
+              "C7",
+              "F7",
+              "Bb",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "Eb7",
+              "%",
+              "C7",
+              "F7",
+              "Bb",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Bb7",
+              "%",
+              "Eb",
+              "%",
+              "C7",
+              "%",
+              "F7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "Eb7",
+              "%",
+              "C7",
+              "F7",
+              "Bb",
+              "F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

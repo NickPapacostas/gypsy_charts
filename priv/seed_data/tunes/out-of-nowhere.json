@@ -1,0 +1,76 @@
+{
+  "title": "Out of nowhere",
+  "composer": "Johnny Green",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 110,
+      "channel": "guitar_improvisation",
+      "youtube_id": "c9Y-ybRN0Tc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "Eb7",
+              "%"
+            ],
+            [
+              "G",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Am",
+              "E7",
+              "Am",
+              "%"
+            ],
+            [
+              "Eb7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "Eb7",
+              "%"
+            ],
+            [
+              "G",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Am",
+              "E7",
+              "Am",
+              "Cm6"
+            ],
+            [
+              "G/B Bbdim",
+              "Am7 D7",
+              "G E7",
+              "Am7 D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

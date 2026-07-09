@@ -1,0 +1,111 @@
+{
+  "title": "Recado Bossa",
+  "composer": "Djalma Ferreira",
+  "key": "Dm",
+  "form": null,
+  "aliases": [
+    "Recado Bossa Nova",
+    "The Gift"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "qcOzjVwNv-s",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Dm",
+              "%",
+              "A7",
+              "%",
+              "Aø",
+              "D7",
+              "Gm",
+              "%"
+            ],
+            [
+              "Gm",
+              "C7",
+              "F",
+              "%",
+              "E7",
+              "%",
+              "A7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "Dm",
+              "%",
+              "A7",
+              "%",
+              "Aø",
+              "D7",
+              "Gm",
+              "%"
+            ],
+            [
+              "Gm",
+              "C7",
+              "F",
+              "%",
+              "Eb7",
+              "A7",
+              "Dm",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Aø",
+              "D7",
+              "Gm",
+              "%",
+              "E7",
+              "%",
+              "A7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "Dm",
+              "%",
+              "A7",
+              "%",
+              "Aø",
+              "D7",
+              "Gm",
+              "%"
+            ],
+            [
+              "Gm",
+              "C7",
+              "F",
+              "%",
+              "Eb7",
+              "A7",
+              "Dm",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

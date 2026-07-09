@@ -1,0 +1,42 @@
+{
+  "title": "Swinging In Springtime",
+  "composer": "Django Reinhardt",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 189,
+      "style_note": "Medium Swing · 1946/47(F) versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "%",
+              "%",
+              "Eb7"
+            ],
+            [
+              "Ab7 (Ab)",
+              "%",
+              "Eb",
+              "% (C7)"
+            ],
+            [
+              "Fm7",
+              "Bb7",
+              "Eb Bb7 (E7 on head)",
+              "Eb Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

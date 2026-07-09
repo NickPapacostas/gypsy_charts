@@ -1,0 +1,78 @@
+{
+  "title": "Dinah",
+  "composer": "Harry Akst",
+  "key": "G",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "JUltzcfHiEE",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "C9",
+              "G",
+              "G/B Bbdim",
+              "Am",
+              "D7",
+              "G",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "C9",
+              "G",
+              "G/B Bbdim",
+              "Am",
+              "D7",
+              "G",
+              "B7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Em",
+              "EmMaj7",
+              "Em7",
+              "Em6",
+              "Em",
+              "A7",
+              "Am",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "C9",
+              "G",
+              "G/B Bbdim",
+              "Am",
+              "D7",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

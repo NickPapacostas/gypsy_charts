@@ -1,0 +1,81 @@
+{
+  "title": "Minor Swing",
+  "composer": "Django Reinhardt / Stéphane Grappelli",
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "tRAThtQ-OTM",
+      "style_note": "1937 version",
+      "status": "ok",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "%",
+              "Dm",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "Dm",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "E7",
+              "Bb",
+              "Am",
+              "F7 E7"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "bpm": 170,
+      "channel": "clement_reboul",
+      "youtube_id": "60lTjmZoDjA",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "%",
+              "Dm",
+              "%",
+              "E7",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "Dm",
+              "%",
+              "Am",
+              "%",
+              "E7",
+              "%",
+              "Am",
+              "E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

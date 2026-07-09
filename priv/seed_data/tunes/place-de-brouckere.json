@@ -1,0 +1,99 @@
+{
+  "title": "Place de Brouckère",
+  "composer": "Django Reinhardt",
+  "key": "Bb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "mu1WWG2li9c",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb Eb7",
+              "Ab Db7",
+              "Gb F",
+              "Bb"
+            ],
+            [
+              "Bb Eb7",
+              "Ab Db7",
+              "Gb F",
+              "Bb"
+            ],
+            [
+              "Bb Eb7",
+              "Ab Db7",
+              "Gb F",
+              "Bb"
+            ],
+            [
+              "Bb Eb7",
+              "Ab Db7",
+              "Gb F",
+              "Bb"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "%",
+              "Bb7"
+            ],
+            [
+              "Eb7",
+              "%",
+              "Bb",
+              "Bb G7"
+            ],
+            [
+              "Cm7",
+              "F7",
+              "Bb F7",
+              "Bb F7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gb",
+              "%",
+              "Gb Bm6",
+              "Bm6"
+            ],
+            [
+              "Gb Bm6",
+              "Bm6",
+              "Gb/Bb A°",
+              "Db7 G7"
+            ],
+            [
+              "Gb",
+              "%",
+              "Gb Bm6",
+              "Bm6"
+            ],
+            [
+              "Gb F/A",
+              "F/A C7",
+              "F",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Quizás, Quizás, Quizás",
+  "composer": "Osvaldo Farrés",
+  "key": "Dm",
+  "form": null,
+  "aliases": [
+    "Perhaps, Perhaps, Perhaps"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "EVNR0YNJBt8",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm",
+              "Eø A7",
+              "Dm",
+              "Eø A7",
+              "Dm",
+              "Bb7 A7",
+              "Dm",
+              "A7"
+            ],
+            [
+              "Dm",
+              "Eø A7",
+              "Dm",
+              "Eø A7",
+              "Dm",
+              "Bb7 A7",
+              "Dm",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D",
+              "%",
+              "A7",
+              "%",
+              "D",
+              "A7"
+            ],
+            [
+              "Dm",
+              "Eø A7",
+              "Dm",
+              "Eø A7",
+              "Dm",
+              "Bb7 A7",
+              "Dm",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

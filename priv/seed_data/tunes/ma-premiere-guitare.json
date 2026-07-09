@@ -1,0 +1,81 @@
+{
+  "title": "Ma première guitare",
+  "composer": null,
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 120,
+      "channel": "guitar_improvisation",
+      "youtube_id": "uc7nl9ebNtA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "%",
+              "Am A7",
+              "Dm"
+            ],
+            [
+              "Bm7 E7",
+              "Bm7 E7",
+              "Bm7 E7",
+              "Am F7 E7"
+            ],
+            [
+              "Am",
+              "%",
+              "Am A7",
+              "Dm"
+            ],
+            [
+              "Bm7 E7",
+              "Bm7 E7",
+              "Bm7 E7",
+              "Am"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "A7",
+              "%",
+              "%",
+              "Dm"
+            ],
+            [
+              "B7",
+              "%",
+              "Bø",
+              "E7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "%",
+              "Am A7",
+              "Dm"
+            ],
+            [
+              "Bm7 E7",
+              "Bm7 E7",
+              "Bm7 E7",
+              "Am F7 E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

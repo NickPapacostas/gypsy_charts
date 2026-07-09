@@ -1,0 +1,77 @@
+{
+  "title": "Charleston",
+  "composer": "P.Johndon / Mack",
+  "key": "Bb",
+  "form": "AB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 37,
+      "style_note": "Medium Swing · 1937 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "D7",
+              "G7",
+              "%"
+            ],
+            [
+              "C7",
+              "F7",
+              "Bb",
+              "F7"
+            ],
+            [
+              "B",
+              "D7",
+              "G7",
+              "%"
+            ],
+            [
+              "Dm",
+              "A7",
+              "Dm",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Bb7",
+              "%",
+              "Eb",
+              "%"
+            ],
+            [
+              "Bb7",
+              "%",
+              "Eb",
+              "F7"
+            ],
+            [
+              "Bb",
+              "D7",
+              "G7",
+              "%"
+            ],
+            [
+              "C7",
+              "F7",
+              "Bb",
+              "F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Caravan",
+  "composer": "Juan Tizol",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 100,
+      "channel": "guitar_improvisation",
+      "youtube_id": "ePsGYNHCexc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C7 Db7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "C7",
+              "Fm",
+              "%"
+            ],
+            [
+              "C7 Db7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "C7",
+              "Fm",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F7",
+              "%",
+              "Bb7",
+              "%"
+            ],
+            [
+              "Eb7",
+              "%",
+              "Ab",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C7 Db7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "C7",
+              "Fm",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

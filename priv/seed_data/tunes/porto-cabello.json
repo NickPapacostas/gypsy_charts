@@ -1,0 +1,121 @@
+{
+  "title": "Porto Cabello",
+  "composer": "Django Reinhardt",
+  "key": "A",
+  "form": "AABACA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 154,
+      "style_note": "Medium Swing · 1947/47 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "A",
+              "A E7#5",
+              "A",
+              "A E7#5"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "A13",
+              "A7#11",
+              "A13",
+              "A7#11 (F7)"
+            ],
+            [
+              "Bb (Bb7)",
+              "Bb E7 (Bb7)",
+              "1. A",
+              "Gm",
+              "2. A",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Dmaj7",
+              "A7#5 (C#7)",
+              "Dmaj7",
+              "E7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C#7",
+              "D7",
+              "Eb7",
+              "E7"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "A",
+              "F#7",
+              "Bm",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "A",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "1. A",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "2. A",
+              "F#7"
+            ],
+            [
+              "Bm7",
+              "E7",
+              "A",
+              "A E7",
+              "Gm"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "A",
+              "A Bb7",
+              "A"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

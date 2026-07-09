@@ -1,0 +1,77 @@
+{
+  "title": "A Pretty Girl Is Like A Melody",
+  "composer": "Irving Berlin",
+  "key": "F",
+  "form": "AB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 6,
+      "style_note": "Medium Swing · 1940 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G7",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "F",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "F7",
+              "Bb",
+              "Bbm",
+              "F"
+            ],
+            [
+              "G7",
+              "%",
+              "C7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "G7",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "F",
+              "F7",
+              "Bb",
+              "%"
+            ],
+            [
+              "E7",
+              "A7",
+              "D7",
+              "Gm"
+            ],
+            [
+              "Bb Bbm",
+              "C7",
+              "F",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Blue Lou",
+  "composer": "Edgar Sampson",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 210,
+      "channel": "guitar_improvisation",
+      "youtube_id": "iO3HJnYvbKo",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gø",
+              "C7",
+              "Gø",
+              "C7"
+            ],
+            [
+              "F/A",
+              "Bb",
+              "G7",
+              "C7"
+            ],
+            [
+              "Gø",
+              "C7",
+              "Gø",
+              "C7"
+            ],
+            [
+              "F/A",
+              "Bb",
+              "G7 C7",
+              "F"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "C#dim",
+              "Dm7",
+              "G7"
+            ],
+            [
+              "C",
+              "C#dim",
+              "Dm7 G7",
+              "C7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gø",
+              "C7",
+              "Gø",
+              "C7"
+            ],
+            [
+              "F/A",
+              "Bb",
+              "G7 C7",
+              "F"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

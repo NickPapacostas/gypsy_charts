@@ -1,0 +1,93 @@
+{
+  "title": "C'est Si Bon",
+  "composer": "Henri Betti",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 120,
+      "channel": "guitar_improvisation",
+      "youtube_id": "eu3C6VAkIIU",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am7",
+              "D7",
+              "G",
+              "G/B Bbdim"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G",
+              "%"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G",
+              "G/B Bbdim"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G",
+              "G Bb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "Fm7 Bb7",
+              "Eb",
+              "%"
+            ],
+            [
+              "Em7",
+              "A7",
+              "Am7",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am7",
+              "D7",
+              "G",
+              "G/B Bbdim"
+            ],
+            [
+              "Am7",
+              "D7",
+              "Bø",
+              "E7"
+            ],
+            [
+              "Am",
+              "Cm6",
+              "G",
+              "%"
+            ],
+            [
+              "Bbm7 Eb7",
+              "Am7 D7",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

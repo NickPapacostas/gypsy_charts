@@ -1,0 +1,43 @@
+{
+  "title": "Blues en mineur",
+  "composer": "Django Reinhardt",
+  "key": "Gm",
+  "form": null,
+  "aliases": [
+    "G minor blues"
+  ],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "d12dkVlCbPA",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm6",
+              "%",
+              "%",
+              "(G7)"
+            ],
+            [
+              "Cm6",
+              "%",
+              "Gm6",
+              "%"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "Gm6",
+              "Eb7 D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

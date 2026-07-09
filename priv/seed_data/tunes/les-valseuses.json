@@ -1,0 +1,63 @@
+{
+  "title": "Les Valseuses",
+  "composer": null,
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "OwXgutr-Ri4",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C G7#5",
+              "C G7#5",
+              "C D#dim Dm",
+              "Em A7",
+              "Dm G7",
+              "Em A7",
+              "Dm G7",
+              "C G7#5"
+            ],
+            [
+              "C G7#5",
+              "C G7#5",
+              "C D#dim Dm",
+              "Em A7",
+              "Dm G7",
+              "Em A7",
+              "Dm G7",
+              "C"
+            ],
+            [
+              "Gm C7",
+              "Gm C7",
+              "Gm C7",
+              "F",
+              "Am D7",
+              "Am D7",
+              "Am D7",
+              "Dm G7"
+            ],
+            [
+              "C G7#5",
+              "C G7#5",
+              "C D#dim Dm",
+              "Em A7",
+              "Dm G7",
+              "Em A7",
+              "Dm G7",
+              "C"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

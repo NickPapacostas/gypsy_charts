@@ -1,0 +1,63 @@
+{
+  "title": "Shine",
+  "composer": "Ford Dabney",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "OWryqUBTJ3o",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "Dm",
+              "G7",
+              "C",
+              "%",
+              "Dm",
+              "G7"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "%",
+              "D7",
+              "%",
+              "Dm",
+              "G7"
+            ],
+            [
+              "C",
+              "%",
+              "Dm",
+              "G7",
+              "E7",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "F",
+              "Fm",
+              "C",
+              "A7",
+              "Dm",
+              "G7",
+              "C",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

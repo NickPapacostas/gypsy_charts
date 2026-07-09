@@ -1,0 +1,46 @@
+{
+  "title": "Les Yeux Noirs",
+  "composer": "Traditional (Florian Hermann)",
+  "key": "Dm",
+  "form": null,
+  "aliases": [
+    "Dark Eyes",
+    "Otchi Tchornya"
+  ],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "clement_reboul",
+      "youtube_id": "LxnGLkO8Hcc",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "A7",
+              "%",
+              "Dm",
+              "%",
+              "A7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Gm",
+              "%",
+              "Dm",
+              "%",
+              "A7",
+              "%",
+              "Dm",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

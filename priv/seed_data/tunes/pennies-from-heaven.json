@@ -1,0 +1,77 @@
+{
+  "title": "Pennies From Heaven",
+  "composer": "Johnston / Burke",
+  "key": "F",
+  "form": "AB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 149,
+      "style_note": "Medium Swing · 1937 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F",
+              "F/A Abdim",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "F",
+              "F/A Abdim",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "G7",
+              "%",
+              "C7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F",
+              "F/A Abdim",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Bb",
+              "Bbm",
+              "F",
+              "D7"
+            ],
+            [
+              "Gm7",
+              "Bbm/Db (C7) C7",
+              "F",
+              "C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

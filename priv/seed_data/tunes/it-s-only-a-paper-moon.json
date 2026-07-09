@@ -1,0 +1,81 @@
+{
+  "title": "It's Only a Paper Moon",
+  "composer": "Harold Arlen",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 150,
+      "channel": "guitar_improvisation",
+      "youtube_id": "dY7B4fC-qLM",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "Am7",
+              "D7",
+              "G"
+            ],
+            [
+              "G7",
+              "C C#dim",
+              "D7",
+              "G D7"
+            ],
+            [
+              "G",
+              "Am7",
+              "D7",
+              "G"
+            ],
+            [
+              "G7",
+              "C C#dim",
+              "D7",
+              "G G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C C#dim",
+              "G",
+              "D7",
+              "G7"
+            ],
+            [
+              "C C#dim",
+              "G",
+              "A7",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "Am7",
+              "D7",
+              "G"
+            ],
+            [
+              "G7",
+              "C C#dim",
+              "D7",
+              "G D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "For Sentimental Reasons",
+  "composer": "William Best",
+  "key": "Eb",
+  "form": null,
+  "aliases": [
+    "(I Love You) For Sentimental Reasons"
+  ],
+  "charts": [
+    {
+      "bpm": 70,
+      "channel": "guitar_improvisation",
+      "youtube_id": "OGb3WJFS-W8",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb Cm7",
+              "Fm7 Bb7",
+              "Eb Cm7",
+              "Fm7 Bb7"
+            ],
+            [
+              "Eb Cm7",
+              "Fm7 Bb7",
+              "Eb Cm7",
+              "Fm7 Bb7"
+            ],
+            [
+              "Eb Cm7",
+              "Fm7 Bb7",
+              "Eb Cm7",
+              "Fm7 Bb7"
+            ],
+            [
+              "Eb Cm7",
+              "Fm7 Bb7",
+              "Eb Abm Bb7",
+              "Eb Eb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ab A°",
+              "Eb C7",
+              "Fm7 Bb7",
+              "Eb"
+            ],
+            [
+              "Dø G7",
+              "Cm",
+              "F7",
+              "Bb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb Cm7",
+              "Fm7 Bb7",
+              "Eb Cm7",
+              "Fm7 Bb7"
+            ],
+            [
+              "Eb Cm7",
+              "Fm7 Bb7",
+              "Eb Abm Bb7",
+              "Eb Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

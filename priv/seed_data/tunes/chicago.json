@@ -1,0 +1,78 @@
+{
+  "title": "Chicago",
+  "composer": "Fred Fisher",
+  "key": "F",
+  "form": null,
+  "aliases": [
+    "That Toddling Town"
+  ],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "FvCM33XFXn0",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "F",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "C7",
+              "%",
+              "F",
+              "%"
+            ],
+            [
+              "F",
+              "%",
+              "G7",
+              "%"
+            ],
+            [
+              "C7",
+              "%",
+              "F Ab°",
+              "Gm7 C7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "Dm",
+              "D7"
+            ],
+            [
+              "Gm",
+              "Ab°",
+              "F/A",
+              "D7"
+            ],
+            [
+              "G7",
+              "C7",
+              "F Ab°",
+              "Gm7 C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

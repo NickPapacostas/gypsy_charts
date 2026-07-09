@@ -1,0 +1,73 @@
+{
+  "title": "Vendredi 13",
+  "composer": "Django Reinhardt",
+  "key": "Dm",
+  "form": "ABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 203,
+      "style_note": "Medium Swing · 1940/47 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Dm A7/E",
+              "Dm/F Gm6",
+              "Dm/F A7/E",
+              "Dm A7"
+            ],
+            [
+              "Dm A7/E",
+              "Dm/F Gm6",
+              "Dm/F A7/E",
+              "1. Dm A7"
+            ],
+            [
+              "2. Dm"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "D7",
+              "%",
+              "G7",
+              "%"
+            ],
+            [
+              "C7",
+              "%",
+              "F",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Dm A7/E",
+              "Dm/F Gm6",
+              "Dm/F A7/E",
+              "Dm A7"
+            ],
+            [
+              "Dm A7/E",
+              "Dm/F Gm6",
+              "Dm/F A7/E",
+              "Dm A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

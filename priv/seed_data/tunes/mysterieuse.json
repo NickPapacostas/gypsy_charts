@@ -1,0 +1,133 @@
+{
+  "title": "Mystérieuse",
+  "composer": "Django Reinhardt",
+  "key": "Em",
+  "form": "ABACAB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "8eUcSK1MX-w",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Em",
+              "%",
+              "F#7",
+              "%",
+              "F#ø",
+              "B7",
+              "Em",
+              "%"
+            ],
+            [
+              "Em",
+              "%",
+              "D7",
+              "G",
+              "F",
+              "B7",
+              "Em",
+              "%"
+            ],
+            [
+              "B7",
+              "%",
+              "Em",
+              "%",
+              "F#7",
+              "%",
+              "B7",
+              "%"
+            ],
+            [
+              "Em",
+              "%",
+              "F#7",
+              "%",
+              "F#ø",
+              "B7",
+              "Em",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Em",
+              "D",
+              "G",
+              "F",
+              "Em",
+              "B7",
+              "Em",
+              "%"
+            ],
+            [
+              "Em",
+              "D",
+              "G",
+              "F",
+              "Em",
+              "B7",
+              "Em",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "E",
+              "E7/D",
+              "A/C#",
+              "Am/C",
+              "E",
+              "A",
+              "E",
+              "B7"
+            ],
+            [
+              "E",
+              "E7/D",
+              "A/C#",
+              "Am/C",
+              "E",
+              "A",
+              "E",
+              "%"
+            ],
+            [
+              "G#7",
+              "%",
+              "C#m",
+              "%",
+              "F#7",
+              "%",
+              "B7",
+              "%"
+            ],
+            [
+              "E",
+              "E7/D",
+              "A/C#",
+              "Am/C",
+              "E",
+              "B7",
+              "E",
+              "B7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

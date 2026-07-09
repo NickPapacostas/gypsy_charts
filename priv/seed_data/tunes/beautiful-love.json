@@ -1,0 +1,63 @@
+{
+  "title": "Beautiful Love",
+  "composer": "Victor Young",
+  "key": "Dm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "pIqMAORK9YM",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eø",
+              "A7",
+              "Dm",
+              "%",
+              "Gm",
+              "C7",
+              "F",
+              "Eø A7"
+            ],
+            [
+              "Dm",
+              "Gm",
+              "Bb7",
+              "A7",
+              "Dm",
+              "G7",
+              "Eø",
+              "A7"
+            ],
+            [
+              "Eø",
+              "A7",
+              "Dm",
+              "%",
+              "Gm",
+              "C7",
+              "F",
+              "Eø A7"
+            ],
+            [
+              "Dm",
+              "Gm",
+              "Bb7",
+              "A7",
+              "Dm",
+              "Bb7 A7",
+              "Dm",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

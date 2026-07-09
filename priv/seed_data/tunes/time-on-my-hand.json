@@ -1,0 +1,74 @@
+{
+  "title": "Time On My Hand",
+  "composer": "Youmans / Adamson / Gordon",
+  "key": "F",
+  "form": "ABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 195,
+      "style_note": "Ballad · 1939 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Gm",
+              "Gm C7",
+              "1. F Abdim (F#dim)",
+              "Gm7 C7"
+            ],
+            [
+              "2. A7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "D7",
+              "%",
+              "G7",
+              "C7 G#dim"
+            ],
+            [
+              "F/A",
+              "Abdim",
+              "Gm7",
+              "C7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F",
+              "%",
+              "Cm/Eb (Aø)",
+              "D7"
+            ],
+            [
+              "G7",
+              "C7",
+              "F C7",
+              "F C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

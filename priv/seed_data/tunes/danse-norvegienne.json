@@ -1,0 +1,41 @@
+{
+  "title": "Danse Norvégienne",
+  "composer": "Django Reinhardt",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 75,
+      "channel": "guitar_improvisation",
+      "youtube_id": "kmAey_nmZ6k",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "D Gm",
+              "D Gm",
+              "D Bm",
+              "Em7 A7"
+            ],
+            [
+              "B7b9",
+              "Em6 A7",
+              "B7b9",
+              "Em6 A7"
+            ],
+            [
+              "D D7",
+              "G Gm/Bb",
+              "D/A Bm",
+              "Em7 A7 D"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

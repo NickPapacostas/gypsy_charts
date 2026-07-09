@@ -1,8 +1,10 @@
 defmodule GypsyCharts.Catalog.Loader do
   @moduledoc """
-  Loads the chart catalog from `priv/seed_data/charts.json` into
-  `:persistent_term` at application start. The dataset is tiny (~300 KB) and
-  read-only, so we keep it entirely in memory — no database required.
+  Loads the chart catalog from `priv/seed_data/tunes/*.json` (one file per
+  tune, filename = slug) into `:persistent_term` at application start. The
+  dataset is tiny and read-only, so we keep it entirely in memory — no
+  database required. To add or edit a tune, edit its file and restart (or
+  call `load!/0`).
   """
 
   alias GypsyCharts.Catalog.{Tune, Chart}
@@ -10,14 +12,13 @@ defmodule GypsyCharts.Catalog.Loader do
 
   @key {__MODULE__, :catalog}
 
-  @doc "Read the JSON file and store the built catalog in :persistent_term."
+  @doc "Read the per-tune JSON files and store the built catalog in :persistent_term."
   def load! do
-    path = Application.app_dir(:gypsy_charts, "priv/seed_data/charts.json")
-    data = path |> File.read!() |> Jason.decode!()
+    dir = Application.app_dir(:gypsy_charts, "priv/seed_data/tunes")
 
     tunes =
-      data["tunes"]
-      |> Enum.map(&build_tune/1)
+      Path.wildcard(Path.join(dir, "*.json"))
+      |> Enum.map(fn path -> path |> File.read!() |> Jason.decode!() |> build_tune() end)
       |> Enum.sort_by(&String.downcase(&1.title))
 
     by_slug = Map.new(tunes, &{&1.slug, &1})
@@ -62,11 +63,11 @@ defmodule GypsyCharts.Catalog.Loader do
     yid = c["youtube_id"]
 
     %Chart{
-      id: yid,
+      id: yid || "#{c["channel"]}-p#{c["page"]}",
       bpm: c["bpm"],
       channel: c["channel"],
       youtube_id: yid,
-      thumbnail_url: "https://i.ytimg.com/vi/#{yid}/maxresdefault.jpg",
+      thumbnail_url: yid && "https://i.ytimg.com/vi/#{yid}/maxresdefault.jpg",
       style_note: c["style_note"],
       status: c["status"] || "ok",
       sections: c["sections"] || []

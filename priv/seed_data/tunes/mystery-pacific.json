@@ -1,0 +1,74 @@
+{
+  "title": "Mystery Pacific",
+  "composer": "Django Reinhardt",
+  "key": "C",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 135,
+      "style_note": "Up Tempo Swing · 1937 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "% (Bb7)",
+              "A7"
+            ],
+            [
+              "D7",
+              "G7",
+              "1. C",
+              "G7"
+            ],
+            [
+              "2. C",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "E7",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "G7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "% (Bb7)",
+              "A7"
+            ],
+            [
+              "D7",
+              "G7",
+              "C",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

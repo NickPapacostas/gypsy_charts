@@ -1,0 +1,35 @@
+{
+  "title": "Duke and Dukie",
+  "composer": null,
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "DffvxyBWazc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "C°",
+              "%"
+            ],
+            [
+              "Dø",
+              "%",
+              "C",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Are You In The Mood",
+  "composer": "Django Reinhardt",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 100,
+      "channel": "guitar_improvisation",
+      "youtube_id": "KWcdlsdtD3k",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "A9 D7#5",
+              "%",
+              "G D7",
+              "G"
+            ],
+            [
+              "A9 D7#5",
+              "%",
+              "G D7",
+              "B7"
+            ],
+            [
+              "C Cm",
+              "%",
+              "G F#7",
+              "B7 E7"
+            ],
+            [
+              "A9 D7#5",
+              "%",
+              "G D7",
+              "G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

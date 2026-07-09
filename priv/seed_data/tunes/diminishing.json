@@ -1,0 +1,81 @@
+{
+  "title": "Diminishing",
+  "composer": "Django Reinhardt",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 130,
+      "channel": "guitar_improvisation",
+      "youtube_id": "FeiqH2ddPDA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "D7#5",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Db7 9",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "D7#5",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Db7 9",
+              "%",
+              "C",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gb Db7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "%",
+              "Gb G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "D7#5",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Db7 9",
+              "%",
+              "C",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Mabel",
+  "composer": null,
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "bTax-yBO4S4",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C Cdim",
+              "Cdim",
+              "G7",
+              "C"
+            ],
+            [
+              "C Cdim",
+              "Cdim",
+              "G7",
+              "C"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "Db",
+              "C",
+              "Bb"
+            ],
+            [
+              "C",
+              "Db",
+              "C stop",
+              "n.c."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

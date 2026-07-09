@@ -1,0 +1,81 @@
+{
+  "title": "Speevy",
+  "composer": null,
+  "key": "A",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 200,
+      "channel": "guitar_improvisation",
+      "youtube_id": "LVjX1U_u33o",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "A13",
+              "% G#13",
+              "A13",
+              "% G#13"
+            ],
+            [
+              "A13 C13",
+              "B13 Bb13",
+              "F",
+              "A7 G#13"
+            ],
+            [
+              "A13",
+              "% G#13",
+              "A13",
+              "% G#13"
+            ],
+            [
+              "A13 C13",
+              "B13 Bb13",
+              "D",
+              "% C#13"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "D13",
+              "% C#13",
+              "D7",
+              "%"
+            ],
+            [
+              "G",
+              "%",
+              "Gm6",
+              "% G#13"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "A13",
+              "% G#13",
+              "A13",
+              "% G#13"
+            ],
+            [
+              "A13 C13",
+              "B13 Bb13",
+              "D",
+              "% G#13"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

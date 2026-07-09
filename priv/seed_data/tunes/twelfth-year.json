@@ -1,0 +1,63 @@
+{
+  "title": "Twelfth Year",
+  "composer": "Django Reinhardt",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 199,
+      "style_note": "Medium Swing · 1939 version · intro 4x",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "Dm C",
+              "Bb A",
+              "Gm Dm",
+              "A7 Dm"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "D",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D",
+              "%"
+            ],
+            [
+              "B7",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "1. D N.C.",
+              "N.C."
+            ],
+            [
+              "2. D",
+              "D A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -161,18 +161,14 @@ defmodule GypsyChartsWeb.TuneLive.Show do
             Section {section["label"]}
           </div>
           <div class="grid-wrap overflow-hidden">
-            <div :for={row <- section["rows"]} class="grid" style={grid_cols(length(row))}>
-              <div
-                :for={bar <- row}
-                class="grid-cell flex min-h-14 flex-wrap items-center justify-center gap-x-2 px-1 py-2"
-              >
-                <.cell :for={cell <- Chords.render_bar(bar, @opts)} cell={cell} />
-              </div>
+            <div :for={row <- section["rows"]} class="grid" style={grid_cols(section_cols(section))}>
+              <.bar_cell :for={bar <- row} bar={bar} opts={@opts} />
             </div>
           </div>
         </section>
 
         <a
+          :if={@chart.youtube_id}
           href={Chart.youtube_url(@chart)}
           target="_blank"
           rel="noopener"
@@ -188,7 +184,7 @@ defmodule GypsyChartsWeb.TuneLive.Show do
         </a>
 
         <p class="tlabel mt-3 !tracking-normal !normal-case">
-          Source: {channel_label(@chart.channel)} · CC BY-NC-ND · chords transcribed, not redistributed
+          {source_line(@chart)}
         </p>
       </div>
 
@@ -210,9 +206,9 @@ defmodule GypsyChartsWeb.TuneLive.Show do
       )
 
     ~H"""
-    <div class="fixed inset-0 z-30">
-      <div class="absolute inset-0 bg-black/10" phx-click="close_panel"></div>
-      <div class="absolute inset-x-0 bottom-0 mx-auto max-w-3xl rounded-t-xl border border-[color:var(--line)] bg-[color:var(--paper-panel)] p-4 shadow-2xl">
+    <div class="fixed inset-0 z-30 xl:pointer-events-none">
+      <div class="absolute inset-0 bg-black/10 xl:hidden" phx-click="close_panel"></div>
+      <div class="crop absolute left-0 right-0 bottom-0 mx-auto max-w-3xl rounded-t-xl border border-[color:var(--line)] bg-[color:var(--paper-panel)] p-4 shadow-2xl xl:pointer-events-auto xl:left-[min(calc(50%+25.5rem),calc(100vw-23.5rem))] xl:right-auto xl:bottom-auto xl:top-24 xl:mx-0 xl:w-[22rem] xl:max-w-none xl:rounded-sm xl:shadow-lg">
         <div class="mb-3 flex items-center justify-between">
           <div class="flex items-center gap-3">
             <span class="font-serif text-2xl font-semibold text-[color:var(--ink)]">{@chord}</span>
@@ -236,7 +232,7 @@ defmodule GypsyChartsWeb.TuneLive.Show do
           </button>
         </div>
 
-        <div class="max-h-[42vh] overflow-y-auto">
+        <div class="max-h-[42vh] overflow-y-auto xl:max-h-[70vh]">
           <div :if={@panel == :voicings}>
             <div :if={@voicings == []} class="tlabel py-8 text-center">No voicing for {@chord} yet</div>
             <ul class="flex flex-wrap gap-4">
@@ -266,7 +262,34 @@ defmodule GypsyChartsWeb.TuneLive.Show do
 
   # --- chord grid cells ---
 
+  # A bar with exactly one chord makes the WHOLE cell the tap target; bars
+  # with several chords give each chord its own generous boxed target.
+  attr :bar, :string, required: true
+  attr :opts, :list, required: true
+
+  defp bar_cell(assigns) do
+    cells = Chords.render_bar(assigns.bar, assigns.opts)
+    chords = Enum.filter(cells, &(&1.kind == :chord))
+    solo = match?([_], chords)
+
+    assigns = assign(assigns, cells: cells, solo: solo, solo_chord: List.first(chords))
+
+    ~H"""
+    <div
+      class={[
+        "grid-cell flex min-h-14 flex-wrap items-center justify-center gap-x-1 px-1 py-2",
+        @solo && "cursor-pointer transition hover:bg-[color:var(--chip-green)]/40"
+      ]}
+      phx-click={@solo && "tap_chord"}
+      phx-value-chord={@solo && @solo_chord.canonical}
+    >
+      <.cell :for={cell <- @cells} cell={cell} solo={@solo} />
+    </div>
+    """
+  end
+
   attr :cell, :map, required: true
+  attr :solo, :boolean, default: false
 
   defp cell(%{cell: %{kind: :repeat}} = assigns) do
     ~H"""
@@ -280,12 +303,18 @@ defmodule GypsyChartsWeb.TuneLive.Show do
     """
   end
 
+  defp cell(%{cell: %{kind: :chord}, solo: true} = assigns) do
+    ~H"""
+    <span class="text-lg font-medium leading-none text-[color:var(--ink)]">{@cell.display}</span>
+    """
+  end
+
   defp cell(%{cell: %{kind: :chord}} = assigns) do
     ~H"""
     <button
       phx-click="tap_chord"
       phx-value-chord={@cell.canonical}
-      class="rounded text-lg font-medium leading-none text-[color:var(--ink)] transition hover:text-[color:var(--sage)]"
+      class="rounded border border-transparent px-1.5 py-1.5 text-lg font-medium leading-none text-[color:var(--ink)] transition hover:border-[color:var(--line)] hover:bg-[color:var(--chip-green)]/40"
     >
       {@cell.display}
     </button>
@@ -304,6 +333,12 @@ defmodule GypsyChartsWeb.TuneLive.Show do
   defp composers(composer), do: String.split(composer, ~r"\s*/\s*", trim: true)
 
   defp grid_cols(n), do: "grid-template-columns: repeat(#{n}, minmax(0, 1fr))"
+
+  # rows render against the section's widest row, so a short trailing row
+  # (e.g. Brazil's 9th bar) keeps normal bar width instead of stretching
+  defp section_cols(section) do
+    section["rows"] |> Enum.map(&length/1) |> Enum.max(fn -> 1 end)
+  end
 
   defp chart_label(chart) do
     [chart.bpm && "#{chart.bpm} bpm", chart.style_note, channel_label(chart.channel)]
@@ -325,5 +360,15 @@ defmodule GypsyChartsWeb.TuneLive.Show do
 
   defp channel_label("guitar_improvisation"), do: "Guitar Improvisation"
   defp channel_label("clement_reboul"), do: "Clément Reboul"
+  defp channel_label("tgjc"), do: "TGJC"
   defp channel_label(other), do: other
+
+  defp source_line(%{channel: "tgjc"}),
+    do:
+      "Source: The Transcribed Gypsy Jazz Chordbook (Martin Gioani & community) · " <>
+        "transcribed from Django recordings · chords transcribed, not redistributed"
+
+  defp source_line(chart),
+    do:
+      "Source: #{channel_label(chart.channel)} · CC BY-NC-ND · chords transcribed, not redistributed"
 end

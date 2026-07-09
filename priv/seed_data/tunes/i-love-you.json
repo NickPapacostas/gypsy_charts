@@ -1,0 +1,76 @@
+{
+  "title": "I Love You",
+  "composer": "Cole Porter",
+  "key": "F",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 200,
+      "channel": "guitar_improvisation",
+      "youtube_id": "3SsahUUJTlA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "F",
+              "%",
+              "C7",
+              "F"
+            ],
+            [
+              "F/A",
+              "Ab°",
+              "Gm",
+              "D7"
+            ],
+            [
+              "Gm",
+              "%",
+              "D7",
+              "Gm"
+            ],
+            [
+              "Gm7",
+              "C7",
+              "F Ab°",
+              "Gm7 C7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F",
+              "%",
+              "C7",
+              "F"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Bb",
+              "B°",
+              "F",
+              "D7"
+            ],
+            [
+              "Gm7",
+              "C7",
+              "F",
+              "C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Take the \"A\" Train",
+  "composer": "Billy Strayhorn",
+  "key": "C",
+  "form": null,
+  "aliases": [
+    "Take the A Train"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "-WnxmB4yhWc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "D7b5",
+              "%",
+              "Dm",
+              "G7",
+              "C",
+              "G7"
+            ],
+            [
+              "C",
+              "%",
+              "D7b5",
+              "%",
+              "Dm",
+              "G7",
+              "C",
+              "C7"
+            ],
+            [
+              "F",
+              "%",
+              "%",
+              "%",
+              "D7",
+              "%",
+              "Dm",
+              "G7"
+            ],
+            [
+              "C",
+              "%",
+              "D7b5",
+              "%",
+              "Dm",
+              "G7",
+              "C",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

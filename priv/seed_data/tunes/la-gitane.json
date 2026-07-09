@@ -1,0 +1,105 @@
+{
+  "title": "La Gitane",
+  "composer": null,
+  "key": "Dm",
+  "form": "AABA'CA'",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 200,
+      "channel": "guitar_improvisation",
+      "youtube_id": "VAQAylEJvs0",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "Dm",
+              "%",
+              "%",
+              "Gm"
+            ],
+            [
+              "A7",
+              "%",
+              "%",
+              "Dm A7"
+            ],
+            [
+              "Dm",
+              "%",
+              "D7",
+              "Gm"
+            ],
+            [
+              "Eb *",
+              "Dm",
+              "E7 A7",
+              "Dm stop"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Eø A7",
+              "Dm",
+              "Eø A7",
+              "Dm"
+            ],
+            [
+              "Eb",
+              "Dm",
+              "E7",
+              "A7"
+            ],
+            [
+              "Eø A7",
+              "Dm",
+              "Eø A7",
+              "Dm"
+            ],
+            [
+              "Eb",
+              "Dm",
+              "Eø A7",
+              "Dm stop"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "D",
+              "D° D",
+              "D/F# F°",
+              "A7"
+            ],
+            [
+              "A7",
+              "%",
+              "%",
+              "D° D"
+            ],
+            [
+              "D",
+              "D° D",
+              "F#ø B7",
+              "Em"
+            ],
+            [
+              "Eø",
+              "D Bm",
+              "Em7 A7",
+              "D stop"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

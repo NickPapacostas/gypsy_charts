@@ -1,0 +1,76 @@
+{
+  "title": "Joseph Joseph",
+  "composer": "Sammy Cahn",
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 200,
+      "channel": "guitar_improvisation",
+      "youtube_id": "BqG2O17rkKc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "Am",
+              "E7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "Dm",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Swing Gitan",
+  "composer": "Django Reinhardt",
+  "key": "Gm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 210,
+      "channel": "guitar_improvisation",
+      "youtube_id": "snroFNokFZE",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "Gm",
+              "%"
+            ],
+            [
+              "Ab",
+              "%",
+              "Gm",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "Gm",
+              "%"
+            ],
+            [
+              "Ab",
+              "%",
+              "Gm",
+              "%"
+            ],
+            [
+              "A7",
+              "D7",
+              "Gm",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

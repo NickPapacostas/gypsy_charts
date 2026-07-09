@@ -1,0 +1,93 @@
+{
+  "title": "Mire Pral",
+  "composer": "Django Reinhardt",
+  "key": "Gm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 240,
+      "channel": "guitar_improvisation",
+      "youtube_id": "UhSAIMEPCOg",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "D7"
+            ],
+            [
+              "Gm",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "Gm",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Eb7",
+              "%",
+              "Ab",
+              "%"
+            ],
+            [
+              "Eb7",
+              "%",
+              "Aø",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "Gm",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

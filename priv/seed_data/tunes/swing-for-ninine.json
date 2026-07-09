@@ -1,0 +1,81 @@
+{
+  "title": "Swing for Ninine",
+  "composer": null,
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 220,
+      "channel": "guitar_improvisation",
+      "youtube_id": "x2x4RQ1rsQA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "E7"
+            ],
+            [
+              "Am",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "E7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

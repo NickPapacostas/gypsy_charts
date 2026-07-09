@@ -1,0 +1,86 @@
+{
+  "title": "L'hymne à l'amour",
+  "composer": "Marguerite Monnot",
+  "key": "Eb",
+  "form": "AAB",
+  "aliases": [
+    "Hymn to Love"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "G6MT6W90lGM",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Eb G7",
+              "Cm",
+              "Fm Fm/Eb",
+              "Bb Bb7",
+              "Eb Eb7",
+              "Ab Abm",
+              "Eb E°",
+              "F7 Bb7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Eb G7",
+              "Cm",
+              "Fm Fm/Eb",
+              "Bb Bb7",
+              "Eb Eb7",
+              "Ab Abm",
+              "Eb E°",
+              "F7 Bb7 Eb"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Cm G7 Cm",
+              "Cm G7 Cm",
+              "Ab G7",
+              "Eb Bb7 Eb",
+              "Eb Bb7 Eb",
+              "D7 G7",
+              "Cm G7 Cm",
+              "Cm G7 Cm"
+            ],
+            [
+              "Ab G7",
+              "Fm Bb7 Eb",
+              "Dø G7 Cm",
+              "Ab G7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Eb G7",
+              "Cm",
+              "Fm Fm/Eb",
+              "Bb Bb7",
+              "Eb Eb7",
+              "Ab Abm",
+              "Eb E°",
+              "F7 Bb7 Eb"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "I'll See You In My Dreams",
+  "composer": "Isham Jones",
+  "key": "Bb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 170,
+      "channel": "guitar_improvisation",
+      "youtube_id": "EmgK9l26c70",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "Bbm6",
+              "%"
+            ],
+            [
+              "F",
+              "(E7)",
+              "%",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "G7",
+              "%",
+              "C7",
+              "C7 F7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "Bbm6",
+              "%"
+            ],
+            [
+              "F",
+              "(E7)",
+              "%",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "A7",
+              "Dm"
+            ],
+            [
+              "Bb B°",
+              "F/C C7",
+              "F",
+              "F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

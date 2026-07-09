@@ -1,0 +1,65 @@
+{
+  "title": "Three Little Words",
+  "composer": "Ruby / Kalmar",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 194,
+      "style_note": "Medium Swing · 1938 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "%",
+              "Eb"
+            ],
+            [
+              "G7",
+              "%",
+              "G7 G7/G",
+              "G7/F# G7/F"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "C7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "F",
+              "%",
+              "Ab (Fm) D7 (Fm)",
+              "G7 (D7 G7)"
+            ],
+            [
+              "C",
+              "%",
+              "%",
+              "Eb"
+            ],
+            [
+              "G7",
+              "%",
+              "C",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

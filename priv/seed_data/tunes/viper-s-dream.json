@@ -1,0 +1,41 @@
+{
+  "title": "Viper's Dream",
+  "composer": "Fletcher Allen / Mezz Mezzrow",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 150,
+      "channel": "guitar_improvisation",
+      "youtube_id": "eHnhRS1pAe8",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "%",
+              "C7"
+            ],
+            [
+              "F",
+              "Fm",
+              "C",
+              "C Eb°"
+            ],
+            [
+              "G7",
+              "%",
+              "C",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Où Es-Tu Mon Amour",
+  "composer": "Django Reinhardt",
+  "key": "Am",
+  "form": null,
+  "aliases": [
+    "Où Es-Tu Mon Amour ?"
+  ],
+  "charts": [
+    {
+      "bpm": 85,
+      "channel": "guitar_improvisation",
+      "youtube_id": "_bBLEbsWxo8",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "E7/G#",
+              "Am7 Am6",
+              "F7 E7"
+            ],
+            [
+              "Am",
+              "G7sus4 G7+",
+              "Cmaj7",
+              "Bø E7"
+            ],
+            [
+              "Am",
+              "E7/G#",
+              "Am7 Am6",
+              "F7 E7"
+            ],
+            [
+              "Am Dm",
+              "Am F7 E7",
+              "Am E7",
+              "Am"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G7",
+              "%",
+              "Cmaj7",
+              "%"
+            ],
+            [
+              "B7",
+              "%",
+              "E7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "E7/G#",
+              "Am7 Am6",
+              "F7 E7"
+            ],
+            [
+              "Am Dm",
+              "Am F7 E7",
+              "Am E7",
+              "Am E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

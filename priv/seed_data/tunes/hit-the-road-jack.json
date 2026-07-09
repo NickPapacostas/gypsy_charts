@@ -1,0 +1,43 @@
+{
+  "title": "Hit the Road Jack",
+  "composer": "Percy Mayfield",
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "DnJFMRLaPgU",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am G",
+              "F E7",
+              "Am G",
+              "F E7",
+              "Am G",
+              "F E7",
+              "Am G",
+              "F E7"
+            ],
+            [
+              "Am G",
+              "F E7",
+              "Am G",
+              "F E7",
+              "Am G",
+              "F E7",
+              "Am G",
+              "F E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

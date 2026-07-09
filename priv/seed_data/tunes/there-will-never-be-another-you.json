@@ -1,0 +1,76 @@
+{
+  "title": "There Will Never Be Another You",
+  "composer": "Harry Warren",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 200,
+      "channel": "guitar_improvisation",
+      "youtube_id": "ij6IF8k6cTs",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "%",
+              "Dø",
+              "G7"
+            ],
+            [
+              "Cm7",
+              "%",
+              "Bbm7",
+              "Eb7"
+            ],
+            [
+              "Ab",
+              "Abm",
+              "Eb",
+              "Cm7"
+            ],
+            [
+              "F7",
+              "%",
+              "Fm7",
+              "Bb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "%",
+              "Dø",
+              "G7"
+            ],
+            [
+              "Cm7",
+              "%",
+              "Bbm7",
+              "Eb7"
+            ],
+            [
+              "Ab",
+              "Abm",
+              "Eb",
+              "Aø D7"
+            ],
+            [
+              "Eb Ab7",
+              "Gm7 C7",
+              "Fm7 Bb7",
+              "Eb Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

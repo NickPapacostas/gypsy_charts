@@ -1,0 +1,81 @@
+{
+  "title": "Lulu Swing",
+  "composer": null,
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "E98umwiNeyI",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "D",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Gm6",
+              "A7",
+              "D",
+              "A7"
+            ],
+            [
+              "D",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Gm6",
+              "A7",
+              "D",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "G#dim",
+              "D",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "A7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "D",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Gm6",
+              "A7",
+              "D",
+              "A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "I Wonder Where My Baby Is Tonight",
+  "composer": "Donaldson / Kahn",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 85,
+      "style_note": "Medium Swing · 1939/39 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "B7",
+              "C",
+              "E7"
+            ],
+            [
+              "Am",
+              "Cm",
+              "D7",
+              "%"
+            ],
+            [
+              "1. G/B Bbdim",
+              "Am7 D7",
+              "%%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "2. G/B Bbdim",
+              "Am7 D7",
+              "G F",
+              "E7"
+            ],
+            [
+              "Am7",
+              "D7 (Cm D7)",
+              "G",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

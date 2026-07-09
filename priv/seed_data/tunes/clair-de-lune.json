@@ -1,0 +1,47 @@
+{
+  "title": "Clair de Lune",
+  "composer": null,
+  "key": "Dm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 80,
+      "channel": "guitar_improvisation",
+      "youtube_id": "F4qjrf7KGVU",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm D7",
+              "Gm (F°)",
+              "C/E C7",
+              "F"
+            ],
+            [
+              "Gm6",
+              "Dm",
+              "A Gm",
+              "A /G /F /E"
+            ],
+            [
+              "Dm D7",
+              "Gm (F°)",
+              "C/E C7",
+              "F"
+            ],
+            [
+              "Gm6",
+              "Dm Ab°",
+              "Gm6 A7",
+              "Dm A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

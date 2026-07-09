@@ -1,0 +1,80 @@
+{
+  "title": "Sabor a mí",
+  "composer": "Álvaro Carrillo",
+  "key": "Eb",
+  "form": null,
+  "aliases": [
+    "Be True to Me"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "kxh67Ha6w-4",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Ebmaj7",
+              "Ebm",
+              "Bb/D",
+              "Dbdim",
+              "Cm",
+              "F7",
+              "Bb",
+              "Bb G7b9"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Ebmaj7",
+              "Ebm",
+              "Bb/D",
+              "Dbdim",
+              "Cm",
+              "F7",
+              "Bb Ebm",
+              "Bb"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Fm Bb7",
+              "Fm Bb7",
+              "Eb Bb7+",
+              "Eb",
+              "Gm C7",
+              "Gm C7",
+              "Cm",
+              "F7 G7b9"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Ebmaj7",
+              "Ebm",
+              "Bb/D",
+              "Dbdim",
+              "Cm",
+              "F7",
+              "Bb Ebm",
+              "Bb"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

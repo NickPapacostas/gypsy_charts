@@ -1,0 +1,55 @@
+{
+  "title": "It Was So Beautiful",
+  "composer": "Ruth Etting",
+  "key": "F",
+  "form": "ABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 97,
+      "style_note": "Slow Swing · 1935 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F E7",
+              "A7 D7",
+              "G7 C7",
+              "1. F C7"
+            ],
+            [
+              "2. F A7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Dm",
+              "Bb",
+              "G7",
+              "C7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F E7",
+              "A7 D7",
+              "G7 C7",
+              "F C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

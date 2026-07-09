@@ -1,0 +1,103 @@
+{
+  "title": "Django's Dream",
+  "composer": "Django Reinhardt",
+  "key": "Gb",
+  "form": "ABC",
+  "aliases": [
+    "Rêverie"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 54,
+      "style_note": "Ballad · 1947 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "G7#9",
+              "F7#9",
+              "Gb",
+              "Am6",
+              "D7sus",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Abm7 Db7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Gb",
+              "Abm7 Db7",
+              "Gb",
+              "%"
+            ],
+            [
+              "Bbm",
+              "B",
+              "%",
+              "%"
+            ],
+            [
+              "Abm7",
+              "Db7",
+              "Gb",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Dbm7 Gb7",
+              "%",
+              "B",
+              "%"
+            ],
+            [
+              "Bm",
+              "%",
+              "Bb7",
+              "Bb7 (A7) A7"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "Abm7 Db7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Gb",
+              "%",
+              "Bb7 Ebm",
+              "Cø F7"
+            ],
+            [
+              "Abm7",
+              "Db7",
+              "Gb",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

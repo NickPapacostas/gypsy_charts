@@ -1,0 +1,74 @@
+{
+  "title": "In A Sentimental Mood",
+  "composer": "Curtis / Ellington / Mills",
+  "key": "F",
+  "form": "ABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 92,
+      "style_note": "Gypsy Ballad · 1937 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Dm Bbm/Db",
+              "F/C G7/B",
+              "C7/G B7/F#",
+              "C7/G (C7 C#dim)"
+            ],
+            [
+              "Dm",
+              "D7",
+              "1. Gm D7",
+              "Gm N.C."
+            ],
+            [
+              "2. Gm7 C7",
+              "F Ab7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Db Bbm7",
+              "Ebm7 Ab7",
+              "Db Bb7",
+              "Ab7/Eb Ab7#5"
+            ],
+            [
+              "Db Bbm7",
+              "Ebm7 Ab7",
+              "F/C",
+              "C7 N.C."
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Dm Bbm/Db",
+              "F/C G7/B",
+              "C7/G B7/F#",
+              "C7/G (C7 C#dim)"
+            ],
+            [
+              "Dm",
+              "D7",
+              "Gm7 C7",
+              "F N.C."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

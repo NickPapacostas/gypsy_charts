@@ -1,0 +1,88 @@
+{
+  "title": "Tchavolo Swing",
+  "composer": "Tchavolo Schmitt",
+  "key": "Dm",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "gl-c-mvqphw",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Dm",
+              "%",
+              "%",
+              "%",
+              "Dm",
+              "%",
+              "Gm",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "%",
+              "%",
+              "A7",
+              "%",
+              "Dm",
+              "A7"
+            ],
+            [
+              "Dm",
+              "%",
+              "%",
+              "%",
+              "Aø",
+              "D7",
+              "Gm",
+              "%"
+            ],
+            [
+              "Eb7",
+              "%",
+              "Dm",
+              "%",
+              "Bb7",
+              "A7",
+              "Dm",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "C7",
+              "%",
+              "F",
+              "%",
+              "A7",
+              "%",
+              "Dm",
+              "%"
+            ],
+            [
+              "C7",
+              "%",
+              "F",
+              "%",
+              "Bb7",
+              "%",
+              "A7",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

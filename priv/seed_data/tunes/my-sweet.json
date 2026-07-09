@@ -1,0 +1,60 @@
+{
+  "title": "My Sweet",
+  "composer": "Carmichael / Gorrell",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 134,
+      "style_note": "Medium Swing · 1938/38 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "D",
+              "%",
+              "G (G7)",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D",
+              "%"
+            ],
+            [
+              "F#m",
+              "%",
+              "Em",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D",
+              "%"
+            ],
+            [
+              "Gm",
+              "%",
+              "D",
+              "%"
+            ],
+            [
+              "Gm",
+              "%",
+              "D",
+              "A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

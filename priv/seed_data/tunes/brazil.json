@@ -1,0 +1,74 @@
+{
+  "title": "Brazil",
+  "composer": "Ary Barroso",
+  "key": "G",
+  "form": "AB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 33,
+      "style_note": "Baião · 1949 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "G",
+              "D7"
+            ],
+            [
+              "G F# F"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "E7 Dm/F",
+              "E7",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "Am Amb6",
+              "Am6 Amb6 Am"
+            ],
+            [
+              "Cm6",
+              "%",
+              "G/B",
+              "%"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G",
+              "D7"
+            ],
+            [
+              "G",
+              "D7",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

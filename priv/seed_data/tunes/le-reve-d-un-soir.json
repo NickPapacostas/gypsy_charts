@@ -1,0 +1,92 @@
+{
+  "title": "Le Rêve D'un Soir",
+  "composer": "Dorado Schmitt",
+  "key": "Bm",
+  "form": "AABBA(BBA)",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 108,
+      "style_note": "Waltz (3/4) · Amati Schmitt version (CD Sonny Day)",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bm",
+              "%",
+              "%%",
+              "%%",
+              "C#ø",
+              "%"
+            ],
+            [
+              "F#7",
+              "%",
+              "C#ø",
+              "%",
+              "F#7",
+              "%",
+              "Bm",
+              "F#7"
+            ],
+            [
+              "Bm",
+              "%",
+              "%%",
+              "B7",
+              "%",
+              "Em",
+              "%"
+            ],
+            [
+              "C",
+              "%",
+              "Bm",
+              "%",
+              "C#ø",
+              "F#7",
+              "Bm",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "A7",
+              "%",
+              "D",
+              "%",
+              "C#ø",
+              "F#7",
+              "Bm",
+              "%"
+            ],
+            [
+              "Em",
+              "%",
+              "Bm",
+              "%",
+              "1. C#7",
+              "%",
+              "F#7",
+              "%"
+            ],
+            [
+              "2. C#7",
+              "F#7",
+              "Bm",
+              "Bm"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

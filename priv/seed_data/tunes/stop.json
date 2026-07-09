@@ -1,0 +1,74 @@
+{
+  "title": "Stop",
+  "composer": "Django Reinhardt",
+  "key": "Bb",
+  "form": "ABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 177,
+      "style_note": "Medium Swing · 1947, tune referenced as \"Folie à Amphion\"",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "%",
+              "% (Bb7)"
+            ],
+            [
+              "Eb",
+              "% (Ebm)",
+              "1. Bb (Bb F7)",
+              "F7 Bb (Bb F7)"
+            ],
+            [
+              "2. Bb (Bb F7)",
+              "F7 Bb (Bb)"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Db7",
+              "Gb",
+              "Db7",
+              "Gb"
+            ],
+            [
+              "C7",
+              "F",
+              "C7",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "%",
+              "% (Bb7)"
+            ],
+            [
+              "Eb",
+              "% (Ebm)",
+              "Bb (Bb F7)",
+              "F7 Bb (Bb F7)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

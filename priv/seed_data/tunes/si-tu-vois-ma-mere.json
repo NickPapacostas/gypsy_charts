@@ -1,0 +1,76 @@
+{
+  "title": "Si Tu Vois Ma Mère",
+  "composer": "Sidney Bechet",
+  "key": "Bb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 80,
+      "channel": "guitar_improvisation",
+      "youtube_id": "4awtZOUVio0",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "%",
+              "Bb7"
+            ],
+            [
+              "Eb",
+              "Ebm /C",
+              "Bb F+",
+              "Bb"
+            ],
+            [
+              "Aø",
+              "Aø D7",
+              "Gm D7",
+              "Gm"
+            ],
+            [
+              "C7",
+              "%",
+              "Cm7",
+              "Cø/Gb F7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "%",
+              "Bb7"
+            ],
+            [
+              "Eb",
+              "Ebm /C",
+              "Bb",
+              "Ab6 G7"
+            ],
+            [
+              "Ebm6",
+              "Ebm6 /C",
+              "Bb",
+              "G7"
+            ],
+            [
+              "Cø /Gb",
+              "C7 F7",
+              "Bb Dbdim",
+              "Cm7 F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

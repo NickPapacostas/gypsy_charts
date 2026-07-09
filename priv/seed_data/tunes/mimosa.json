@@ -1,0 +1,71 @@
+{
+  "title": "Mimosa",
+  "composer": "D. Schmitt / H. Winterstein",
+  "key": "Gm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 127,
+      "style_note": "Up Tempo Swing · 2004 B. Lagrène - Move",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "Gm6",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "%",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "Aø",
+              "D7"
+            ],
+            [
+              "Gm (Gm7 Gbm7)",
+              "% (Fm7 E7)",
+              "Aø",
+              "D7"
+            ],
+            [
+              "Cm7",
+              "F7",
+              "Bb7",
+              "Eb"
+            ],
+            [
+              "1. Aø",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "2. Aø",
+              "D7",
+              "Gm",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

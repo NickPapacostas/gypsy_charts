@@ -1,0 +1,81 @@
+{
+  "title": "Honeysuckle Rose",
+  "composer": "Fats Waller / Andy Razaf",
+  "key": "F",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "SZMRuK4KLgg",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm7 C7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "F F/A",
+              "Bb B°",
+              "F/C",
+              "Aø D7"
+            ],
+            [
+              "Gm7 C7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "F F/A",
+              "Bb B°",
+              "F/C C7",
+              "F"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "G7",
+              "%",
+              "C7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm7 C7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "F F/A",
+              "Bb B°",
+              "F/C",
+              "Aø D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

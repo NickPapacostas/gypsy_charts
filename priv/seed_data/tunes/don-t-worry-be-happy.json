@@ -1,0 +1,43 @@
+{
+  "title": "Don't Worry Be Happy",
+  "composer": "Bobby McFerrin",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "BMu26QWOBqU",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "Am",
+              "%",
+              "C",
+              "%",
+              "G",
+              "%"
+            ],
+            [
+              "G",
+              "%",
+              "Am",
+              "%",
+              "C",
+              "%",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

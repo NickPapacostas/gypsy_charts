@@ -1,0 +1,65 @@
+{
+  "title": "I'm Confessin'",
+  "composer": "Doc Daugherty",
+  "key": "G",
+  "form": null,
+  "aliases": [
+    "I'm Confessin' (That I Love You)"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "cCPGNZMFwPI",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G D7(#5)",
+              "G D7(#5)",
+              "G",
+              "E7",
+              "A7",
+              "Aø D7",
+              "G G#°",
+              "Am D7"
+            ],
+            [
+              "G D7(#5)",
+              "G D7(#5)",
+              "G",
+              "E7",
+              "A7",
+              "Aø D7",
+              "G Cm",
+              "G"
+            ],
+            [
+              "Dm",
+              "G7",
+              "C",
+              "%",
+              "A7",
+              "%",
+              "Am",
+              "D7"
+            ],
+            [
+              "G D7(#5)",
+              "G D7(#5)",
+              "G",
+              "E7",
+              "A7",
+              "Aø D7",
+              "G Cm",
+              "G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

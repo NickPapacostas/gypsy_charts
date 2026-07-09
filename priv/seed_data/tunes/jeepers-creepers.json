@@ -1,0 +1,85 @@
+{
+  "title": "Jeepers Creepers",
+  "composer": "Harry Warren",
+  "key": "Bb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 180,
+      "channel": "guitar_improvisation",
+      "youtube_id": "bqzLUiPtwN8",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "F7/Eb",
+              "Bb/D Db°",
+              "Cm7 F7",
+              "Bb"
+            ],
+            [
+              "F7/Eb",
+              "Bb/D Db°",
+              "Cm7 F7",
+              "Bb"
+            ],
+            [
+              "F7/Eb",
+              "Bb/D Db°",
+              "Cm7 F7",
+              "Bb"
+            ],
+            [
+              "F7/Eb",
+              "Bb/D Db°",
+              "Cm7 F7",
+              "Bb"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb7",
+              "Eb",
+              "Bb7",
+              "Eb"
+            ],
+            [
+              "C7",
+              "F",
+              "C7",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F7/Eb",
+              "Bb/D Db°",
+              "Cm7 F7",
+              "Bb"
+            ],
+            [
+              "F7/Eb",
+              "Bb/D Db°",
+              "Cm7 F7",
+              "Bb G7"
+            ],
+            [
+              "C7 F7",
+              "Bb"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

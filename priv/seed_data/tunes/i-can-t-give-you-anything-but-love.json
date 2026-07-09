@@ -1,0 +1,76 @@
+{
+  "title": "I Can't Give You Anything But Love",
+  "composer": "Jimmy McHugh",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "jR9iLR8s9cA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "G/B Bb°",
+              "Am7",
+              "D7"
+            ],
+            [
+              "G",
+              "G/B Bb°",
+              "Am7",
+              "D7"
+            ],
+            [
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "G/B Bb°",
+              "Am7",
+              "D7"
+            ],
+            [
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "C",
+              "C#°",
+              "G/D",
+              "E7"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G E7",
+              "Am7 D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

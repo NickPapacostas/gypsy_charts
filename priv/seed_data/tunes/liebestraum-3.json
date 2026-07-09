@@ -1,0 +1,99 @@
+{
+  "title": "Liebestraum #3",
+  "composer": "Franz Liszt",
+  "key": "C",
+  "form": "ABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 112,
+      "style_note": "Medium Swing · 1937 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "C#dim/D Dm7",
+              "Bdim/D C",
+              "%%"
+            ],
+            [
+              "C D/C",
+              "Db/C C",
+              "B/C Bb/C",
+              "A C"
+            ],
+            [
+              "C#dim/D Cdim/D",
+              "Bdim/D C",
+              "%%"
+            ],
+            [
+              "C D/C",
+              "Db/C C",
+              "N.C.",
+              "N.C."
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "E7",
+              "A7",
+              "%"
+            ],
+            [
+              "D7",
+              "G7",
+              "1. C Am7",
+              "Dm7 G7"
+            ],
+            [
+              "2. C G7",
+              "C Eb7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Ab Eb7",
+              "%",
+              "%%"
+            ],
+            [
+              "%%",
+              "Ab",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "E7",
+              "A7",
+              "%"
+            ],
+            [
+              "D7",
+              "G7",
+              "C Am7",
+              "Dm7 G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

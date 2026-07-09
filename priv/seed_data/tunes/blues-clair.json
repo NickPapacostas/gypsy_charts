@@ -1,0 +1,39 @@
+{
+  "title": "Blues Clair",
+  "composer": "Django Reinhardt",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "tTlk_spq798",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "%",
+              "C7",
+              "F7",
+              "%",
+              "C",
+              "C#dim"
+            ],
+            [
+              "Dm",
+              "G7",
+              "C",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

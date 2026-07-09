@@ -1,0 +1,63 @@
+{
+  "title": "Je Suis Seul ce Soir",
+  "composer": "Paul Durand",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 110,
+      "channel": "clement_reboul",
+      "youtube_id": "H1rs2LR6_2s",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "B7",
+              "%",
+              "C",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "Dm",
+              "G7",
+              "C",
+              "%",
+              "B7",
+              "%",
+              "Em Ebdim",
+              "Dm G7"
+            ],
+            [
+              "C",
+              "%",
+              "B7",
+              "%",
+              "C",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "Dm",
+              "Fm",
+              "C",
+              "A7",
+              "Dm",
+              "G7",
+              "C",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

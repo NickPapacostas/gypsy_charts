@@ -1,0 +1,122 @@
+{
+  "title": "Besame Mucho",
+  "composer": "Consuelo Velázquez",
+  "key": "Em",
+  "form": "AA'BA'",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 95,
+      "channel": "guitar_improvisation",
+      "youtube_id": "-CL3BH4CyME",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Em",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "Am E7",
+              "Am B7",
+              "Em",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "Em",
+              "F#7",
+              "B7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "Em",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "Am E7",
+              "Am B7",
+              "Em",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "Em",
+              "F#7 B7",
+              "Em",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Am",
+              "Em",
+              "B7",
+              "E7"
+            ],
+            [
+              "Am",
+              "Em",
+              "F#7",
+              "B7"
+            ]
+          ]
+        },
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "Em",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "Am E7",
+              "Am B7",
+              "Em",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "Em",
+              "F#7 B7",
+              "Em",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

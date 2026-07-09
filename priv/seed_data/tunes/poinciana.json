@@ -1,0 +1,81 @@
+{
+  "title": "Poinciana",
+  "composer": "Nat Simon",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 105,
+      "channel": "guitar_improvisation",
+      "youtube_id": "ti4WVj8vZm0",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dmaj7",
+              "%",
+              "Am7",
+              "D7"
+            ],
+            [
+              "Gm7",
+              "A7",
+              "Dmaj7",
+              "Dmaj7 A7"
+            ],
+            [
+              "Dmaj7",
+              "%",
+              "Am7",
+              "D7"
+            ],
+            [
+              "Gm7",
+              "A7",
+              "Dmaj7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm7",
+              "%",
+              "Dmaj7",
+              "%"
+            ],
+            [
+              "Gm7",
+              "%",
+              "A7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dmaj7",
+              "%",
+              "Am7",
+              "D7"
+            ],
+            [
+              "Gm7",
+              "A7",
+              "Dmaj7",
+              "Dmaj7 A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Songe d'Automne",
+  "composer": "Archibald Joyce",
+  "key": "Cm",
+  "form": null,
+  "aliases": [
+    "Songe d'automne",
+    "Dream of Autumn"
+  ],
+  "charts": [
+    {
+      "bpm": 220,
+      "channel": "guitar_improvisation",
+      "youtube_id": "-157DzeKpfw",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Cm",
+              "Cm/B",
+              "Cm/Bb",
+              "Cm/A"
+            ],
+            [
+              "Dø",
+              "%",
+              "Eb°",
+              "G7"
+            ],
+            [
+              "Cm",
+              "Cm/B",
+              "Cm/Bb",
+              "Cm/A"
+            ],
+            [
+              "Fm7",
+              "Bb7",
+              "Eb",
+              "G7 stop"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Cm",
+              "G7",
+              "%",
+              "Cm"
+            ],
+            [
+              "Bbm7",
+              "Eb7",
+              "Ab",
+              "G7"
+            ],
+            [
+              "Cm",
+              "A°",
+              "Cm",
+              "Fm stop"
+            ],
+            [
+              "F#°",
+              "G7",
+              "Cm",
+              "C7 stop"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

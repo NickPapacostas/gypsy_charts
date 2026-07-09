@@ -1,0 +1,63 @@
+{
+  "title": "Limehouse Blues",
+  "composer": "Philip Braham",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 270,
+      "channel": "clement_reboul",
+      "youtube_id": "ANoRz2EdZwM",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C7",
+              "%",
+              "%",
+              "%",
+              "A7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "G",
+              "%",
+              "B7",
+              "Em",
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "C7",
+              "%",
+              "%",
+              "%",
+              "A7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "G",
+              "E7",
+              "Am",
+              "%",
+              "Aø",
+              "D7",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

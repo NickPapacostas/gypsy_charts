@@ -1,0 +1,76 @@
+{
+  "title": "My Melancholy Baby",
+  "composer": "Ernie Burnett",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 170,
+      "channel": "guitar_improvisation",
+      "youtube_id": "alEi3HUNd2E",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "%",
+              "Db7",
+              "C7"
+            ],
+            [
+              "Fm",
+              "C7",
+              "Fm",
+              "%"
+            ],
+            [
+              "Fm7",
+              "%",
+              "F7",
+              "Bb7"
+            ],
+            [
+              "Eb/G",
+              "Gb°",
+              "Fm7",
+              "Bb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "%",
+              "Db7",
+              "C7"
+            ],
+            [
+              "Fm",
+              "C7",
+              "Fm",
+              "%"
+            ],
+            [
+              "Ab",
+              "A°",
+              "Eb",
+              "C7"
+            ],
+            [
+              "Fm7",
+              "Bb7",
+              "Eb",
+              "Fm7 Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

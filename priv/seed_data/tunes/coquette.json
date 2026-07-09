@@ -1,0 +1,81 @@
+{
+  "title": "Coquette",
+  "composer": "Carmen Lombardo / Johnny Green",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "Lcx7nV9ntaw",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "D",
+              "D Fdim",
+              "Em7",
+              "A7"
+            ],
+            [
+              "Em7",
+              "A7",
+              "D Fdim",
+              "Em7 A7"
+            ],
+            [
+              "D",
+              "D Fdim",
+              "Em7",
+              "A7"
+            ],
+            [
+              "Em7",
+              "A7",
+              "D",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "D7",
+              "%",
+              "G",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Em7",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "D",
+              "D Fdim",
+              "Em7",
+              "A7"
+            ],
+            [
+              "Em7",
+              "A7",
+              "D Fdim",
+              "Em7 A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

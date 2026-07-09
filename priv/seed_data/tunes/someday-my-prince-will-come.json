@@ -1,0 +1,68 @@
+{
+  "title": "Someday my prince will come",
+  "composer": "Frank Churchill",
+  "key": "Bb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "4So77bik0Tw",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "BbΔ",
+              "D7+",
+              "EbΔ",
+              "G7",
+              "Cm",
+              "G7",
+              "Cm",
+              "F7"
+            ],
+            [
+              "Dm",
+              "Db°",
+              "Cm",
+              "F7",
+              "Dm",
+              "Db°",
+              "Cm",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "BbΔ",
+              "D7+",
+              "EbΔ",
+              "G7",
+              "Cm",
+              "G7",
+              "Cm",
+              "F7"
+            ],
+            [
+              "BbΔ",
+              "Bb7",
+              "EbΔ",
+              "E°",
+              "Bb/F",
+              "G7",
+              "Cm",
+              "F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

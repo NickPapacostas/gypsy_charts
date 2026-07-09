@@ -1,0 +1,78 @@
+{
+  "title": "Stompin' at Decca",
+  "composer": null,
+  "key": "G",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "at-Gt2Qu_0g",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "%",
+              "Eb7",
+              "%",
+              "G/B Bb°",
+              "Am D7",
+              "G",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "%",
+              "Eb7",
+              "%",
+              "G/B Bb°",
+              "Am D7",
+              "G",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "B7",
+              "%",
+              "E7",
+              "%",
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "%",
+              "Eb7",
+              "%",
+              "G/B Bb°",
+              "Am D7",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

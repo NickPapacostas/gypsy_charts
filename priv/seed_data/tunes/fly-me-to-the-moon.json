@@ -1,0 +1,65 @@
+{
+  "title": "Fly Me To The Moon",
+  "composer": "Bart Howard",
+  "key": "Am",
+  "form": null,
+  "aliases": [
+    "In Other Words"
+  ],
+  "charts": [
+    {
+      "bpm": 140,
+      "channel": "clement_reboul",
+      "youtube_id": "eSkSZ09tBlA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "Dm",
+              "G7",
+              "C",
+              "F",
+              "Bø",
+              "E7",
+              "Am A7"
+            ],
+            [
+              "Dm",
+              "G7",
+              "C",
+              "A7",
+              "Dm",
+              "G7",
+              "C",
+              "Bø E7"
+            ],
+            [
+              "Am",
+              "Dm",
+              "G7",
+              "C",
+              "F",
+              "Bø",
+              "E7",
+              "Am A7"
+            ],
+            [
+              "Dm",
+              "G7",
+              "Eø",
+              "A7",
+              "Dm",
+              "G7",
+              "C",
+              "Bø E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

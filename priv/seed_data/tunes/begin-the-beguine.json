@@ -1,0 +1,77 @@
+{
+  "title": "Begin The Beguine",
+  "composer": "Cole Porter",
+  "key": "C",
+  "form": "AAB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 19,
+      "style_note": "Medium Swing · 1940/1949 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "% (Db7#9/Ab)",
+              "%"
+            ],
+            [
+              "%",
+              "% (C#dim)",
+              "Dm",
+              "%"
+            ],
+            [
+              "F",
+              "%",
+              "F",
+              "%"
+            ],
+            [
+              "G7",
+              "%",
+              "C",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Cm7",
+              "F7",
+              "Bb",
+              "%"
+            ],
+            [
+              "Bbm7",
+              "Eb7",
+              "Ab",
+              "%"
+            ],
+            [
+              "Adim",
+              "%",
+              "G7",
+              "Ab7"
+            ],
+            [
+              "G7",
+              "Fm (Ab)",
+              "G7",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

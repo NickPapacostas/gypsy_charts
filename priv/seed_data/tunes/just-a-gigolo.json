@@ -1,0 +1,48 @@
+{
+  "title": "Just A Gigolo",
+  "composer": "Caesar / Casucci / Brammer",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 103,
+      "style_note": "Ballad · 1949 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "D",
+              "%",
+              "D/F# Fdim",
+              "A7"
+            ],
+            [
+              "Em7",
+              "%",
+              "A7",
+              "D"
+            ],
+            [
+              "D7",
+              "C7",
+              "B7",
+              "Em"
+            ],
+            [
+              "Gm",
+              "D E7",
+              "Em7 A7",
+              "D A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

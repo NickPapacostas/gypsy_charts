@@ -1,0 +1,63 @@
+{
+  "title": "Plus je t'embrasse",
+  "composer": null,
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "uT2IVLjZFgE",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "%",
+              "Fm",
+              "Bb7",
+              "Fm",
+              "Bb7",
+              "Eb",
+              "%"
+            ],
+            [
+              "C7",
+              "%",
+              "Fm",
+              "%",
+              "F7",
+              "%",
+              "Fm",
+              "Bb7"
+            ],
+            [
+              "Eb",
+              "%",
+              "Fm",
+              "Bb7",
+              "Fm",
+              "Bb7",
+              "G7",
+              "%"
+            ],
+            [
+              "C7",
+              "%",
+              "F7",
+              "%",
+              "Fm",
+              "Bb7",
+              "Eb",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

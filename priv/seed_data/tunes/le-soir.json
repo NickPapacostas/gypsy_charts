@@ -1,0 +1,54 @@
+{
+  "title": "Le Soir",
+  "composer": "Django Reinhardt",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 109,
+      "style_note": "Ballad · 1953 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "F#m7",
+              "B7"
+            ],
+            [
+              "Dm A7",
+              "Dm",
+              "Bm7 E7",
+              "Eø A7"
+            ],
+            [
+              "Dm",
+              "D#dim",
+              "C/E E7",
+              "Am"
+            ],
+            [
+              "1. D7",
+              "%",
+              "Dm7",
+              "G7"
+            ],
+            [
+              "2. D7",
+              "G7sus G7",
+              "C",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

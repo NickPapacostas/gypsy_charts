@@ -1,0 +1,72 @@
+{
+  "title": "Elena's Bossa",
+  "composer": "Gonzalo Bergara",
+  "key": "Am",
+  "form": "AABB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 63,
+      "style_note": "Bossa · 2007 CD Porteña Soledad",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "Am",
+              "F",
+              "E",
+              "Am"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Am",
+              "%",
+              "F",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "1. Am",
+              "E7"
+            ],
+            [
+              "2. Am",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Dm7",
+              "G7",
+              "Cmaj7",
+              "F"
+            ],
+            [
+              "Bø",
+              "E7",
+              "1. Am",
+              "A7"
+            ],
+            [
+              "2. Am",
+              "E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

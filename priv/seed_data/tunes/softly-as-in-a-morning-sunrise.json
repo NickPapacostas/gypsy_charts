@@ -1,0 +1,63 @@
+{
+  "title": "Softly as in a Morning Sunrise",
+  "composer": "Sigmund Romberg",
+  "key": "Cm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "oqQdRCEfKyQ",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Cm",
+              "Dø G7",
+              "Cm",
+              "Dø G7",
+              "Cm",
+              "Dø G7",
+              "Cm",
+              "Dø G7"
+            ],
+            [
+              "Cm",
+              "Dø G7",
+              "Cm",
+              "Dø G7",
+              "Cm",
+              "Dø G7",
+              "Cm",
+              "Fm Bb7"
+            ],
+            [
+              "Eb",
+              "%",
+              "E°",
+              "%",
+              "Fm",
+              "F#°",
+              "G7",
+              "%"
+            ],
+            [
+              "Cm",
+              "Dø G7",
+              "Cm",
+              "Dø G7",
+              "Cm",
+              "Dø G7",
+              "Cm",
+              "Dø G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

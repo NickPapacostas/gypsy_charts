@@ -1,0 +1,63 @@
+{
+  "title": "Blue Drag",
+  "composer": "Josef Myrow",
+  "key": "Dm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "FY3VjSwjbFY",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm Dm/C",
+              "Bø Bb",
+              "Dm Dm/C",
+              "Bø Bb",
+              "Dm",
+              "Gm",
+              "Bb7 A7",
+              "Dm A7"
+            ],
+            [
+              "Dm Dm/C",
+              "Bø Bb",
+              "Dm Dm/C",
+              "Bø Bb",
+              "Dm",
+              "Gm",
+              "Bb7 A7",
+              "Dm D7"
+            ],
+            [
+              "Gm",
+              "%",
+              "Dm",
+              "%",
+              "Gm",
+              "%",
+              "Dm",
+              "Bb7 A7"
+            ],
+            [
+              "Dm Dm/C",
+              "Bø Bb",
+              "Dm Dm/C",
+              "Bø Bb",
+              "Dm",
+              "Gm",
+              "Bb7 A7",
+              "Dm A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

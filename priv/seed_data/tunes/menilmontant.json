@@ -1,0 +1,110 @@
+{
+  "title": "Ménilmontant",
+  "composer": "Charles Trenet",
+  "key": "C",
+  "form": "AABA",
+  "aliases": [
+    "Menilmontant"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "2gxwDqivYDY",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "Cm",
+              "%",
+              "G",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "Am",
+              "B7",
+              "Em",
+              "B7",
+              "Em",
+              "A7",
+              "D7",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "Cm",
+              "%",
+              "G",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "Am",
+              "B7",
+              "Em",
+              "B7",
+              "Em",
+              "A7 D7",
+              "G",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F#7",
+              "%",
+              "Bm",
+              "%",
+              "A7",
+              "%",
+              "D7",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "Cm",
+              "%",
+              "G",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "Am",
+              "B7",
+              "Em",
+              "B7",
+              "Em",
+              "A7 D7",
+              "G",
+              "(G7)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

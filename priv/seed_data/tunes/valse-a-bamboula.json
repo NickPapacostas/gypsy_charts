@@ -1,0 +1,93 @@
+{
+  "title": "Valse à Bamboula",
+  "composer": "Django Reinhardt",
+  "key": "Gm",
+  "form": "AABCACA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 210,
+      "channel": "guitar_improvisation",
+      "youtube_id": "ye-eeGf4nM8",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "%",
+              "D7"
+            ],
+            [
+              "D7",
+              "%",
+              "%",
+              "Gm D7"
+            ],
+            [
+              "Gm",
+              "%",
+              "G7",
+              "Cm"
+            ],
+            [
+              "Ab",
+              "Gm",
+              "A7 D7",
+              "Gm D7 Gm"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "D7",
+              "Gm",
+              "D7",
+              "Gm"
+            ],
+            [
+              "D7",
+              "Gm",
+              "Aø D7",
+              "Gm F7"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "Bb G7",
+              "Cm D7",
+              "Gm",
+              "G7"
+            ],
+            [
+              "Cm D7",
+              "Gm",
+              "A7",
+              "Cm F7"
+            ],
+            [
+              "Bb G7",
+              "Cm D7",
+              "Gm",
+              "G7"
+            ],
+            [
+              "Cm Cø",
+              "Bb G7",
+              "C7 F7",
+              "Bb D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "title": "After You've Gone",
+  "composer": "Turner Layton / Henry Creamer",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 180,
+      "channel": "guitar_improvisation",
+      "youtube_id": "RLyHtjzxRCc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "G",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "G/D",
+              "%",
+              "%",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "G",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Am",
+              "E7",
+              "Am",
+              "Cm6"
+            ],
+            [
+              "G/D",
+              "B7",
+              "Em",
+              "C#dim"
+            ],
+            [
+              "G/D",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "G/D",
+              "%",
+              "%",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

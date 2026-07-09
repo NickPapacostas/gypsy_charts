@@ -1,0 +1,76 @@
+{
+  "title": "Montagne Sainte-Geneviève",
+  "composer": "Gus Viseur",
+  "key": "Em",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "0VPXJHTfCos",
+      "style_note": "waltz (3/4)",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Em",
+              "%",
+              "%",
+              "Am"
+            ],
+            [
+              "B7",
+              "%",
+              "%",
+              "Em B7"
+            ],
+            [
+              "Em",
+              "%",
+              "E7",
+              "Am stop"
+            ],
+            [
+              "Am",
+              "Em",
+              "F#7 B7",
+              "Em B7 Em"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "D7",
+              "G",
+              "Am7 D7",
+              "G Eb"
+            ],
+            [
+              "D7",
+              "G",
+              "Am7 D7",
+              "G"
+            ],
+            [
+              "D7",
+              "G",
+              "Am7 D7",
+              "G Eb"
+            ],
+            [
+              "D7",
+              "G",
+              "Am7 D7",
+              "G B7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

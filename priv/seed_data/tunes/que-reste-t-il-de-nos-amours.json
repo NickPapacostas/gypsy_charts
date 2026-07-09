@@ -1,0 +1,65 @@
+{
+  "title": "Que Reste-t-il de Nos Amours",
+  "composer": "Charles Trenet",
+  "key": "C",
+  "form": null,
+  "aliases": [
+    "I Wish You Love"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "edND6WNpSwA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm",
+              "G7",
+              "C",
+              "Em Ebdim",
+              "Dm",
+              "G7",
+              "C",
+              "A7"
+            ],
+            [
+              "Dm",
+              "G7",
+              "C",
+              "Em Ebdim",
+              "Dm",
+              "G7",
+              "Gm",
+              "C7"
+            ],
+            [
+              "F",
+              "Fm",
+              "C",
+              "A7",
+              "Dm",
+              "D7",
+              "Dm",
+              "G7"
+            ],
+            [
+              "Dm",
+              "G7",
+              "C",
+              "Em Ebdim",
+              "Dm",
+              "G7",
+              "C Fm",
+              "C"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

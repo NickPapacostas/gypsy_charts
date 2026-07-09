@@ -1,0 +1,81 @@
+{
+  "title": "To Each His Own",
+  "composer": "Jay Livingston",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 75,
+      "channel": "guitar_improvisation",
+      "youtube_id": "EyvMW_2BVyk",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb Ebdim",
+              "Eb Ebdim",
+              "Eb Cm7",
+              "Fm7 Bb7"
+            ],
+            [
+              "Fm7 Bb7",
+              "%",
+              "%",
+              "Eb Bb7"
+            ],
+            [
+              "Eb Ebdim",
+              "Eb Ebdim",
+              "Eb Cm7",
+              "Fm7 Bb7"
+            ],
+            [
+              "Fm7 Bb7",
+              "%",
+              "%",
+              "Eb Eb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ab Eb7",
+              "Ab Adim",
+              "Eb",
+              "Db6 C7"
+            ],
+            [
+              "F C7",
+              "F C7",
+              "F7",
+              "Bb7 Cdim C#dim Ddim"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb Ebdim",
+              "Eb Ebdim",
+              "Eb Cm7",
+              "Fm7 Bb7"
+            ],
+            [
+              "Fm7 Bb7",
+              "%",
+              "%",
+              "Eb Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

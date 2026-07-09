@@ -1,0 +1,91 @@
+{
+  "title": "Cavalerie",
+  "composer": "Reinhardt / Grappelli",
+  "key": "C",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 36,
+      "style_note": "Medium Swing · 1943 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "C",
+              "C / / Db7",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "C",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C7",
+              "C7 Db7",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "1. C",
+              "C Db7"
+            ],
+            [
+              "2. C",
+              "C Gb7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F7",
+              "F7 Gb7",
+              "F7",
+              "F7 Gb7"
+            ],
+            [
+              "F7 Ab7",
+              "G7 Gb7",
+              "F7 E7",
+              "Eb7 Db7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C7",
+              "C7 Db7",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "C",
+              "C Db7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

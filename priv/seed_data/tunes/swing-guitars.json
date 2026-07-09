@@ -1,0 +1,73 @@
+{
+  "title": "Swing Guitars",
+  "composer": "Reinhardt / Grappelli",
+  "key": "C",
+  "form": "ABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 188,
+      "style_note": "Medium Swing · 1936/37/45/4749 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C Am7 (Ebdim)",
+              "Dm7 G7",
+              "C Am7",
+              "Dm7 G7"
+            ],
+            [
+              "C C7",
+              "F Fm",
+              "C G7",
+              "1. C G7"
+            ],
+            [
+              "2. C"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F",
+              "F#dim",
+              "C",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "% (G7)",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C Am7 (Ebdim)",
+              "Dm7 G7",
+              "C Am7",
+              "Dm7 G7"
+            ],
+            [
+              "C C7",
+              "F Fm",
+              "C G7",
+              "C G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

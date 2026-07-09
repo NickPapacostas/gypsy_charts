@@ -1,0 +1,65 @@
+{
+  "title": "Micro",
+  "composer": null,
+  "key": "G",
+  "form": null,
+  "aliases": [
+    "Mike"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "nwoNn4ck4xc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G Bbdim",
+              "Am D7",
+              "G Bbdim",
+              "Am D7",
+              "G Bbdim",
+              "Am D7",
+              "G D7",
+              "G D7"
+            ],
+            [
+              "G Bbdim",
+              "Am D7",
+              "G Bbdim",
+              "Am D7",
+              "G Bbdim",
+              "Am D7",
+              "G D7",
+              "G"
+            ],
+            [
+              "B7",
+              "%",
+              "E7",
+              "%",
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "G Bbdim",
+              "Am D7",
+              "G Bbdim",
+              "Am D7",
+              "G Bbdim",
+              "Am D7",
+              "G D7",
+              "G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

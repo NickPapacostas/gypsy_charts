@@ -1,0 +1,74 @@
+{
+  "title": "Flèche D'or",
+  "composer": "Django Reinhardt",
+  "key": "Bm",
+  "form": "AABBA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 70,
+      "style_note": "Medium Swing · 1952 version · solos on B: E7 only",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bm",
+              "F#7",
+              "%%"
+            ],
+            [
+              "%%",
+              "1. Bm",
+              "Bm F#7"
+            ],
+            [
+              "2. Bm",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "E7b9#11",
+              "%",
+              "%",
+              "G7 Gb7 F7"
+            ],
+            [
+              "Eb7b9#11",
+              "%",
+              "E9",
+              "%"
+            ],
+            [
+              "E9",
+              "E9 F#7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bm",
+              "F#7",
+              "%%"
+            ],
+            [
+              "%%",
+              "Bm",
+              "Bm F#7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Sweet Chorus",
+  "composer": "Django Reinhardt / Stéphane Grappelli",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 110,
+      "channel": "guitar_improvisation",
+      "youtube_id": "xunMBActXPM",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G D7",
+              "G",
+              "C7",
+              "%"
+            ],
+            [
+              "Eb7 E7",
+              "F7 D7",
+              "G",
+              "D7"
+            ],
+            [
+              "G D7",
+              "G",
+              "C7",
+              "%"
+            ],
+            [
+              "Eb7 E7",
+              "F7 D7",
+              "G Cm",
+              "G"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "D7#5",
+              "%",
+              "G",
+              "%"
+            ],
+            [
+              "D7#5",
+              "%",
+              "Em7 A7",
+              "Am7 D7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G D7",
+              "G",
+              "C7",
+              "%"
+            ],
+            [
+              "Eb7 E7",
+              "F7 D7",
+              "G Cm",
+              "G D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

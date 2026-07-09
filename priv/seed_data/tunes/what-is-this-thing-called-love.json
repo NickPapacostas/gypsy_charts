@@ -1,0 +1,81 @@
+{
+  "title": "What Is This Thing Called Love",
+  "composer": "Cole Porter",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 220,
+      "channel": "guitar_improvisation",
+      "youtube_id": "i3liZqzEkLQ",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gø",
+              "C7",
+              "Fm6",
+              "%"
+            ],
+            [
+              "Dø",
+              "G7",
+              "C",
+              "%"
+            ],
+            [
+              "Gø",
+              "C7",
+              "Fm6",
+              "%"
+            ],
+            [
+              "Dø",
+              "G7",
+              "C",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Cm7",
+              "F7",
+              "Bb",
+              "%"
+            ],
+            [
+              "Ab7",
+              "%",
+              "G7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gø",
+              "C7",
+              "Fm6",
+              "%"
+            ],
+            [
+              "Dø",
+              "G7",
+              "C",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

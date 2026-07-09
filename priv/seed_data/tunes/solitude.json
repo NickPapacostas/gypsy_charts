@@ -1,0 +1,87 @@
+{
+  "title": "Solitude",
+  "composer": "Ellington / DeLange / Mills",
+  "key": "C",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 168,
+      "style_note": "Ballad · 1947 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "F (Dm7)",
+              "Fm"
+            ],
+            [
+              "Dm A7",
+              "Dm7 G7",
+              "C",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "Dm A7",
+              "Dm7 G7",
+              "C",
+              "C C7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F",
+              "F#dim",
+              "C",
+              "C7"
+            ],
+            [
+              "F",
+              "F#dim",
+              "C",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "Dm A7",
+              "Dm7 G7",
+              "C",
+              "Dm7 G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

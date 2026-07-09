@@ -1,0 +1,43 @@
+{
+  "title": "Creep",
+  "composer": "Radiohead",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "Ngv8Ki74tnk",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G C",
+              "%",
+              "B7",
+              "%",
+              "C",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "G C",
+              "%",
+              "B7",
+              "%",
+              "C",
+              "%",
+              "Cm",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

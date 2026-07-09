@@ -1,0 +1,74 @@
+{
+  "title": "Rythmes Gitans",
+  "composer": "R. Maurin",
+  "key": "Gm",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 161,
+      "style_note": "Medium Swing · Joe Privat & P. Saussois(Dm) versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gm",
+              "D7 (Aø D7)",
+              "Gm",
+              "D7"
+            ],
+            [
+              "Gm",
+              "D7",
+              "1. Gm",
+              "% (Aø D7)"
+            ],
+            [
+              "2. Gm",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Eb7 (Eb)",
+              "%",
+              "Dm",
+              "%"
+            ],
+            [
+              "Cm",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gm",
+              "D7 (Aø D7)",
+              "Gm",
+              "D7"
+            ],
+            [
+              "Gm",
+              "D7",
+              "Gm",
+              "D7 (Eb7 D7)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "title": "Cherokee",
+  "composer": "Ray Noble",
+  "key": "Bb",
+  "form": "AA'BA'",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "KtQYxOBg-WI",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "Bb7",
+              "%",
+              "Eb",
+              "%",
+              "Ab7",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "C7",
+              "%",
+              "Cm",
+              "G7",
+              "Cm",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "Bb7",
+              "%",
+              "Eb",
+              "%",
+              "Ab7",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "C7",
+              "%",
+              "Cm",
+              "F7",
+              "Bb",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "C#m",
+              "F#7",
+              "B",
+              "%",
+              "Bm",
+              "E7",
+              "A",
+              "%"
+            ],
+            [
+              "Am",
+              "D7",
+              "G",
+              "%",
+              "Gm",
+              "C7",
+              "Cm",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "Bb7",
+              "%",
+              "Eb",
+              "%",
+              "Ab7",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "C7",
+              "%",
+              "Cm",
+              "F7",
+              "Bb",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

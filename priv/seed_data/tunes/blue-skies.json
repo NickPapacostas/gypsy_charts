@@ -1,0 +1,81 @@
+{
+  "title": "Blue Skies",
+  "composer": "Irving Berlin",
+  "key": "Em",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "sbgPzcNb3lM",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em",
+              "EmMaj7",
+              "Em7",
+              "A7"
+            ],
+            [
+              "G/D E7",
+              "Am7 D7",
+              "G",
+              "B7"
+            ],
+            [
+              "Em",
+              "EmMaj7",
+              "Em7",
+              "A7"
+            ],
+            [
+              "G/D E7",
+              "Am7 D7",
+              "G D7",
+              "G"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "Cm G",
+              "Cm G",
+              "D7 G"
+            ],
+            [
+              "G",
+              "Cm G",
+              "Cm G",
+              "D7 G B7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em",
+              "EmMaj7",
+              "Em7",
+              "A7"
+            ],
+            [
+              "G/D E7",
+              "Am7 D7",
+              "G",
+              "B7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Stompin' at the Savoy",
+  "composer": "Edgar Sampson",
+  "key": "Db",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 170,
+      "channel": "guitar_improvisation",
+      "youtube_id": "cGScGSvzZ0c",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Db",
+              "Db Ab7",
+              "Db",
+              "Db Bb7"
+            ],
+            [
+              "Ebm7",
+              "Ab7",
+              "Db Bb7",
+              "Ebm7 Ab7"
+            ],
+            [
+              "Db",
+              "Db Ab7",
+              "Db",
+              "Db Bb7"
+            ],
+            [
+              "Ebm7",
+              "Ab7",
+              "Db",
+              "Db7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gb7",
+              "%",
+              "B7",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "A7",
+              "Ab7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Db",
+              "Db Ab7",
+              "Db",
+              "Db Bb7"
+            ],
+            [
+              "Ebm7",
+              "Ab7",
+              "Db Bb7",
+              "Ebm7 Ab7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

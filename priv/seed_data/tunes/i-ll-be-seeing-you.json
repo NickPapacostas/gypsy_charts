@@ -1,0 +1,68 @@
+{
+  "title": "I'll be seeing you",
+  "composer": "Sammy Fain",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "ZBdt6NvDxg0",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Eb",
+              "G7",
+              "Fm C7",
+              "Fm C7",
+              "Fm",
+              "Bb7",
+              "Eb",
+              "Dø G7"
+            ],
+            [
+              "Cm",
+              "%",
+              "Fm",
+              "%",
+              "Fm",
+              "Bb7",
+              "Eb",
+              "Bb7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Eb",
+              "G7",
+              "Fm C7",
+              "Fm C7",
+              "Fm",
+              "Bb7",
+              "Gø",
+              "C7"
+            ],
+            [
+              "Ab",
+              "G7",
+              "Cm",
+              "F7",
+              "Fm",
+              "Abm Bb7",
+              "Eb",
+              "Fm Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

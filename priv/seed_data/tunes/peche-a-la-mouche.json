@@ -1,0 +1,81 @@
+{
+  "title": "Pêche à la Mouche",
+  "composer": "Django Reinhardt",
+  "key": "Em",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 180,
+      "channel": "guitar_improvisation",
+      "youtube_id": "DdqB_767Hkc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em7 A7",
+              "D Bm7",
+              "Em7 A7",
+              "D Bm7"
+            ],
+            [
+              "Em7 A7",
+              "D Bm7",
+              "Bb7",
+              "A7"
+            ],
+            [
+              "Em7 A7",
+              "D Bm7",
+              "Em7 A7",
+              "D Bm7"
+            ],
+            [
+              "Em7 A7",
+              "D Bm7",
+              "Bb7",
+              "A7 D"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F#m C#7",
+              "F#m C#7",
+              "F#m C#7",
+              "F#m C#7"
+            ],
+            [
+              "F#m C#7",
+              "F#m C#7",
+              "F#m Fm",
+              "Em7 A7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em7 A7",
+              "D Bm7",
+              "Em7 A7",
+              "D Bm7"
+            ],
+            [
+              "Em7 A7",
+              "D Bm7",
+              "Bb7",
+              "A7 D"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

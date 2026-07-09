@@ -1,0 +1,54 @@
+{
+  "title": "Armando's Rhumba",
+  "composer": "Chick Corea",
+  "key": "Cm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "z2nKHtDxTlY",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Cm",
+              "D7",
+              "G7b9",
+              "Cm",
+              "Cm",
+              "D7",
+              "G7b9",
+              "Cm"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "C7",
+              "Fm",
+              "D7b9/F#",
+              "Gm",
+              "Ab°",
+              "A°",
+              "Eb",
+              "%"
+            ],
+            [
+              "Fø",
+              "Bb7",
+              "Eb",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

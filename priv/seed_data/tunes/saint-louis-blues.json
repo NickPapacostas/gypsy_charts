@@ -1,0 +1,71 @@
+{
+  "title": "Saint Louis Blues",
+  "composer": "W.C. Handy",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 162,
+      "style_note": "Medium Swing · 09.1935/37/47/50 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "C7",
+              "G",
+              "G7"
+            ],
+            [
+              "C7 (C)",
+              "% (Cm)",
+              "G",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "G D7 (Cm D7)",
+              "G D7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "D7 (Cm or A7)",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "Gm",
+              "Gm D7 (Eb7)"
+            ],
+            [
+              "Gm",
+              "%",
+              "D7 (Cm)",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "G A7",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

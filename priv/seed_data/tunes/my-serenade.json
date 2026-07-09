@@ -1,0 +1,81 @@
+{
+  "title": "My Serenade",
+  "composer": null,
+  "key": "E",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 95,
+      "channel": "guitar_improvisation",
+      "youtube_id": "0BJpOQ76ft0",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "F#7 B7",
+              "E",
+              "F#7 B7",
+              "E"
+            ],
+            [
+              "G7 C7",
+              "F7 Bb",
+              "E/B B7",
+              "E"
+            ],
+            [
+              "F#7 B7",
+              "E",
+              "F#7 B7",
+              "E"
+            ],
+            [
+              "G7 C7",
+              "F7 Bb",
+              "E/B B7",
+              "E"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "E F",
+              "B7",
+              "E A7",
+              "E"
+            ],
+            [
+              "E F",
+              "B7",
+              "E A7",
+              "D B7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F#7 B7",
+              "E",
+              "F#7 B7",
+              "E"
+            ],
+            [
+              "G7 C7",
+              "F7 Bb",
+              "E/B B7",
+              "E"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

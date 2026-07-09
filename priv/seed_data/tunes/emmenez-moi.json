@@ -1,0 +1,133 @@
+{
+  "title": "Emmenez-moi",
+  "composer": "Charles Aznavour",
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "EO5xGmwG9TQ",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "Intro",
+          "rows": [
+            [
+              "Am",
+              "%",
+              "G",
+              "%",
+              "Am",
+              "%",
+              "E7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Am",
+              "%",
+              "G",
+              "%",
+              "Am",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Am",
+              "%",
+              "G",
+              "%",
+              "Am",
+              "%",
+              "E7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F",
+              "G",
+              "F",
+              "G",
+              "F",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "C",
+              "Dm",
+              "C",
+              "Dm",
+              "C",
+              "%",
+              "E7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "Am",
+              "%",
+              "G",
+              "%",
+              "Am",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Am",
+              "%",
+              "G",
+              "%",
+              "Am",
+              "%",
+              "stop %",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "G",
+              "%",
+              "C",
+              "%",
+              "G",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "%",
+              "F",
+              "E7",
+              "Am",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

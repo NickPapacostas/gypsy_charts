@@ -1,0 +1,63 @@
+{
+  "title": "Donna Lee",
+  "composer": "Charlie Parker",
+  "key": "Ab",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "Agd7h1bYk5M",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ab",
+              "F7",
+              "Bb7",
+              "%",
+              "Bbm",
+              "Eb7",
+              "Ab",
+              "Ebm Ab7"
+            ],
+            [
+              "Db",
+              "Dbm",
+              "Ab",
+              "F7",
+              "Bb7",
+              "%",
+              "Bbm",
+              "Eb7"
+            ],
+            [
+              "Ab",
+              "F7",
+              "Bb7",
+              "%",
+              "C7",
+              "%",
+              "Fm",
+              "C7"
+            ],
+            [
+              "Fm",
+              "C7",
+              "Fm",
+              "F°",
+              "Ab F7",
+              "Bbm Eb7",
+              "Ab",
+              "(Eb7)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

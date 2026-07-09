@@ -1,0 +1,68 @@
+{
+  "title": "But not for me",
+  "composer": "George Gershwin",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "qrrA1hCUo4E",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F7",
+              "Bb7",
+              "Eb",
+              "C7",
+              "F7",
+              "Bb7",
+              "Bbm",
+              "Eb7"
+            ],
+            [
+              "Ab",
+              "Db7",
+              "Eb",
+              "Cm",
+              "F7",
+              "%",
+              "Fm",
+              "Bb7"
+            ]
+          ]
+        },
+        {
+          "label": "A'",
+          "rows": [
+            [
+              "F7",
+              "Bb7",
+              "Eb",
+              "C7",
+              "F7",
+              "Bb7",
+              "Bbm",
+              "Eb7"
+            ],
+            [
+              "Ab",
+              "Db7",
+              "Eb",
+              "Cm",
+              "F7",
+              "Bb7",
+              "Eb",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

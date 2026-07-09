@@ -1,0 +1,63 @@
+{
+  "title": "My Heart Belongs to Daddy",
+  "composer": "Cole Porter",
+  "key": "Gm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "2d3Q5RbbQOQ",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "%",
+              "Aø",
+              "D7",
+              "%",
+              "%",
+              "Gm D7"
+            ],
+            [
+              "Gm",
+              "%",
+              "%",
+              "Aø",
+              "D7",
+              "%",
+              "%",
+              "Gm D7"
+            ],
+            [
+              "Gm",
+              "%",
+              "%",
+              "D7",
+              "%",
+              "%",
+              "%",
+              "Gm"
+            ],
+            [
+              "G",
+              "%",
+              "G7",
+              "C",
+              "Cm",
+              "Gm",
+              "D7",
+              "Gm"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "title": "Flambée Montalbanaise",
+  "composer": "Gus Viseur",
+  "key": "Cm",
+  "form": "intro A B A C A",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "0HVYYOozNSM",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Cm",
+              "CmMaj7",
+              "Cm7",
+              "Cm6",
+              "Cm7",
+              "Cm6",
+              "Fm",
+              "G7"
+            ],
+            [
+              "G7",
+              "%",
+              "%",
+              "%",
+              "%",
+              "%",
+              "Cm",
+              "G7"
+            ],
+            [
+              "Cm",
+              "CmMaj7",
+              "Cm7",
+              "Cm6",
+              "Gø",
+              "C7",
+              "Fm",
+              "%"
+            ],
+            [
+              "Fm",
+              "%",
+              "Cm",
+              "%",
+              "Ab7",
+              "G7",
+              "Cm",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Bb7",
+              "%",
+              "Eb",
+              "%",
+              "G7",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "Ab",
+              "Adim",
+              "Eb",
+              "C7",
+              "Fm",
+              "Bb7",
+              "Eb",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "C",
+              "C#dim",
+              "Dm",
+              "%",
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "C",
+              "C#dim",
+              "Dm",
+              "%",
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "C",
+              "C#dim",
+              "Dm",
+              "%",
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "C",
+              "C#dim",
+              "Dm",
+              "Ab7",
+              "G7",
+              "%",
+              "C",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

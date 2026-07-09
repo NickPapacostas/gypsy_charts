@@ -1,0 +1,63 @@
+{
+  "title": "Le pornographe",
+  "composer": "Georges Brassens",
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "HsIqq4T-3DU",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Am",
+              "%",
+              "B7",
+              "E7",
+              "C",
+              "%",
+              "E7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Am",
+              "%",
+              "B7",
+              "E7",
+              "C",
+              "%",
+              "E7",
+              "Am"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Dm",
+              "Am",
+              "B7 E7",
+              "Am A7",
+              "Dm G7",
+              "C",
+              "E7",
+              "Am"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

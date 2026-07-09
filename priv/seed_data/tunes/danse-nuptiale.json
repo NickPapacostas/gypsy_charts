@@ -1,0 +1,73 @@
+{
+  "title": "Danse Nuptiale",
+  "composer": "Django Reinhardt",
+  "key": "Bb",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 48,
+      "style_note": "Up Tempo Swing · 1947 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "Bb F7",
+              "%",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "C7 F7",
+              "1. Bb F7"
+            ],
+            [
+              "2. Bb"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "D7",
+              "%",
+              "G7",
+              "%"
+            ],
+            [
+              "C7",
+              "%",
+              "F7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "Bb F7",
+              "%",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "C7 F7",
+              "Bb F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

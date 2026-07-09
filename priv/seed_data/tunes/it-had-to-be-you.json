@@ -1,0 +1,76 @@
+{
+  "title": "It Had To Be You",
+  "composer": "Isham Jones",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 180,
+      "channel": "guitar_improvisation",
+      "youtube_id": "sM6uuyeCDCA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "D7",
+              "D7 B7",
+              "Em",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "Am7",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "C",
+              "Cm6",
+              "G B7",
+              "Em"
+            ],
+            [
+              "A7",
+              "D7",
+              "G",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

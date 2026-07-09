@@ -1,0 +1,81 @@
+{
+  "title": "Topsy",
+  "composer": "Edgar Battle",
+  "key": "Cm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 210,
+      "channel": "guitar_improvisation",
+      "youtube_id": "Pjf8CXT2XAg",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Cm Bb7",
+              "Ab7 G7",
+              "Cm Bb7",
+              "Ab7 G7"
+            ],
+            [
+              "Cm Bb7",
+              "Ab7 G7",
+              "Cm Bb7",
+              "Ab7 C7"
+            ],
+            [
+              "Fm C7",
+              "Fm C7",
+              "Fm C7",
+              "Fm G7"
+            ],
+            [
+              "Cm Bb7",
+              "Ab7 G7",
+              "Cm Bb7",
+              "Ab7 G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C7",
+              "%",
+              "F7",
+              "%"
+            ],
+            [
+              "Bb7",
+              "%",
+              "Eb",
+              "Dø G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Cm Bb7",
+              "Ab7 G7",
+              "Cm Bb7",
+              "Ab7 G7"
+            ],
+            [
+              "Cm Bb7",
+              "Ab7 G7",
+              "Cm Bb7",
+              "Ab7 G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

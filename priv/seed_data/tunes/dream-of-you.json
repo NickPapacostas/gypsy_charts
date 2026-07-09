@@ -1,0 +1,81 @@
+{
+  "title": "Dream of You",
+  "composer": "Django Reinhardt",
+  "key": "E",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 120,
+      "channel": "guitar_improvisation",
+      "youtube_id": "qHPc5edPKH4",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "B7sus4",
+              "%",
+              "%",
+              "% B7"
+            ],
+            [
+              "E E°",
+              "B7 E",
+              "E E°",
+              "B7 E"
+            ],
+            [
+              "B7sus4",
+              "%",
+              "%",
+              "% B7"
+            ],
+            [
+              "E E°",
+              "B7 E",
+              "E E°",
+              "B7 E"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am6",
+              "%",
+              "E/G#",
+              "%"
+            ],
+            [
+              "Am6",
+              "%",
+              "B7 C7",
+              "B7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "B7sus4",
+              "%",
+              "%",
+              "% B7"
+            ],
+            [
+              "E E°",
+              "B7 E",
+              "E E°",
+              "B7 E"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "I'll Never Smile Again",
+  "composer": "Ruth Lowe",
+  "key": "F",
+  "form": "AB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 87,
+      "style_note": "Medium Swing · 1947/47 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gm7",
+              "C7",
+              "F",
+              "F/A Abdim"
+            ],
+            [
+              "Gm7",
+              "C7",
+              "F",
+              "%"
+            ],
+            [
+              "A7",
+              "F",
+              "C7",
+              "F"
+            ],
+            [
+              "E7",
+              "Am (F/A Abdim)",
+              "Gm7",
+              "C7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Gm7",
+              "C7",
+              "F",
+              "F/A Abdim"
+            ],
+            [
+              "Gm7",
+              "C7",
+              "Aø (F)",
+              "D7"
+            ],
+            [
+              "Bb",
+              "Bbm",
+              "F",
+              "D7"
+            ],
+            [
+              "Gm7",
+              "C7",
+              "F Bbm C7",
+              "F"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

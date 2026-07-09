@@ -1,0 +1,103 @@
+{
+  "title": "Rythme Futur",
+  "composer": "Django Reinhardt",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 160,
+      "style_note": "Up Tempo Swing · 1940/47 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "C7/F# C7/C",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C7/F# C7/C",
+              "%"
+            ],
+            [
+              "F#+ G+",
+              "G#+ A+",
+              "G+ G#+",
+              "A+ A#+"
+            ],
+            [
+              "G#+ A+",
+              "A#+ B+",
+              "C+",
+              "%"
+            ],
+            [
+              "B+ C+",
+              "C#+ D+",
+              "C+ C#+",
+              "D+ D#+"
+            ],
+            [
+              "E+ D+",
+              "N.C. C+",
+              "Bb+ Ab+",
+              "N.C."
+            ],
+            [
+              "Db7/G",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "C7/F# C7/C",
+              "%",
+              "C7/F# C7/C",
+              "%"
+            ],
+            [
+              "N.C. (G7)",
+              "%",
+              "%",
+              "Dø"
+            ],
+            [
+              "G7 Ab7",
+              "%",
+              "G7 Ab7",
+              "%"
+            ],
+            [
+              "Db7",
+              "%",
+              "Db7",
+              "%"
+            ],
+            [
+              "G7 Ab7",
+              "G7",
+              "N.C.",
+              "N.C."
+            ],
+            [
+              "Db9#5",
+              "Eb9#5 E7#5",
+              "F9#5 F#9#5",
+              "G9#5"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

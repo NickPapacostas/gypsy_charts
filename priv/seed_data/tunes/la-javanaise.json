@@ -1,0 +1,59 @@
+{
+  "title": "La Javanaise",
+  "composer": "Serge Gainsbourg",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "bbD7DFX9et0",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "Dm",
+              "G7",
+              "Dm",
+              "G7",
+              "C",
+              "%"
+            ],
+            [
+              "C",
+              "C7",
+              "F",
+              "%",
+              "E7",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "F",
+              "F#°",
+              "C",
+              "A7",
+              "D7",
+              "%",
+              "Dm",
+              "G7"
+            ],
+            [
+              "D7",
+              "G7",
+              "C",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "title": "Just One Of Those Things",
+  "composer": "Cole Porter",
+  "key": "Dm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 230,
+      "channel": "guitar_improvisation",
+      "youtube_id": "4SdTMFEzXmc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "Bbm"
+            ],
+            [
+              "F/A",
+              "Abdim",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "F",
+              "F#dim",
+              "Gm7",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ab",
+              "%",
+              "Bbm7",
+              "Eb7"
+            ],
+            [
+              "Ab",
+              "Db7",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "F",
+              "%",
+              "Bø",
+              "Bbm6"
+            ],
+            [
+              "F/A",
+              "Abdim",
+              "Gm7",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "Bbm"
+            ],
+            [
+              "F/A",
+              "Abdim",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "F",
+              "Gm7 C7",
+              "F",
+              "Eb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "Bbm"
+            ],
+            [
+              "F/A",
+              "Abdim",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "F",
+              "Gm7 C7",
+              "F",
+              "A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "China Boy",
+  "composer": "Phil Boutelje",
+  "key": "F",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 260,
+      "channel": "guitar_improvisation",
+      "youtube_id": "m_m2oxLgqns",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "F",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "G7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Bbm6",
+              "%",
+              "F",
+              "Eb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ab",
+              "Eb7",
+              "Ab",
+              "Eb7"
+            ],
+            [
+              "Ab",
+              "Eb7",
+              "Ab D7",
+              "Gm7 C7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F",
+              "%",
+              "F°",
+              "%"
+            ],
+            [
+              "F",
+              "C7",
+              "F",
+              "C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

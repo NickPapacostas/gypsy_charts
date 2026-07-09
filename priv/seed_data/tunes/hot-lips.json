@@ -1,0 +1,77 @@
+{
+  "title": "Hot Lips",
+  "composer": "Busse / Lange / Davis",
+  "key": "Bb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 79,
+      "style_note": "Medium Swing · 1937 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "F7",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Bb",
+              "%",
+              "F",
+              "%"
+            ],
+            [
+              "C7",
+              "%",
+              "F7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "F7",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb7",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "Gm",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "Bb F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

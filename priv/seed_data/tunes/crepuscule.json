@@ -1,0 +1,74 @@
+{
+  "title": "Crépuscule",
+  "composer": "Django Reinhardt",
+  "key": "F",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 46,
+      "style_note": "Medium Swing · 1941/47 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F C7",
+              "%",
+              "%",
+              "F7"
+            ],
+            [
+              "Bb",
+              "Bbm",
+              "1. F (Db7)",
+              "C7"
+            ],
+            [
+              "2. F Bbm C7",
+              "F Db7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Gb Db7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "%",
+              "%",
+              "Gb",
+              "C7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F C7",
+              "%",
+              "%",
+              "F7"
+            ],
+            [
+              "Bb",
+              "Bbm",
+              "F Bbm C7",
+              "F"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

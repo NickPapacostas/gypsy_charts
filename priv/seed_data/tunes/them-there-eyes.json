@@ -1,0 +1,76 @@
+{
+  "title": "Them There Eyes",
+  "composer": "Maceo Pinkard / Doris Tauber / William Tracey",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 230,
+      "channel": "guitar_improvisation",
+      "youtube_id": "XZOOj0NE7cc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "D",
+              "%",
+              "C#7",
+              "%"
+            ],
+            [
+              "D",
+              "%",
+              "Em (B7)",
+              "Em"
+            ],
+            [
+              "F#7",
+              "%",
+              "Bm",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "A7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "D",
+              "%",
+              "C#7",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "G",
+              "%"
+            ],
+            [
+              "G",
+              "G#dim",
+              "D",
+              "B7"
+            ],
+            [
+              "E7",
+              "A7",
+              "D B7",
+              "Em7 A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

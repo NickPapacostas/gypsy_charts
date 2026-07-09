@@ -1,0 +1,66 @@
+{
+  "title": "Black Orpheus",
+  "composer": "Luiz Bonfá",
+  "key": "Am",
+  "form": null,
+  "aliases": [
+    "Manhã de Carnaval",
+    "Manha de Carnaval"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "0TFQ7X9A99k",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "Bø E7",
+              "Am",
+              "Bø E7",
+              "Am",
+              "Dm G7",
+              "C",
+              "C#°"
+            ],
+            [
+              "Dm",
+              "G7",
+              "C",
+              "F",
+              "Bø",
+              "E7",
+              "Am",
+              "Bø E7"
+            ],
+            [
+              "Am",
+              "Bø E7",
+              "Am",
+              "Bø E7",
+              "Eø",
+              "A7",
+              "Dm",
+              "%"
+            ],
+            [
+              "Dm Dm/C",
+              "Bø E7",
+              "Am Am/C",
+              "F",
+              "Bø",
+              "E7",
+              "Am",
+              "Bø E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

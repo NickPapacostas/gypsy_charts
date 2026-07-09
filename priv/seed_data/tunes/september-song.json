@@ -1,0 +1,63 @@
+{
+  "title": "September Song",
+  "composer": "Kurt Weill",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "uSZxTjgK_QQ",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C7",
+              "Eb7",
+              "G Bbdim Am",
+              "Bm",
+              "A7",
+              "Aø D7",
+              "G Cm",
+              "G Db7"
+            ],
+            [
+              "C7",
+              "Eb7",
+              "G Bbdim Am",
+              "Bm",
+              "A7",
+              "Aø D7",
+              "G Cm",
+              "G G7"
+            ],
+            [
+              "Cm",
+              "%",
+              "C#dim",
+              "%",
+              "Cm",
+              "%",
+              "C#dim",
+              "D7 Db7"
+            ],
+            [
+              "C7",
+              "Eb7",
+              "G Bbdim Am",
+              "Bm",
+              "A7",
+              "Aø D7",
+              "G Cm",
+              "G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

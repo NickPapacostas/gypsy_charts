@@ -1,0 +1,83 @@
+{
+  "title": "Sweet Sue",
+  "composer": "Victor Young",
+  "key": "G",
+  "form": null,
+  "aliases": [
+    "Sweet Sue, Just You"
+  ],
+  "charts": [
+    {
+      "bpm": 180,
+      "channel": "guitar_improvisation",
+      "youtube_id": "6ggVm0UVEiQ",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am7",
+              "D7",
+              "Am7",
+              "D7"
+            ],
+            [
+              "G",
+              "G D7",
+              "G",
+              "%"
+            ],
+            [
+              "Am7",
+              "D7",
+              "Am7",
+              "D7"
+            ],
+            [
+              "G",
+              "G D7",
+              "G",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G7",
+              "Bm/F#",
+              "Dm/F",
+              "E7"
+            ],
+            [
+              "Am",
+              "%",
+              "Cm6",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am7",
+              "D7",
+              "Am7",
+              "D7"
+            ],
+            [
+              "G",
+              "G D7",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

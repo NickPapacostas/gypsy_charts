@@ -1,0 +1,88 @@
+{
+  "title": "Please Be Kind",
+  "composer": "Cahn / Chaplin",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 153,
+      "style_note": "Medium Swing · 1938 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "C Ebdim",
+              "Dm7 G7",
+              "%"
+            ],
+            [
+              "C/E",
+              "C/E Ebdim (Ebdim/E)",
+              "Dm7 G7",
+              "%"
+            ],
+            [
+              "C",
+              "Gm7 C7",
+              "F",
+              "% (Eb7 D7 Db7)"
+            ],
+            [
+              "D7",
+              "%",
+              "Dm7",
+              "Dm7 G7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "C",
+              "C/E Ebdim",
+              "Dm7 G7",
+              "%"
+            ],
+            [
+              "C",
+              "Gm7 C7",
+              "F",
+              "%"
+            ],
+            [
+              "Fm",
+              "%",
+              "C",
+              "Em7 A7"
+            ],
+            [
+              "Dm7",
+              "G7",
+              "C",
+              "C G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "Dø/Ab",
+              "B7",
+              "C9"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

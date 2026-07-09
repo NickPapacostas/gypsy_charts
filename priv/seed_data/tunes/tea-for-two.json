@@ -1,0 +1,76 @@
+{
+  "title": "Tea For Two",
+  "composer": "Vincent Youmans",
+  "key": "Ab",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 180,
+      "channel": "guitar_improvisation",
+      "youtube_id": "jdv0EUE3Bm4",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bbm7 Eb7",
+              "%",
+              "Ab",
+              "Ab/C Bdim"
+            ],
+            [
+              "Bbm7 Eb7",
+              "%",
+              "Ab",
+              "%"
+            ],
+            [
+              "Dm7 G7",
+              "%",
+              "C",
+              "C/E Ebdim"
+            ],
+            [
+              "Dm7 G7",
+              "%",
+              "C",
+              "Eb7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bbm7 Eb7",
+              "%",
+              "Ab",
+              "Ab/C Bdim"
+            ],
+            [
+              "Bbm7 Eb7",
+              "%",
+              "Cø",
+              "F7"
+            ],
+            [
+              "Bbm F7",
+              "%",
+              "Bbm",
+              "Dbm6"
+            ],
+            [
+              "Ab/C Bdim",
+              "Bbm7 Eb7",
+              "Ab Eb7",
+              "Ab"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Douce Ambiance",
+  "composer": "Django Reinhardt",
+  "key": "Gm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "Bz5K3OQzzVc",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gm",
+              "D7",
+              "Gm F7",
+              "Bb"
+            ],
+            [
+              "Aø D7",
+              "Gm",
+              "Ab6",
+              "D7"
+            ],
+            [
+              "Gm",
+              "D7",
+              "Gm F7",
+              "Bb"
+            ],
+            [
+              "Aø D7",
+              "Gm",
+              "A7 D7",
+              "Gm"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Abm6",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Am6",
+              "%",
+              "F7 E7 Eb7",
+              "C#7 D7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gm",
+              "D7",
+              "Gm F7",
+              "Bb"
+            ],
+            [
+              "Aø D7",
+              "Gm",
+              "A7 D7",
+              "Gm D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

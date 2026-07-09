@@ -1,0 +1,76 @@
+{
+  "title": "Django's Tiger",
+  "composer": "Django Reinhardt",
+  "key": "A",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 170,
+      "channel": "guitar_improvisation",
+      "youtube_id": "oqWLMZdJo5s",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "A",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "A/C#",
+              "C°",
+              "E7/B",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "F7",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "A C°",
+              "Bm7 E7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "A",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Em7",
+              "A7",
+              "D",
+              "%"
+            ],
+            [
+              "D",
+              "D#°",
+              "A/E",
+              "F#7"
+            ],
+            [
+              "B7",
+              "E7",
+              "A C°",
+              "Bm7 E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

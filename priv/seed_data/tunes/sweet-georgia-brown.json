@@ -1,0 +1,63 @@
+{
+  "title": "Sweet Georgia Brown",
+  "composer": "Ben Bernie / Maceo Pinkard / Kenneth Casey",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 200,
+      "channel": "clement_reboul",
+      "youtube_id": "A7-VtafXaa0",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "E7",
+              "%",
+              "%",
+              "%",
+              "A7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "%",
+              "%",
+              "G",
+              "D7",
+              "G",
+              "B7"
+            ],
+            [
+              "E7",
+              "%",
+              "%",
+              "%",
+              "A7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Em",
+              "B7",
+              "Em",
+              "B7",
+              "G7 F#7",
+              "F7 E7",
+              "A7 D7",
+              "G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

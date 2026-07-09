@@ -1,0 +1,77 @@
+{
+  "title": "I'll Never Be The Same",
+  "composer": "Malneck / Signorelli / Kahn",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 86,
+      "style_note": "Ballad · 1949 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb7 D7",
+              "%",
+              "G D7",
+              "G"
+            ],
+            [
+              "Eb7 D7",
+              "%",
+              "G D7",
+              "G"
+            ],
+            [
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Eb7 D7",
+              "%",
+              "G D7",
+              "G"
+            ],
+            [
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "Cm",
+              "F7 (Cm Cdim)",
+              "G (Bø)",
+              "E7"
+            ],
+            [
+              "Eb7 D7",
+              "%",
+              "G D7",
+              "G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

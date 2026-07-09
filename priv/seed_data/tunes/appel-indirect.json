@@ -1,0 +1,128 @@
+{
+  "title": "Appel Indirect",
+  "composer": "Django Reinhardt",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 11,
+      "style_note": "Up Tempo Swing · 1938 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "B C",
+              "%",
+              "B C",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C7#11",
+              "%",
+              "C7#11",
+              "%"
+            ],
+            [
+              "C7#11",
+              "%",
+              "C",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Db7#11",
+              "%",
+              "Db7#11",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C7#11",
+              "%",
+              "C7#11",
+              "%"
+            ],
+            [
+              "C7#11",
+              "%",
+              "C",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "C",
+              "%",
+              "1. C",
+              "G7",
+              "2. C",
+              "C Ab7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Db",
+              "%",
+              "Db",
+              "%"
+            ],
+            [
+              "Db",
+              "%",
+              "Db",
+              "G7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "C",
+              "%",
+              "C",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Gipsy Swing",
+  "composer": "Django Reinhardt",
+  "key": "Gm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 150,
+      "channel": "guitar_improvisation",
+      "youtube_id": "ijZe-pE-T9Q",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "Gm",
+              "%"
+            ],
+            [
+              "Eb",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "Gm F",
+              "Eb7 D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

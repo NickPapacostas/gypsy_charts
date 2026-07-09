@@ -1,0 +1,60 @@
+{
+  "title": "Souvenirs",
+  "composer": "Reinhardt / Grappelli",
+  "key": "A",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 171,
+      "style_note": "Medium Swing · 1938 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "A",
+              "Bbdim",
+              "Bm7",
+              "E7"
+            ],
+            [
+              "A",
+              "Bbdim",
+              "Bm7",
+              "E7"
+            ],
+            [
+              "1. A7",
+              "Bb7",
+              "Eb/Bb",
+              "B7"
+            ],
+            [
+              "E B7",
+              "%",
+              "E E/D",
+              "Am/C E7/B"
+            ],
+            [
+              "2. A7",
+              "%",
+              "D",
+              "Bø"
+            ],
+            [
+              "A/C#",
+              "F7",
+              "E7",
+              "A E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

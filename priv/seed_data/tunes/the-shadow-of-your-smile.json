@@ -1,0 +1,76 @@
+{
+  "title": "The Shadow Of Your Smile",
+  "composer": "Johnny Mandel",
+  "key": "Em",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 110,
+      "channel": "guitar_improvisation",
+      "youtube_id": "w4KXsSZS-34",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "F#m7",
+              "B7",
+              "Em",
+              "%"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G",
+              "C"
+            ],
+            [
+              "F#ø",
+              "B7",
+              "Em",
+              "Emmaj7 Em7"
+            ],
+            [
+              "C#ø",
+              "F#7",
+              "F#ø",
+              "B7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F#m7",
+              "B7",
+              "Em",
+              "%"
+            ],
+            [
+              "Am7",
+              "D7",
+              "Bø",
+              "E7"
+            ],
+            [
+              "Am",
+              "Cm6",
+              "Bm7",
+              "E7"
+            ],
+            [
+              "A7",
+              "D7",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

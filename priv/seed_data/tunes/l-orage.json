@@ -1,0 +1,56 @@
+{
+  "title": "L'Orage",
+  "composer": "Georges Brassens",
+  "key": "Em",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "fStXx15b_-M",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em",
+              "%",
+              "%",
+              "%",
+              "A7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "D",
+              "%",
+              "%",
+              "%",
+              "F#7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Bm",
+              "%",
+              "C#7",
+              "F#7",
+              "Bm",
+              "Em A7",
+              "G7 F#7",
+              "Bm"
+            ],
+            [
+              "Bm"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

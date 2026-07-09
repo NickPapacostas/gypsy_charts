@@ -1,0 +1,65 @@
+{
+  "title": "Les Champs-Élysées",
+  "composer": "Mike Wilsh",
+  "key": "G",
+  "form": null,
+  "aliases": [
+    "Waterloo Road"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "6xEinj7xmyU",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "Interlude",
+          "rows": [
+            [
+              "Am D7",
+              "G Em",
+              "Am D7",
+              "G",
+              "Am D7",
+              "G Em",
+              "Am D7",
+              "G"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G B7",
+              "Em G7",
+              "C G",
+              "A7 D7",
+              "G B7",
+              "Em G7",
+              "C G",
+              "A7 D7 G"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G B7",
+              "Em G7",
+              "C G",
+              "A7 D7",
+              "G B7",
+              "Em G7",
+              "C G",
+              "A7 D7 G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

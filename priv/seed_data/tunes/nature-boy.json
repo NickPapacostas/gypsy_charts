@@ -1,0 +1,76 @@
+{
+  "title": "Nature Boy",
+  "composer": "Eden Ahbez",
+  "key": "Dm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 75,
+      "channel": "guitar_improvisation",
+      "youtube_id": "lR8ghxilMOc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm Bø",
+              "Gm A7",
+              "Dm Bø",
+              "Gm A7"
+            ],
+            [
+              "Dm DmΔ",
+              "Dm7 Dm6",
+              "Dm",
+              "Eø A7"
+            ],
+            [
+              "Eø",
+              "A7",
+              "Dm",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "A7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm Bø",
+              "Gm A7",
+              "Dm Bø",
+              "Gm A7"
+            ],
+            [
+              "Dm DmΔ",
+              "Dm7 Dm6",
+              "Dm",
+              "Eø A7"
+            ],
+            [
+              "Eø",
+              "A7",
+              "Bb",
+              "%"
+            ],
+            [
+              "E7",
+              "A7",
+              "Dm",
+              "Dm A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

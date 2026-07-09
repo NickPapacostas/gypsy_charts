@@ -1,0 +1,78 @@
+{
+  "title": "The Sheik of Araby",
+  "composer": "Ted Snyder",
+  "key": "Bb",
+  "form": null,
+  "aliases": [
+    "The Sheik Of Araby"
+  ],
+  "charts": [
+    {
+      "bpm": 250,
+      "channel": "guitar_improvisation",
+      "youtube_id": "hjPGTw8q2OA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "Cm7 G7",
+              "Cm7"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Bb/D",
+              "Dbdim",
+              "Cm7 G7",
+              "Cm7"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "F7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "Cm7 G7",
+              "Cm7"
+            ],
+            [
+              "F7",
+              "E7 Eb7",
+              "D7",
+              "%"
+            ],
+            [
+              "G7",
+              "%",
+              "C7",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

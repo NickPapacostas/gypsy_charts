@@ -1,0 +1,134 @@
+{
+  "title": "Balajo",
+  "composer": "Joe Privat",
+  "key": "G",
+  "form": "AABACA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 18,
+      "style_note": "Waltz (3/4) · Joe Privat version in \"Les archives de l'accordéon\"",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "Eb/Bb",
+              "G",
+              "%",
+              "G/B",
+              "Bbdim",
+              "Am",
+              "G#dim"
+            ],
+            [
+              "Am",
+              "Am7",
+              "D7",
+              "%",
+              "Am",
+              "Cm",
+              "G/D",
+              "D7"
+            ],
+            [
+              "G",
+              "Eb/Bb",
+              "G",
+              "%",
+              "E7",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "Am",
+              "Cm",
+              "G/D",
+              "E7",
+              "A7",
+              "D7",
+              "G",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "A7",
+              "%",
+              "D",
+              "Ddim",
+              "Em7",
+              "A7",
+              "Fdim",
+              "D/F#"
+            ],
+            [
+              "F#7",
+              "%",
+              "Bm",
+              "G",
+              "D/A",
+              "A7",
+              "D",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "C",
+          "rows": [
+            [
+              "C",
+              "%",
+              "Cdim",
+              "C",
+              "C/E",
+              "Ebdim",
+              "Dm7",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "%",
+              "D7",
+              "%",
+              "G7",
+              "%"
+            ],
+            [
+              "C",
+              "%",
+              "Cdim",
+              "C",
+              "A7",
+              "%",
+              "Dm",
+              "%"
+            ],
+            [
+              "Fm",
+              "%",
+              "Eø",
+              "A7",
+              "D7",
+              "G7",
+              "C",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

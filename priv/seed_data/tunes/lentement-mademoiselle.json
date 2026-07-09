@@ -1,0 +1,81 @@
+{
+  "title": "Lentement Mademoiselle",
+  "composer": null,
+  "key": "Bbm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 90,
+      "channel": "guitar_improvisation",
+      "youtube_id": "4GY4pqMHPOQ",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bbm7",
+              "Bbm6 A°",
+              "Bbm7",
+              "Bbm6 A°"
+            ],
+            [
+              "Bbm7",
+              "Bbm6 B°",
+              "Ab/c",
+              "Ab/c A°"
+            ],
+            [
+              "Bbm7",
+              "Bbm6 A°",
+              "Bbm7",
+              "Bbm6 A°"
+            ],
+            [
+              "Bbm7",
+              "Bbm6 B°",
+              "Ab/c",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ebm/Gb",
+              "F7",
+              "Bbm7",
+              "%"
+            ],
+            [
+              "Dbm/E",
+              "Eb7",
+              "Ab",
+              "stop F7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bbm7",
+              "Bbm6 A°",
+              "Bbm7",
+              "Bbm6 A°"
+            ],
+            [
+              "Bbm7",
+              "Bbm6 B°",
+              "Db°",
+              "Ab stop"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

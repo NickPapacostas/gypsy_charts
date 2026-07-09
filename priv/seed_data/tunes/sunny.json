@@ -1,0 +1,43 @@
+{
+  "title": "Sunny",
+  "composer": "Bobby Hebb",
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 100,
+      "channel": "clement_reboul",
+      "youtube_id": "GtXuxrligqY",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "Gm C7",
+              "F",
+              "Bø E7",
+              "Am",
+              "Gm C7",
+              "F",
+              "Bø E7"
+            ],
+            [
+              "Am",
+              "Gm C7",
+              "F",
+              "Bb7",
+              "Bm",
+              "E7",
+              "Am",
+              "E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

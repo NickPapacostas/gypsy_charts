@@ -1,0 +1,49 @@
+{
+  "title": "La Vie en Rose",
+  "composer": "Louiguy",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "7hDgvO-xcFM",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "G/B Bb°",
+              "Am7 E7",
+              "Am Am7M",
+              "Am7 Am6",
+              "Am7 D7",
+              "G D7"
+            ],
+            [
+              "G",
+              "%",
+              "Dm7 G7",
+              "C",
+              "Cm",
+              "G E7",
+              "A7",
+              "Am7 D7"
+            ],
+            [
+              "G",
+              "%",
+              "Am7 D7",
+              "G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

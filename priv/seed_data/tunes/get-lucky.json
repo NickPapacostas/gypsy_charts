@@ -1,0 +1,43 @@
+{
+  "title": "Get Lucky",
+  "composer": "Daft Punk",
+  "key": "Bm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "UfaE0xEy_M4",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bm",
+              "%",
+              "D",
+              "%",
+              "F#m",
+              "%",
+              "E",
+              "%"
+            ],
+            [
+              "Bm",
+              "%",
+              "D",
+              "%",
+              "F#m",
+              "%",
+              "E",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

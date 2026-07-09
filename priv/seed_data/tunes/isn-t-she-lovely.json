@@ -1,0 +1,43 @@
+{
+  "title": "Isn't She Lovely",
+  "composer": "Stevie Wonder",
+  "key": "Em",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "79fMemQvtkA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em",
+              "A7",
+              "Am D7",
+              "G B7",
+              "Em",
+              "A7",
+              "Am D7",
+              "G G7"
+            ],
+            [
+              "CM7",
+              "B7",
+              "Em",
+              "A7",
+              "Am Bm",
+              "C C/D",
+              "G",
+              "B7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

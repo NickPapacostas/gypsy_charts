@@ -1,0 +1,53 @@
+{
+  "title": "Clopin Clopant",
+  "composer": "Bruno Coquatrix",
+  "key": "F",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 110,
+      "channel": "guitar_improvisation",
+      "youtube_id": "M5i66OOXG4o",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Db7 C7",
+              "F",
+              "Db7 C7",
+              "F"
+            ],
+            [
+              "A7",
+              "F Ab°",
+              "Gm7 C7",
+              "F"
+            ],
+            [
+              "Db7 C7",
+              "F",
+              "Db7 C7",
+              "F"
+            ],
+            [
+              "A7",
+              "F Ab°",
+              "Gm7 C7",
+              "F7"
+            ],
+            [
+              "Bb Bbm",
+              "F D7",
+              "Db7 C7",
+              "F"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

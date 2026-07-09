@@ -1,0 +1,81 @@
+{
+  "title": "Daphné",
+  "composer": "Django Reinhardt",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "3sOpSc4N4-k",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "D Bm7",
+              "Em7 A7",
+              "D Bm7",
+              "Em7 A7"
+            ],
+            [
+              "D D7",
+              "G Gm",
+              "D",
+              "Em7 A7"
+            ],
+            [
+              "D Bm7",
+              "Em7 A7",
+              "D Bm7",
+              "Em7 A7"
+            ],
+            [
+              "D D7",
+              "G Gm",
+              "D A7",
+              "D Bb7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Eb Cm7",
+              "Fm7 Bb7",
+              "Eb Cm7",
+              "Fm7 Bb7"
+            ],
+            [
+              "Eb Cm7",
+              "Fm7 Bb7",
+              "Eb",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "D Bm7",
+              "Em7 A7",
+              "D Bm7",
+              "Em7 A7"
+            ],
+            [
+              "D D7",
+              "G Gm",
+              "D",
+              "Em7 A7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

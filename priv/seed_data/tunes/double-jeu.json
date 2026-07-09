@@ -1,0 +1,68 @@
+{
+  "title": "Double Jeu",
+  "composer": "Stochelo Rosenberg",
+  "key": "Em",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "GSDgSzkzwsI",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Em",
+              "%",
+              "F#7",
+              "%",
+              "F#ø",
+              "B7",
+              "Em",
+              "B7"
+            ],
+            [
+              "Em",
+              "%",
+              "F#7",
+              "%",
+              "F#ø",
+              "B7",
+              "Em",
+              "E7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Am",
+              "D7",
+              "G",
+              "C",
+              "F#ø",
+              "B7",
+              "Em",
+              "E7"
+            ],
+            [
+              "Am",
+              "D7",
+              "G",
+              "C",
+              "F#7",
+              "%",
+              "F#ø",
+              "B7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

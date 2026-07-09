@@ -1,0 +1,81 @@
+{
+  "title": "Webster",
+  "composer": "Django Reinhardt",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 200,
+      "channel": "guitar_improvisation",
+      "youtube_id": "ILX-h8-iPdU",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "Ebdim",
+              "Fm7",
+              "B7"
+            ],
+            [
+              "Fm7",
+              "Bb7",
+              "%",
+              "Eb Bb7"
+            ],
+            [
+              "Eb",
+              "Ebdim",
+              "Fm7",
+              "B7"
+            ],
+            [
+              "Fm7",
+              "Bb7",
+              "%",
+              "Eb"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb7",
+              "%",
+              "Ab",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Eb",
+              "Ebdim",
+              "Fm7",
+              "B7"
+            ],
+            [
+              "Fm7",
+              "Bb7",
+              "%",
+              "Eb Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

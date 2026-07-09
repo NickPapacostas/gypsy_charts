@@ -1,0 +1,81 @@
+{
+  "title": "Cheek to Cheek",
+  "composer": "Irving Berlin",
+  "key": "C",
+  "form": "AABBCA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "DFTKaEOVthU",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C Am7",
+              "Dm7 G7",
+              "C Am7",
+              "Dm7 G7"
+            ],
+            [
+              "C Am7",
+              "Ebdim Em7",
+              "E7",
+              "A7"
+            ],
+            [
+              "Dm7",
+              "G7",
+              "Eø",
+              "A7"
+            ],
+            [
+              "Dm7",
+              "G7",
+              "C Am7",
+              "Dm7 G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm7 G7",
+              "C",
+              "Dm7 G7",
+              "C"
+            ],
+            [
+              "Dm7 G7",
+              "C A7",
+              "Dm7 G7",
+              "C"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Cm",
+              "%",
+              "Adim",
+              "%"
+            ],
+            [
+              "Abdim",
+              "%",
+              "Am7 D7",
+              "Dm7 G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

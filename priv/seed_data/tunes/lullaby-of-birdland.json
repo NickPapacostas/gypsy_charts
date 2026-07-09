@@ -1,0 +1,63 @@
+{
+  "title": "Lullaby of Birdland",
+  "composer": "George Shearing",
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "YtVGAZZA5cQ",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "B7 E7",
+              "Am",
+              "Dm G7",
+              "C Am",
+              "Dm G7",
+              "C",
+              "Bø E7"
+            ],
+            [
+              "Am",
+              "B7 E7",
+              "Am",
+              "Dm G7",
+              "C Am",
+              "Dm G7",
+              "C",
+              "%"
+            ],
+            [
+              "Eø A7",
+              "Dm",
+              "Dø G7",
+              "C",
+              "Eø A7",
+              "Dm",
+              "Dø G7",
+              "C E7"
+            ],
+            [
+              "Am",
+              "B7 E7",
+              "Am",
+              "Dm G7",
+              "C Am",
+              "Dm G7",
+              "C",
+              "Bø E7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

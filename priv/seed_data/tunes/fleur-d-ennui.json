@@ -1,0 +1,74 @@
+{
+  "title": "Fleur D'ennui",
+  "composer": "Django Reinhardt",
+  "key": "F",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 69,
+      "style_note": "Bolero · 1946 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F",
+              "%",
+              "%",
+              "% (Cm6)"
+            ],
+            [
+              "Dbm6",
+              "% (C7)",
+              "1. F",
+              "F"
+            ],
+            [
+              "2. F Bbm",
+              "F Ab7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Db",
+              "Ab7",
+              "Db",
+              "Eb7 Ab7"
+            ],
+            [
+              "Db",
+              "Ab7",
+              "Db",
+              "C7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F",
+              "%",
+              "%",
+              "% (Cm6)"
+            ],
+            [
+              "Dbm6",
+              "%",
+              "F Bbm",
+              "F"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

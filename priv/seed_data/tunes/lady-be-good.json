@@ -1,0 +1,83 @@
+{
+  "title": "Lady Be Good",
+  "composer": "George & Ira Gershwin",
+  "key": "G",
+  "form": null,
+  "aliases": [
+    "Oh, Lady Be Good"
+  ],
+  "charts": [
+    {
+      "bpm": 180,
+      "channel": "guitar_improvisation",
+      "youtube_id": "0K0v4M7Tx0s",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "C7",
+              "G",
+              "G Bb°"
+            ],
+            [
+              "D7",
+              "%",
+              "G Bb°",
+              "Am7 D7"
+            ],
+            [
+              "G",
+              "C7",
+              "G",
+              "G Bb°"
+            ],
+            [
+              "D7",
+              "%",
+              "G D7",
+              "G"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "C#°",
+              "G",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "C7",
+              "G",
+              "G Bb°"
+            ],
+            [
+              "D7",
+              "%",
+              "G Bb°",
+              "Am7 D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

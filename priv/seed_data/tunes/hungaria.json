@@ -1,0 +1,76 @@
+{
+  "title": "Hungaria",
+  "composer": "Django Reinhardt",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 220,
+      "channel": "guitar_improvisation",
+      "youtube_id": "XtHqtSGS4AY",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "Ab",
+              "%"
+            ],
+            [
+              "G",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "G/B",
+              "Bbdim",
+              "Am7",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "Ab",
+              "%"
+            ],
+            [
+              "G",
+              "%",
+              "E7",
+              "%"
+            ],
+            [
+              "Am",
+              "Cm6",
+              "G/B",
+              "Bbdim"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

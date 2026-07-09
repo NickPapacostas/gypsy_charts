@@ -1,0 +1,76 @@
+{
+  "title": "Some Of These Days",
+  "composer": "Shelton Brooks",
+  "key": "Em",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 240,
+      "channel": "guitar_improvisation",
+      "youtube_id": "1qyVqPqkWXM",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "B7",
+              "%",
+              "Em",
+              "%"
+            ],
+            [
+              "B7",
+              "%",
+              "Em",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "A7",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "C#°",
+              "%",
+              "G/D",
+              "E7"
+            ],
+            [
+              "A7",
+              "D7",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

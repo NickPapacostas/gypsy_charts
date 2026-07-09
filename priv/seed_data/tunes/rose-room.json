@@ -1,0 +1,76 @@
+{
+  "title": "Rose Room",
+  "composer": "Art Hickman",
+  "key": "F",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "8wZQJlIbkpE",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G7",
+              "C7",
+              "F",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Bbm",
+              "%",
+              "F",
+              "D7"
+            ],
+            [
+              "G7",
+              "%",
+              "C7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G7",
+              "C7",
+              "F",
+              "%"
+            ],
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Bbm",
+              "%",
+              "F",
+              "D7"
+            ],
+            [
+              "G7",
+              "C7",
+              "F",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

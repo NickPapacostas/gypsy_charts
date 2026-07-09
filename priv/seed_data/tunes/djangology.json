@@ -1,0 +1,75 @@
+{
+  "title": "Djangology",
+  "composer": "Django Reinhardt",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 170,
+      "channel": "guitar_improvisation",
+      "youtube_id": "vk1mPbKzqUc",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C#ø",
+              "Cm6",
+              "G/B",
+              "Bbdim"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G",
+              "%"
+            ],
+            [
+              "C#ø",
+              "Cm6",
+              "G/B",
+              "Bbdim"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Ab Eb7",
+              "Ab",
+              "A E7",
+              "A"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C#ø",
+              "Cm6",
+              "G/B",
+              "Bbdim"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

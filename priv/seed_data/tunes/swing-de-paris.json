@@ -1,0 +1,63 @@
+{
+  "title": "Swing De Paris",
+  "composer": "Reinhardt / Grappelli",
+  "key": "C",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 186,
+      "style_note": "Medium Swing · 1940/47 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "C",
+              "%",
+              "%",
+              "C7"
+            ],
+            [
+              "F (F7)",
+              "Fm (F7)",
+              "C",
+              "% (Ebdim)"
+            ],
+            [
+              "G7",
+              "%",
+              "1. C G7",
+              "C G7"
+            ],
+            [
+              "2. C G7",
+              "C E7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "A",
+              "E7",
+              "A",
+              "E7"
+            ],
+            [
+              "A",
+              "E7",
+              "A",
+              "G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

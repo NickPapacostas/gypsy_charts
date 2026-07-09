@@ -1,0 +1,76 @@
+{
+  "title": "How High The Moon",
+  "composer": "Morgan Lewis",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 210,
+      "channel": "guitar_improvisation",
+      "youtube_id": "oQfWpo6c8kY",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "F",
+              "%",
+              "Fm7",
+              "Bb7"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "Gm",
+              "%"
+            ],
+            [
+              "Bm7",
+              "E7",
+              "Am7",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "G",
+              "%",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "F",
+              "%",
+              "Fm7",
+              "Bb7"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "G",
+              "E7"
+            ],
+            [
+              "Am7",
+              "D7",
+              "G E7",
+              "Am7 D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Bossa Dorado",
+  "composer": "Dorado Schmitt",
+  "key": "Dm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "clement_reboul",
+      "youtube_id": "LnXf-jzvqiE",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Dm",
+              "%",
+              "E7",
+              "%",
+              "Eø",
+              "A7",
+              "Dm",
+              "A7"
+            ],
+            [
+              "Dm",
+              "%",
+              "E7",
+              "%",
+              "Eø",
+              "A7",
+              "Dm",
+              "%"
+            ],
+            [
+              "Aø",
+              "D7",
+              "Gm",
+              "%",
+              "E7",
+              "%",
+              "Eø",
+              "A7"
+            ],
+            [
+              "Dm",
+              "%",
+              "E7",
+              "%",
+              "Eø",
+              "A7",
+              "Dm",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

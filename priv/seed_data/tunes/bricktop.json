@@ -1,0 +1,35 @@
+{
+  "title": "Bricktop",
+  "composer": "Django Reinhardt",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 250,
+      "channel": "guitar_improvisation",
+      "youtube_id": "V4sPemRlLx4",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C#ø D7/C",
+              "G/B",
+              "C#ø D7/C",
+              "G/B"
+            ],
+            [
+              "C#ø D7/C",
+              "G/B C7/Bb",
+              "F/A Ab",
+              "G6"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

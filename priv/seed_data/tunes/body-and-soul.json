@@ -1,0 +1,73 @@
+{
+  "title": "Body And Soul",
+  "composer": "Heyman / Green / Sour / Eyton",
+  "key": "Eb",
+  "form": "ABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 29,
+      "style_note": "Ballad · 1937 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Fm7",
+              "Bb7#5",
+              "Eb Bb7",
+              "Eb/G Gbdim"
+            ],
+            [
+              "Fm7",
+              "Bb7 Bdim",
+              "Cm Fm7 Bb7",
+              "1. Eb C7"
+            ],
+            [
+              "2. Eb B7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "E B7",
+              "%",
+              "%",
+              "%"
+            ],
+            [
+              "Em7 A7",
+              "D Fdim",
+              "Em7 A7",
+              "D7 Db7 C7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Fm7",
+              "Bb7#5",
+              "Eb Bb7",
+              "Eb/G Gbdim"
+            ],
+            [
+              "Fm7",
+              "Bb7 Bdim",
+              "Cm Fm7 Bb7",
+              "Eb C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

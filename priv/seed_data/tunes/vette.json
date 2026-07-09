@@ -1,0 +1,100 @@
+{
+  "title": "Vette",
+  "composer": "Django Reinhardt",
+  "key": "G",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 204,
+      "style_note": "Medium Swing · 1947 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "%",
+              "C",
+              "%",
+              "G",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "G/B",
+              "Bbdim",
+              "Am7",
+              "D7",
+              "1. Am7",
+              "D7",
+              "G",
+              "D7"
+            ],
+            [
+              "2. Am7",
+              "D7",
+              "G",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Eb",
+              "%",
+              "Fm7",
+              "Bb7",
+              "Eb",
+              "Bb7",
+              "Eb",
+              "%"
+            ],
+            [
+              "A7",
+              "%",
+              "D",
+              "%",
+              "Gm",
+              "%",
+              "D",
+              "D7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G",
+              "%",
+              "C",
+              "%",
+              "G",
+              "%",
+              "Cm",
+              "%"
+            ],
+            [
+              "G/B",
+              "Bbdim",
+              "Am7",
+              "D7",
+              "Am7",
+              "D7",
+              "G",
+              "D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

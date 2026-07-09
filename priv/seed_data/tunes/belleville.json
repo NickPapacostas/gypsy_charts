@@ -1,0 +1,81 @@
+{
+  "title": "Belleville",
+  "composer": "Django Reinhardt",
+  "key": "D",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 190,
+      "channel": "guitar_improvisation",
+      "youtube_id": "tvxnPO0gzYA",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "D Bm7",
+              "Eø A7",
+              "D Fdim",
+              "Em7 A7"
+            ],
+            [
+              "D D7",
+              "G Gm",
+              "D",
+              "A7 D"
+            ],
+            [
+              "D Bm7",
+              "Eø A7",
+              "D Fdim",
+              "Em7 A7"
+            ],
+            [
+              "D D7",
+              "G Gm",
+              "D",
+              "A7 D"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Gm6",
+              "%",
+              "D",
+              "%"
+            ],
+            [
+              "F#",
+              "Gdim",
+              "G#m7 C#7",
+              "F# A7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "D Bm7",
+              "Eø A7",
+              "D Fdim",
+              "Em7 A7"
+            ],
+            [
+              "D D7",
+              "G Gm",
+              "D",
+              "A7 D"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

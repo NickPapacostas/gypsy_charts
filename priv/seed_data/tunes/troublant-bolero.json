@@ -1,0 +1,81 @@
+{
+  "title": "Troublant Boléro",
+  "composer": "Django Reinhardt",
+  "key": "E",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 120,
+      "channel": "guitar_improvisation",
+      "youtube_id": "r23B2m1VMF8",
+      "style_note": "chords from 1949 version, intro from 1952 version",
+      "status": "ok",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Emaj7",
+              "E6",
+              "EmMaj7",
+              "A7"
+            ],
+            [
+              "D",
+              "C7",
+              "B7",
+              "stop F7"
+            ],
+            [
+              "Emaj7",
+              "E6",
+              "EmMaj7",
+              "A7"
+            ],
+            [
+              "D",
+              "C7 B7",
+              "Emaj7",
+              "stop"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Am7",
+              "D7",
+              "Gdim G",
+              "G#dim"
+            ],
+            [
+              "Am7",
+              "F#ø",
+              "B7",
+              "stop F7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Emaj7",
+              "E6",
+              "EmMaj7",
+              "A7"
+            ],
+            [
+              "D",
+              "C7 B7",
+              "Emaj7",
+              "stop"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

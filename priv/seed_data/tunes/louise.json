@@ -1,0 +1,76 @@
+{
+  "title": "Louise",
+  "composer": "Richard A. Whiting",
+  "key": "F",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 100,
+      "channel": "guitar_improvisation",
+      "youtube_id": "y3QIVy-exs8",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "F F+",
+              "F6 F7",
+              "F6 F+",
+              "F Bø"
+            ],
+            [
+              "F/A Abdim",
+              "Gm7 C7",
+              "G/B C/Bb",
+              "Gm7 C7"
+            ],
+            [
+              "F F+",
+              "F6 F7",
+              "F6 F+",
+              "F Bø"
+            ],
+            [
+              "F/A Abdim",
+              "Gm7 C7",
+              "F C7",
+              "F F E7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Am",
+              "E7",
+              "%",
+              "Am"
+            ],
+            [
+              "D7",
+              "%",
+              "Gm /F",
+              "Bbm/Db C7"
+            ],
+            [
+              "F F+",
+              "F6 F7",
+              "F6 F+",
+              "F Bø"
+            ],
+            [
+              "F/A Abdim",
+              "Gm7 C7",
+              "F C7",
+              "F C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

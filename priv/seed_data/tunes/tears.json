@@ -1,0 +1,70 @@
+{
+  "title": "Tears",
+  "composer": "Django Reinhardt",
+  "key": "Cm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 110,
+      "channel": "guitar_improvisation",
+      "youtube_id": "dURZb7Z7AHE",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Cm/Eb",
+              "Dø G7",
+              "Cm/Eb",
+              "Dø G7"
+            ],
+            [
+              "C7/Db",
+              "Fm/C",
+              "Bb7/B",
+              "Eb/Bb"
+            ],
+            [
+              "Aø",
+              "Dø/Ab",
+              "G7",
+              "Cm G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C/E Ab7/Eb",
+              "G7/D G7",
+              "C/E Ab7/Eb",
+              "G7/D G7"
+            ],
+            [
+              "C7",
+              "F",
+              "D7",
+              "Abm6 G7"
+            ],
+            [
+              "C/E Ab7/Eb",
+              "G7/D G7",
+              "C/E Ab7/Eb",
+              "G7/D G7"
+            ],
+            [
+              "C7",
+              "F",
+              "Db G7",
+              "C G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

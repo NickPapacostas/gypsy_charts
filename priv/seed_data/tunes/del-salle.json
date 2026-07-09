@@ -1,0 +1,42 @@
+{
+  "title": "Del Salle",
+  "composer": "Django Reinhardt",
+  "key": "Bb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 50,
+      "style_note": "Medium Swing · 05.1947 (take 1 & 2) versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bb",
+              "%",
+              "%",
+              "Bb7"
+            ],
+            [
+              "Eb7",
+              "%",
+              "Bb",
+              "Bb Dbdim"
+            ],
+            [
+              "Cm7 (F7)",
+              "F7",
+              "Bb",
+              "Bb F7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Georgia On My Mind",
+  "composer": "Carmichael / Gorrell",
+  "key": "Eb",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 75,
+      "style_note": "Medium Swing · 1936 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Eb",
+              "G7",
+              "Cm",
+              "Abm"
+            ],
+            [
+              "Eb Gbdim",
+              "Fm7 Bb7",
+              "1. Eb",
+              "Fm7 Bb7"
+            ],
+            [
+              "2. Eb Abm",
+              "Eb G7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Cm",
+              "Cm G7",
+              "Cm",
+              "Cm6"
+            ],
+            [
+              "Cm",
+              "Cm D7",
+              "Gm Gbm",
+              "Fm7 Bb7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Eb",
+              "G7",
+              "Cm",
+              "Abm"
+            ],
+            [
+              "Eb Gbdim",
+              "Fm7 Bb7",
+              "Eb Abm",
+              "Eb Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Just the Two of Us",
+  "composer": "Bill Withers",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "wZ8fY__xZBI",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "INTERLUDE",
+          "rows": [
+            [
+              "Ebmaj7 D7#5",
+              "Dbmaj7 C7#5",
+              "Bmaj7 Bb7#5",
+              "Ebmaj7 Ab13",
+              "Ebmaj7 D7#5",
+              "Dbmaj7 C7#5",
+              "Bmaj7 Bb7#5",
+              "Ebmaj7 Ab13"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Ebmaj7 D7",
+              "Gm Bb7 Fm",
+              "Ebmaj7 D7",
+              "Gm",
+              "Ebmaj7 D7",
+              "Gm Bb7 Fm",
+              "Ebmaj7 D7",
+              "Gm"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

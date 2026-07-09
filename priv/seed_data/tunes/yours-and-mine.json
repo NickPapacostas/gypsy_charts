@@ -1,0 +1,58 @@
+{
+  "title": "Yours And Mine",
+  "composer": "Brown / Freed",
+  "key": "Db",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 212,
+      "style_note": "Medium Swing · 1946 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Db",
+              "Ddim",
+              "Ebm7",
+              "Ab7"
+            ],
+            [
+              "Db",
+              "Ddim",
+              "Ebm7",
+              "Ab7"
+            ],
+            [
+              "F7",
+              "%",
+              "1. Gb",
+              "%"
+            ],
+            [
+              "Ab7",
+              "Ab7#5",
+              "Db",
+              "Db Ab7"
+            ],
+            [
+              "2. Gb",
+              "Gbm"
+            ],
+            [
+              "Db/F Edim",
+              "Ebm7 Ab7",
+              "Db",
+              "Db Ab7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

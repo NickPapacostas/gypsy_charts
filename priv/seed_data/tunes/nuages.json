@@ -1,0 +1,130 @@
+{
+  "title": "Nuages",
+  "composer": "Django Reinhardt",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 125,
+      "channel": "guitar_improvisation",
+      "youtube_id": "0NXnJpjijNs",
+      "style_note": "Oct. 1940 version, transposed to G",
+      "status": "ok",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Eb7",
+              "D7",
+              "G",
+              "%"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "G",
+              "%"
+            ],
+            [
+              "B7",
+              "%",
+              "Em6",
+              "%"
+            ],
+            [
+              "A7 Ab7",
+              "A7",
+              "D7 Eb7",
+              "D7 stop"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Eb7",
+              "D7",
+              "G",
+              "%"
+            ],
+            [
+              "Ab7",
+              "G7",
+              "C",
+              "%"
+            ],
+            [
+              "Cm6",
+              "%",
+              "G/B",
+              "%"
+            ],
+            [
+              "Eb7",
+              "D7",
+              "G",
+              "%"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "bpm": 80,
+      "channel": "clement_reboul",
+      "youtube_id": "Jso9v6A-SQs",
+      "style_note": null,
+      "status": "ok",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bbm Eb7",
+              "Aø D7",
+              "G",
+              "%",
+              "Bbm Eb7",
+              "Aø D7",
+              "G",
+              "%"
+            ],
+            [
+              "F#ø",
+              "B7",
+              "Em",
+              "%",
+              "A7 Ab7",
+              "A7",
+              "D7",
+              "%"
+            ],
+            [
+              "Bbm Eb7",
+              "Aø D7",
+              "G",
+              "%",
+              "Ebm Ab7",
+              "Dø G7",
+              "C",
+              "%"
+            ],
+            [
+              "Cm",
+              "%",
+              "G",
+              "%",
+              "Bbm Eb7",
+              "Aø D7",
+              "G Cm",
+              "G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

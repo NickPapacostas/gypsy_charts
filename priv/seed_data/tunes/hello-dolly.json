@@ -1,0 +1,76 @@
+{
+  "title": "Hello Dolly",
+  "composer": "Jerry Herman",
+  "key": "C",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 170,
+      "channel": "guitar_improvisation",
+      "youtube_id": "k-dS9T1WILA",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "C/E",
+              "Eb°",
+              "Dm7",
+              "G7"
+            ],
+            [
+              "Dm",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Dm7",
+              "G7",
+              "C/E Eb°",
+              "Dm7 G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "%",
+              "Am",
+              "%"
+            ],
+            [
+              "C7",
+              "%",
+              "F",
+              "E7"
+            ],
+            [
+              "Am",
+              "Em",
+              "Am",
+              "Em"
+            ],
+            [
+              "D7",
+              "G7",
+              "C/E Eb°",
+              "Dm7 G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

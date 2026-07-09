@@ -1,0 +1,75 @@
+{
+  "title": "Vamp",
+  "composer": "Django Reinhardt",
+  "key": "F",
+  "form": "ABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 202,
+      "style_note": "Medium Swing · 1951 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F F/D F/C F/Bb",
+              "Aø D7",
+              "Gm7",
+              "Eb7 Gb7"
+            ],
+            [
+              "F Dm7",
+              "1. G7",
+              "C7sus",
+              "Gm7 C7"
+            ],
+            [
+              "2. Bb Bdim C7",
+              "F Bbm",
+              "F"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "G7",
+              "%",
+              "C7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F F/D F/C F/Bb",
+              "Aø D7",
+              "Gm7",
+              "Eb7 Gb7"
+            ],
+            [
+              "F Dm7",
+              "Bb Bdim C7",
+              "F Bbm",
+              "F C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

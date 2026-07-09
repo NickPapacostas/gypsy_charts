@@ -1,0 +1,83 @@
+{
+  "title": "Artillerie lourde",
+  "composer": "Django Reinhardt",
+  "key": "C",
+  "form": null,
+  "aliases": [
+    "Heavy Artillery"
+  ],
+  "charts": [
+    {
+      "bpm": 130,
+      "channel": "guitar_improvisation",
+      "youtube_id": "G7HfqmB8GYg",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "C Am7",
+              "F G7",
+              "C Am7",
+              "F G7"
+            ],
+            [
+              "C Am7",
+              "F G7",
+              "C Am7",
+              "F G7"
+            ],
+            [
+              "C Am7",
+              "F G7",
+              "C Am7",
+              "F G7"
+            ],
+            [
+              "C Am7",
+              "F G7",
+              "C Am7 G7",
+              "C"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C7",
+              "%",
+              "Bb7",
+              "%"
+            ],
+            [
+              "Ab7",
+              "%",
+              "G7",
+              "%"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C Am7",
+              "F G7",
+              "C Am7",
+              "F G7"
+            ],
+            [
+              "C Am7",
+              "F G7",
+              "C Am7 G7",
+              "C G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

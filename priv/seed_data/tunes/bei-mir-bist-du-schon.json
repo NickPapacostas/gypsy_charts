@@ -1,0 +1,65 @@
+{
+  "title": "Bei Mir Bist Du Schön",
+  "composer": "Sholom Secunda",
+  "key": "Gm",
+  "form": null,
+  "aliases": [
+    "Bei Mir Bist Du Schoen"
+  ],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "NoO1QfMxqjo",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Gm",
+              "%",
+              "Eb7",
+              "%",
+              "D7",
+              "%",
+              "Gm",
+              "D7"
+            ],
+            [
+              "Gm",
+              "%",
+              "Eb7",
+              "%",
+              "D7",
+              "%",
+              "Gm",
+              "%"
+            ],
+            [
+              "Cm",
+              "%",
+              "Gm",
+              "%",
+              "Cm",
+              "C#dim",
+              "D7 Eb7",
+              "D7"
+            ],
+            [
+              "Gm",
+              "%",
+              "Eb7",
+              "%",
+              "D7",
+              "%",
+              "Gm",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

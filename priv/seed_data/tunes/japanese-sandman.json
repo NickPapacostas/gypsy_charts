@@ -1,0 +1,77 @@
+{
+  "title": "Japanese Sandman",
+  "composer": "Withing / Egan",
+  "key": "F",
+  "form": "AB",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 100,
+      "style_note": "Medium Swing · 1937/39/39 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F",
+              "%",
+              "D7",
+              "%"
+            ],
+            [
+              "G7",
+              "C7",
+              "F (F#dim)",
+              "C7 (Gm7 C7)"
+            ],
+            [
+              "F",
+              "%",
+              "A",
+              "%"
+            ],
+            [
+              "E7",
+              "%",
+              "A",
+              "C7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Bbm",
+              "%",
+              "F/A (G7) Abdim (G7)",
+              "C7"
+            ],
+            [
+              "F",
+              "%",
+              "Abdim",
+              "%"
+            ],
+            [
+              "F",
+              "C7",
+              "F (F#dim)",
+              "C7 (Gm7 C7)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

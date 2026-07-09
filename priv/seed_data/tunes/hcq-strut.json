@@ -1,0 +1,85 @@
+{
+  "title": "HCQ Strut",
+  "composer": "Django Reinhardt",
+  "key": "G",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 160,
+      "channel": "guitar_improvisation",
+      "youtube_id": "adBfa7xLvck",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "A7/C# D7/C",
+              "G/B",
+              "A7/C# D7/C",
+              "G/B"
+            ],
+            [
+              "A7/C# D7/C",
+              "G E7",
+              "Am7 D7",
+              "G"
+            ],
+            [
+              "A7/C# D7/C",
+              "G/B",
+              "A7/C# D7/C",
+              "G/B"
+            ],
+            [
+              "A7/C# D7/C",
+              "G E7",
+              "Am7 D7",
+              "G"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "C",
+              "C#°",
+              "G",
+              "G7"
+            ],
+            [
+              "C",
+              "C#°",
+              "G G#°",
+              "Am7 D7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "A7/C# D7/C",
+              "G/B",
+              "A7/C# D7/C",
+              "G/B"
+            ],
+            [
+              "A7/C# D7/C",
+              "G E7",
+              "Am7 D7",
+              "G E7"
+            ],
+            [
+              "Am7 D7",
+              "G"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

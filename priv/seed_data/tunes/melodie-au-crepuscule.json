@@ -1,0 +1,88 @@
+{
+  "title": "Mélodie Au Crépuscule",
+  "composer": "Django Reinhardt",
+  "key": "Em",
+  "form": null,
+  "aliases": [
+    "Melodie au Crepuscule"
+  ],
+  "charts": [
+    {
+      "bpm": 110,
+      "channel": "guitar_improvisation",
+      "youtube_id": "g1IOaYUBrcE",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em",
+              "A7",
+              "D",
+              "D Bm7"
+            ],
+            [
+              "Em7",
+              "A7b13",
+              "D",
+              "D B7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em",
+              "A7",
+              "D",
+              "D Db7"
+            ],
+            [
+              "Gb Ebm7",
+              "Abm7 Db7",
+              "Gb Db7",
+              "Gb B7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em",
+              "C7 B7",
+              "Em",
+              "Bb° A7"
+            ],
+            [
+              "Bm",
+              "E7",
+              "C7",
+              "A7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Em7",
+              "A7b13",
+              "F#ø",
+              "B7"
+            ],
+            [
+              "Em7",
+              "E7 A7",
+              "D Gm6",
+              "D"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

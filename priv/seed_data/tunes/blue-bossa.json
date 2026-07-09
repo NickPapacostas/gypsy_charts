@@ -1,0 +1,47 @@
+{
+  "title": "Blue Bossa",
+  "composer": "Kenny Dorham",
+  "key": "Cm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 130,
+      "channel": "guitar_improvisation",
+      "youtube_id": "N9CWIdnMims",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Cm7",
+              "%",
+              "Fm7",
+              "%"
+            ],
+            [
+              "Dø",
+              "G7",
+              "Cm7",
+              "%"
+            ],
+            [
+              "Ebm7",
+              "Ab7",
+              "Dbmaj7",
+              "%"
+            ],
+            [
+              "Dø",
+              "G7",
+              "Cm7",
+              "Dø G7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

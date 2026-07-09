@@ -1,0 +1,81 @@
+{
+  "title": "The Man I Love",
+  "composer": "George Gershwin",
+  "key": "Eb",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 90,
+      "channel": "guitar_improvisation",
+      "youtube_id": "VvbJ7GvOYtk",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ebmaj7",
+              "Ebm7",
+              "Bbm7",
+              "C7/G"
+            ],
+            [
+              "Abm6",
+              "Fm7 Bb7",
+              "Eb",
+              "Fm7 E7"
+            ],
+            [
+              "Ebmaj7",
+              "Ebm7",
+              "Bbm7",
+              "C7/G"
+            ],
+            [
+              "Abm6",
+              "Fm7 Bb7",
+              "Eb Abm6",
+              "Eb Dø G7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Cm",
+              "D7 G7",
+              "Cm",
+              "Dø G7"
+            ],
+            [
+              "Cm",
+              "D7 G7",
+              "Cm C7",
+              "Fm7 E7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "Ebmaj7",
+              "Ebm7",
+              "Bbm7",
+              "C7/G"
+            ],
+            [
+              "Abm6",
+              "Fm7 Bb7",
+              "Eb Abm6",
+              "Eb Bb7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

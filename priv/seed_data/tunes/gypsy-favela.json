@@ -1,0 +1,68 @@
+{
+  "title": "Gypsy Favela",
+  "composer": "Sandro Lorier",
+  "key": "Bm",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "QsnLy3OULLk",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Bm",
+              "%",
+              "Em",
+              "%",
+              "C#ø",
+              "F#7",
+              "Bm",
+              "F#7"
+            ],
+            [
+              "Bm",
+              "%",
+              "Em",
+              "%",
+              "C#ø",
+              "F#7",
+              "Bm",
+              "B7"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Em",
+              "A7",
+              "D",
+              "G",
+              "C#ø",
+              "F#7",
+              "Bm",
+              "B7"
+            ],
+            [
+              "Em",
+              "A7",
+              "D",
+              "G",
+              "C#ø",
+              "F#7",
+              "Bm",
+              "F#7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

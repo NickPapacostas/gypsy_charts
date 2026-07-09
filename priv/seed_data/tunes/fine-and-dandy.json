@@ -1,0 +1,60 @@
+{
+  "title": "Fine And Dandy",
+  "composer": "Warburg / Swift",
+  "key": "F",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 67,
+      "style_note": "Medium Swing · 1953/53 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "F",
+              "Abdim",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "F",
+              "Abdim",
+              "Gm7",
+              "C7"
+            ],
+            [
+              "1. F7",
+              "%",
+              "Bb",
+              "%"
+            ],
+            [
+              "Bbm7",
+              "Eb7",
+              "Ab",
+              "Ab C7"
+            ],
+            [
+              "2. F7",
+              "%",
+              "Bb",
+              "Bbm"
+            ],
+            [
+              "F Abdim",
+              "Gm7 C7",
+              "F",
+              "C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

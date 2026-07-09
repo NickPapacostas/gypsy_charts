@@ -1,0 +1,74 @@
+{
+  "title": "Vous Qui Passez Sans Me Voir",
+  "composer": "Hess / Trenet / Breton",
+  "key": "G",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 207,
+      "style_note": "Medium Swing · 1949 version",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G Em7",
+              "Am7 D7",
+              "G Em7",
+              "Am7 D7"
+            ],
+            [
+              "G G7",
+              "C Cm",
+              "1. G",
+              "Am7 D7"
+            ],
+            [
+              "2. G D7",
+              "G"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "C",
+              "Cm",
+              "Em",
+              "%"
+            ],
+            [
+              "Bm",
+              "F#7",
+              "Bm7 (B) E7",
+              "Am7 D7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "G Em7",
+              "Am7 D7",
+              "G Em7",
+              "Am7 D7"
+            ],
+            [
+              "G G7",
+              "C Cm",
+              "G",
+              "Am7 D7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

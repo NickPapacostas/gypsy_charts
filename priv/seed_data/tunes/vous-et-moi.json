@@ -1,0 +1,87 @@
+{
+  "title": "Vous Et Moi",
+  "composer": "Bowman's / Lefebvre",
+  "key": "F",
+  "form": "AABA",
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "tgjc",
+      "youtube_id": null,
+      "page": 206,
+      "style_note": "Ballad · 1942 versions",
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": "in",
+          "rows": [
+            [
+              "Gb7#9",
+              "F",
+              "Gb7#9",
+              "Aø/Eb"
+            ],
+            [
+              "D7/A",
+              "Db7/Ab",
+              "Gm7",
+              "C7"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gb7",
+              "F",
+              "Db7",
+              "F"
+            ],
+            [
+              "Cm/Eb",
+              "D7",
+              "Db7 C7",
+              "F"
+            ]
+          ]
+        },
+        {
+          "label": "B",
+          "rows": [
+            [
+              "Am",
+              "Bø E7",
+              "Am",
+              "Bø E7"
+            ],
+            [
+              "G",
+              "Am7 G7/B",
+              "C7",
+              "F"
+            ]
+          ]
+        },
+        {
+          "label": "A",
+          "rows": [
+            [
+              "Gb7",
+              "F",
+              "Db7",
+              "F"
+            ],
+            [
+              "Cm/Eb",
+              "D7",
+              "Db7 C7",
+              "F"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

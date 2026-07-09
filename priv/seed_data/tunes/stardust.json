@@ -1,0 +1,76 @@
+{
+  "title": "Stardust",
+  "composer": "Hoagy Carmichael",
+  "key": "F",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": 110,
+      "channel": "guitar_improvisation",
+      "youtube_id": "gtVs0B-aQqc",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "F",
+              "%",
+              "Fm",
+              "%"
+            ],
+            [
+              "C",
+              "Em A7",
+              "Dm A7",
+              "Dm"
+            ],
+            [
+              "G7",
+              "%",
+              "C",
+              "%"
+            ],
+            [
+              "D7",
+              "%",
+              "G7",
+              "G7 G7 C7"
+            ]
+          ]
+        },
+        {
+          "label": null,
+          "rows": [
+            [
+              "F",
+              "%",
+              "Fm",
+              "%"
+            ],
+            [
+              "C",
+              "Em A7",
+              "Dm A7",
+              "Dm"
+            ],
+            [
+              "Dm",
+              "Fm",
+              "C",
+              "A7"
+            ],
+            [
+              "Dm7",
+              "Fm G7",
+              "C Fm",
+              "C C7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

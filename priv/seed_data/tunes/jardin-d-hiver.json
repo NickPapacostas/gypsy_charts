@@ -1,0 +1,63 @@
+{
+  "title": "Jardin d'hiver",
+  "composer": "Benjamin Biolay",
+  "key": "Am",
+  "form": null,
+  "aliases": [],
+  "charts": [
+    {
+      "bpm": null,
+      "channel": "clement_reboul",
+      "youtube_id": "ssazmI7UGNE",
+      "style_note": null,
+      "status": "needs_review",
+      "sections": [
+        {
+          "label": null,
+          "rows": [
+            [
+              "Bø",
+              "E7",
+              "Am",
+              "%",
+              "Bø",
+              "E7",
+              "Am",
+              "%"
+            ],
+            [
+              "Bø",
+              "E7",
+              "Am",
+              "%",
+              "Bø",
+              "E7",
+              "Am",
+              "A7"
+            ],
+            [
+              "Dm",
+              "G7",
+              "C",
+              "F",
+              "Bø",
+              "E7",
+              "Am",
+              "A7"
+            ],
+            [
+              "Dm",
+              "G7",
+              "C",
+              "F",
+              "Bø",
+              "E7",
+              "Am",
+              "%"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
