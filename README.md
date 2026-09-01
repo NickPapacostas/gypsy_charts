@@ -1,5 +1,7 @@
 # La Pompe
 
+**[la-pompe.fly.dev](https://la-pompe.fly.dev)**
+
 A gypsy-jazz chord-chart library. Phoenix LiveView, no database — the whole catalog is a folder of JSON files loaded into memory at boot.
 
 It does three things:
@@ -117,7 +119,9 @@ Cream paper, sage-green accents, hairline rules, monospace micro-labels, and cli
 
 ## Deploying
 
-Standard Phoenix release in the `Dockerfile`, with `fly.toml` configured for the `la-pompe` app in `iad`: a single stateless machine, `min_machines_running = 0`, auto start and stop. Because there is no database and the catalog is baked into the image, adding tunes means redeploying.
+Live at [la-pompe.fly.dev](https://la-pompe.fly.dev), deployed with `fly deploy`.
+
+Standard Phoenix release in the `Dockerfile`, with `fly.toml` configured for the `la-pompe` app in `iad`: a single stateless machine, `min_machines_running = 0`, auto start and stop — so the first request after an idle stretch pays a cold start. Because there is no database and the catalog is baked into the image, adding tunes means redeploying.
 
 ## Layout
 
